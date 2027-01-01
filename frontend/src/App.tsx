@@ -1,5 +1,6 @@
 import { useState } from "react";
 import {
+  Activity,
   BarChart3,
   CalendarDays,
   Cpu,
@@ -28,9 +29,11 @@ import UpdatedPredictionsPage from "./pages/UpdatedPredictionsPage";
 import ModelRobustnessPage from "./pages/ModelRobustnessPage";
 import FixturesPage from "./pages/FixturesPage";
 import DataFreshnessPage from "./pages/DataFreshnessPage";
+import MatchIntelligencePage from "./pages/MatchIntelligencePage";
 
 type PageKey =
   | "overview"
+  | "match-intel"
   | "fixtures"
   | "data"
   | "squads"
@@ -46,6 +49,7 @@ type PageKey =
 
 const NAV_ITEMS: { key: PageKey; label: string; icon: typeof LayoutDashboard }[] = [
   { key: "overview", label: "Overview", icon: LayoutDashboard },
+  { key: "match-intel", label: "Live Replay", icon: Activity },
   { key: "fixtures", label: "Match Centre", icon: CalendarDays },
   { key: "updated", label: "2027 Estimates", icon: Sparkles },
   { key: "robustness", label: "Robustness", icon: ShieldAlert },
@@ -66,6 +70,7 @@ export default function App() {
   const renderPage = () => {
     switch (page) {
       case "overview": return <OverviewPage />;
+      case "match-intel": return <MatchIntelligencePage />;
       case "fixtures": return <FixturesPage />;
       case "data": return <DataFreshnessPage />;
       case "updated": return <UpdatedPredictionsPage />;

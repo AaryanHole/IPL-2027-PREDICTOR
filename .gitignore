@@ -8,12 +8,12 @@ data/external/
 !data/external/.gitkeep
 
 # Trained models & large artifacts
-models/*.pkl
-models/*.joblib
-models/*.pt
-models/*.pth
-models/*.h5
-models/*.onnx
+models/**/*.pkl
+models/**/*.joblib
+models/**/*.pt
+models/**/*.pth
+models/**/*.h5
+models/**/*.onnx
 !models/.gitkeep
 
 # Python caches & bytecode

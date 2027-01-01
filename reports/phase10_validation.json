@@ -1,0 +1,242 @@
+{
+  "phase": 10,
+  "model_evaluation": {
+    "selected_model": "logistic_regression",
+    "selection_criterion": "lowest validation (2022-2025) log_loss; 2026 locked holdout untouched",
+    "features": [
+      "innings_is_second",
+      "runs_scored",
+      "wickets_remaining",
+      "balls_remaining",
+      "current_run_rate",
+      "runs_needed",
+      "required_run_rate",
+      "rr_diff",
+      "runs_per_ball_needed",
+      "resources_ratio"
+    ],
+    "splits": {
+      "train_le_2021_states": 72129,
+      "val_2022_2025_states": 24411,
+      "holdout_2026_states": 5998
+    },
+    "models": {
+      "baseline_heuristic": {
+        "val_2022_2025": {
+          "log_loss": 0.63746,
+          "brier_score": 0.21971,
+          "roc_auc": 0.72315,
+          "accuracy": 0.66048,
+          "n_states": 24411
+        },
+        "holdout_2026": {
+          "log_loss": 0.61228,
+          "brier_score": 0.21122,
+          "roc_auc": 0.76819,
+          "accuracy": 0.67639,
+          "n_states": 5998
+        }
+      },
+      "logistic_regression": {
+        "val_2022_2025": {
+          "log_loss": 0.53108,
+          "brier_score": 0.18116,
+          "roc_auc": 0.80185,
+          "accuracy": 0.71808,
+          "n_states": 24411
+        },
+        "holdout_2026": {
+          "log_loss": 0.5304,
+          "brier_score": 0.18212,
+          "roc_auc": 0.80284,
+          "accuracy": 0.70857,
+          "n_states": 5998
+        }
+      },
+      "hist_gradient_boosting": {
+        "val_2022_2025": {
+          "log_loss": 0.53202,
+          "brier_score": 0.18068,
+          "roc_auc": 0.80353,
+          "accuracy": 0.71759,
+          "n_states": 24411
+        },
+        "holdout_2026": {
+          "log_loss": 0.58047,
+          "brier_score": 0.19887,
+          "roc_auc": 0.77549,
+          "accuracy": 0.69256,
+          "n_states": 5998
+        }
+      }
+    }
+  },
+  "replay_conservation": {
+    "matches_checked": 12,
+    "mismatches": 0,
+    "all_passed": true,
+    "checks": [
+      {
+        "match_id": "1535465",
+        "date": "2026-05-31",
+        "teams": "GT vs RCB",
+        "has_super_over": false,
+        "expected_runs": 316,
+        "replayed_runs": 316,
+        "expected_deliveries": 233,
+        "replayed_deliveries": 233,
+        "conservation_ok": true,
+        "final_prob_team1": 0.001,
+        "actual_winner": "RCB"
+      },
+      {
+        "match_id": "1535464",
+        "date": "2026-05-29",
+        "teams": "RR vs GT",
+        "has_super_over": false,
+        "expected_runs": 433,
+        "replayed_runs": 433,
+        "expected_deliveries": 241,
+        "replayed_deliveries": 241,
+        "conservation_ok": true,
+        "final_prob_team1": 0.001,
+        "actual_winner": "GT"
+      },
+      {
+        "match_id": "1535463",
+        "date": "2026-05-27",
+        "teams": "RR vs SRH",
+        "has_super_over": false,
+        "expected_runs": 439,
+        "replayed_runs": 439,
+        "expected_deliveries": 252,
+        "replayed_deliveries": 252,
+        "conservation_ok": true,
+        "final_prob_team1": 0.999,
+        "actual_winner": "RR"
+      },
+      {
+        "match_id": "1535462",
+        "date": "2026-05-26",
+        "teams": "RCB vs GT",
+        "has_super_over": false,
+        "expected_runs": 416,
+        "replayed_runs": 416,
+        "expected_deliveries": 249,
+        "replayed_deliveries": 249,
+        "conservation_ok": true,
+        "final_prob_team1": 0.999,
+        "actual_winner": "RCB"
+      },
+      {
+        "match_id": "1529312",
+        "date": "2026-05-24",
+        "teams": "RR vs MI",
+        "has_super_over": false,
+        "expected_runs": 380,
+        "replayed_runs": 380,
+        "expected_deliveries": 251,
+        "replayed_deliveries": 251,
+        "conservation_ok": true,
+        "final_prob_team1": 0.999,
+        "actual_winner": "RR"
+      },
+      {
+        "match_id": "1529313",
+        "date": "2026-05-24",
+        "teams": "DC vs KKR",
+        "has_super_over": false,
+        "expected_runs": 366,
+        "replayed_runs": 366,
+        "expected_deliveries": 245,
+        "replayed_deliveries": 245,
+        "conservation_ok": true,
+        "final_prob_team1": 0.999,
+        "actual_winner": "DC"
+      },
+      {
+        "match_id": "1529311",
+        "date": "2026-05-23",
+        "teams": "LSG vs PBKS",
+        "has_super_over": false,
+        "expected_runs": 396,
+        "replayed_runs": 396,
+        "expected_deliveries": 239,
+        "replayed_deliveries": 239,
+        "conservation_ok": true,
+        "final_prob_team1": 0.001,
+        "actual_winner": "PBKS"
+      },
+      {
+        "match_id": "1529310",
+        "date": "2026-05-22",
+        "teams": "SRH vs RCB",
+        "has_super_over": false,
+        "expected_runs": 455,
+        "replayed_runs": 455,
+        "expected_deliveries": 258,
+        "replayed_deliveries": 258,
+        "conservation_ok": true,
+        "final_prob_team1": 0.999,
+        "actual_winner": "SRH"
+      },
+      {
+        "match_id": "1529309",
+        "date": "2026-05-21",
+        "teams": "GT vs CSK",
+        "has_super_over": false,
+        "expected_runs": 369,
+        "replayed_runs": 369,
+        "expected_deliveries": 215,
+        "replayed_deliveries": 215,
+        "conservation_ok": true,
+        "final_prob_team1": 0.999,
+        "actual_winner": "GT"
+      },
+      {
+        "match_id": "1529308",
+        "date": "2026-05-20",
+        "teams": "MI vs KKR",
+        "has_super_over": false,
+        "expected_runs": 295,
+        "replayed_runs": 295,
+        "expected_deliveries": 241,
+        "replayed_deliveries": 241,
+        "conservation_ok": true,
+        "final_prob_team1": 0.001,
+        "actual_winner": "KKR"
+      },
+      {
+        "match_id": "392190",
+        "date": "2009-04-23",
+        "teams": "KKR vs RR",
+        "has_super_over": true,
+        "expected_runs": 333,
+        "replayed_runs": 333,
+        "expected_deliveries": 267,
+        "replayed_deliveries": 267,
+        "conservation_ok": true,
+        "final_prob_team1": 0.001,
+        "actual_winner": null
+      },
+      {
+        "match_id": "419121",
+        "date": "2010-03-21",
+        "teams": "CSK vs KXIP",
+        "has_super_over": true,
+        "expected_runs": 291,
+        "replayed_runs": 291,
+        "expected_deliveries": 259,
+        "replayed_deliveries": 259,
+        "conservation_ok": true,
+        "final_prob_team1": 0.001,
+        "actual_winner": null
+      }
+    ]
+  },
+  "live_adapter": {
+    "provider_interface": "LiveFeedProvider (ABC)",
+    "active_provider": "HistoricalReplayProvider",
+    "external_live_api_configured": false
+  }
+}
