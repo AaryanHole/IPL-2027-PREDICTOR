@@ -1,0 +1,834 @@
+{
+  "generated_at_utc": "2027-01-01T18:53:19.715484+00:00",
+  "diagnostics_and_models": {
+    "correlation_elo_vs_squad_diff": 0.0533,
+    "feature_drift": {
+      "elo_diff_pre": {
+        "pre_2022_std": 58.8,
+        "val_22_25_std": 46.86,
+        "holdout_2026_std": 51.34
+      },
+      "squad_diff": {
+        "pre_2022_std": 2.82,
+        "val_22_25_std": 2.42,
+        "holdout_2026_std": 1.51
+      }
+    },
+    "season_raw_auc_signal": [
+      {
+        "season_year": 2016,
+        "n_matches": 60,
+        "raw_elo_auc": 0.5145,
+        "raw_squad_auc": 0.5212
+      },
+      {
+        "season_year": 2017,
+        "n_matches": 58,
+        "raw_elo_auc": 0.5156,
+        "raw_squad_auc": 0.4946
+      },
+      {
+        "season_year": 2018,
+        "n_matches": 60,
+        "raw_elo_auc": 0.5324,
+        "raw_squad_auc": 0.5
+      },
+      {
+        "season_year": 2019,
+        "n_matches": 57,
+        "raw_elo_auc": 0.5104,
+        "raw_squad_auc": 0.4649
+      },
+      {
+        "season_year": 2020,
+        "n_matches": 56,
+        "raw_elo_auc": 0.5287,
+        "raw_squad_auc": 0.5715
+      },
+      {
+        "season_year": 2021,
+        "n_matches": 59,
+        "raw_elo_auc": 0.5233,
+        "raw_squad_auc": 0.4183
+      },
+      {
+        "season_year": 2022,
+        "n_matches": 74,
+        "raw_elo_auc": 0.42,
+        "raw_squad_auc": 0.3503
+      },
+      {
+        "season_year": 2023,
+        "n_matches": 73,
+        "raw_elo_auc": 0.4917,
+        "raw_squad_auc": 0.4917
+      },
+      {
+        "season_year": 2024,
+        "n_matches": 71,
+        "raw_elo_auc": 0.4675,
+        "raw_squad_auc": 0.4421
+      },
+      {
+        "season_year": 2025,
+        "n_matches": 70,
+        "raw_elo_auc": 0.4898,
+        "raw_squad_auc": 0.4304
+      },
+      {
+        "season_year": 2026,
+        "n_matches": 72,
+        "raw_elo_auc": 0.521,
+        "raw_squad_auc": 0.556
+      }
+    ],
+    "models_A_to_G": {
+      "A_elo_baseline": {
+        "oof_2022_2025": {
+          "n_matches": 288,
+          "log_loss": 0.69844,
+          "brier_score": 0.25264,
+          "roc_auc": 0.46998,
+          "accuracy": 0.47222,
+          "precision": 0.47586,
+          "recall": 0.47586,
+          "f1_score": 0.47586,
+          "ece": 0.04866,
+          "mean_predicted_prob": 0.50074,
+          "observed_positive_rate": 0.50347,
+          "confusion_matrix": [
+            [
+              67,
+              76
+            ],
+            [
+              76,
+              69
+            ]
+          ]
+        },
+        "holdout_2026": {
+          "n_matches": 72,
+          "log_loss": 0.69131,
+          "brier_score": 0.24908,
+          "roc_auc": 0.52099,
+          "accuracy": 0.5,
+          "precision": 0.35484,
+          "recall": 0.40741,
+          "f1_score": 0.37931,
+          "ece": 0.12274,
+          "mean_predicted_prob": 0.49774,
+          "observed_positive_rate": 0.375,
+          "confusion_matrix": [
+            [
+              25,
+              20
+            ],
+            [
+              16,
+              11
+            ]
+          ]
+        },
+        "holdout_2026_auc_ci95": {
+          "auc_ci95_low": 0.3407,
+          "auc_ci95_high": 0.6207,
+          "auc_half_width": 0.14,
+          "n_matches": 72
+        }
+      },
+      "B_franchise_lr": {
+        "oof_2022_2025": {
+          "n_matches": 288,
+          "log_loss": 0.71435,
+          "brier_score": 0.26023,
+          "roc_auc": 0.48314,
+          "accuracy": 0.48611,
+          "precision": 0.48936,
+          "recall": 0.47586,
+          "f1_score": 0.48252,
+          "ece": 0.09635,
+          "mean_predicted_prob": 0.49803,
+          "observed_positive_rate": 0.50347,
+          "confusion_matrix": [
+            [
+              71,
+              72
+            ],
+            [
+              76,
+              69
+            ]
+          ]
+        },
+        "holdout_2026": {
+          "n_matches": 72,
+          "log_loss": 0.69763,
+          "brier_score": 0.25231,
+          "roc_auc": 0.47737,
+          "accuracy": 0.45833,
+          "precision": 0.32353,
+          "recall": 0.40741,
+          "f1_score": 0.36066,
+          "ece": 0.11602,
+          "mean_predicted_prob": 0.49102,
+          "observed_positive_rate": 0.375,
+          "confusion_matrix": [
+            [
+              22,
+              23
+            ],
+            [
+              16,
+              11
+            ]
+          ]
+        }
+      },
+      "C_squad_only": {
+        "oof_2022_2025": {
+          "n_matches": 288,
+          "log_loss": 0.68973,
+          "brier_score": 0.2483,
+          "roc_auc": 0.56354,
+          "accuracy": 0.5625,
+          "precision": 0.56209,
+          "recall": 0.5931,
+          "f1_score": 0.57718,
+          "ece": 0.04763,
+          "mean_predicted_prob": 0.50119,
+          "observed_positive_rate": 0.50347,
+          "confusion_matrix": [
+            [
+              76,
+              67
+            ],
+            [
+              59,
+              86
+            ]
+          ]
+        },
+        "holdout_2026": {
+          "n_matches": 72,
+          "log_loss": 0.6974,
+          "brier_score": 0.25213,
+          "roc_auc": 0.44444,
+          "accuracy": 0.45833,
+          "precision": 0.32353,
+          "recall": 0.40741,
+          "f1_score": 0.36066,
+          "ece": 0.12508,
+          "mean_predicted_prob": 0.50008,
+          "observed_positive_rate": 0.375,
+          "confusion_matrix": [
+            [
+              22,
+              23
+            ],
+            [
+              16,
+              11
+            ]
+          ]
+        },
+        "holdout_2026_auc_ci95": {
+          "auc_ci95_low": 0.3024,
+          "auc_ci95_high": 0.5918,
+          "auc_half_width": 0.1447,
+          "n_matches": 72
+        }
+      },
+      "D_elo_plus_squad": {
+        "oof_2022_2025": {
+          "n_matches": 288,
+          "log_loss": 0.6905,
+          "brier_score": 0.24868,
+          "roc_auc": 0.5416,
+          "accuracy": 0.52431,
+          "precision": 0.52667,
+          "recall": 0.54483,
+          "f1_score": 0.53559,
+          "ece": 0.00809,
+          "mean_predicted_prob": 0.50141,
+          "observed_positive_rate": 0.50347,
+          "confusion_matrix": [
+            [
+              72,
+              71
+            ],
+            [
+              66,
+              79
+            ]
+          ]
+        },
+        "holdout_2026": {
+          "n_matches": 72,
+          "log_loss": 0.69802,
+          "brier_score": 0.25243,
+          "roc_auc": 0.42798,
+          "accuracy": 0.43056,
+          "precision": 0.30556,
+          "recall": 0.40741,
+          "f1_score": 0.34921,
+          "ece": 0.1255,
+          "mean_predicted_prob": 0.5005,
+          "observed_positive_rate": 0.375,
+          "confusion_matrix": [
+            [
+              20,
+              25
+            ],
+            [
+              16,
+              11
+            ]
+          ]
+        },
+        "holdout_2026_auc_ci95": {
+          "auc_ci95_low": 0.2884,
+          "auc_ci95_high": 0.5773,
+          "auc_half_width": 0.1444,
+          "n_matches": 72
+        }
+      },
+      "E_random_forest": {
+        "oof_2022_2025": {
+          "n_matches": 288,
+          "log_loss": 0.69084,
+          "brier_score": 0.24885,
+          "roc_auc": 0.53154,
+          "accuracy": 0.51389,
+          "precision": 0.51701,
+          "recall": 0.52414,
+          "f1_score": 0.52055,
+          "ece": 0.01519,
+          "mean_predicted_prob": 0.50106,
+          "observed_positive_rate": 0.50347,
+          "confusion_matrix": [
+            [
+              72,
+              71
+            ],
+            [
+              69,
+              76
+            ]
+          ]
+        },
+        "holdout_2026": {
+          "n_matches": 72,
+          "log_loss": 0.69542,
+          "brier_score": 0.25113,
+          "roc_auc": 0.50288,
+          "accuracy": 0.54167,
+          "precision": 0.41176,
+          "recall": 0.51852,
+          "f1_score": 0.45902,
+          "ece": 0.12185,
+          "mean_predicted_prob": 0.49685,
+          "observed_positive_rate": 0.375,
+          "confusion_matrix": [
+            [
+              25,
+              20
+            ],
+            [
+              13,
+              14
+            ]
+          ]
+        },
+        "holdout_2026_auc_ci95": {
+          "auc_ci95_low": 0.3571,
+          "auc_ci95_high": 0.6414,
+          "auc_half_width": 0.1421,
+          "n_matches": 72
+        }
+      },
+      "F_hist_gradient_boosting": {
+        "oof_2022_2025": {
+          "n_matches": 288,
+          "log_loss": 0.6893,
+          "brier_score": 0.24809,
+          "roc_auc": 0.54406,
+          "accuracy": 0.52778,
+          "precision": 0.52941,
+          "recall": 0.55862,
+          "f1_score": 0.54362,
+          "ece": 0.01156,
+          "mean_predicted_prob": 0.50161,
+          "observed_positive_rate": 0.50347,
+          "confusion_matrix": [
+            [
+              71,
+              72
+            ],
+            [
+              64,
+              81
+            ]
+          ]
+        },
+        "holdout_2026": {
+          "n_matches": 72,
+          "log_loss": 0.69634,
+          "brier_score": 0.25158,
+          "roc_auc": 0.49547,
+          "accuracy": 0.5,
+          "precision": 0.37143,
+          "recall": 0.48148,
+          "f1_score": 0.41935,
+          "ece": 0.11911,
+          "mean_predicted_prob": 0.49411,
+          "observed_positive_rate": 0.375,
+          "confusion_matrix": [
+            [
+              23,
+              22
+            ],
+            [
+              14,
+              13
+            ]
+          ]
+        },
+        "holdout_2026_auc_ci95": {
+          "auc_ci95_low": 0.3501,
+          "auc_ci95_high": 0.6379,
+          "auc_half_width": 0.1439,
+          "n_matches": 72
+        }
+      },
+      "G_conservative_ensemble": {
+        "weights": {
+          "A_elo": 0.5,
+          "C_squad_only": 0.5
+        },
+        "oof_2022_2025": {
+          "n_matches": 288,
+          "log_loss": 0.69169,
+          "brier_score": 0.24927,
+          "roc_auc": 0.54058,
+          "accuracy": 0.51736,
+          "precision": 0.52,
+          "recall": 0.53793,
+          "f1_score": 0.52881,
+          "ece": 0.00946,
+          "mean_predicted_prob": 0.50067,
+          "observed_positive_rate": 0.50347,
+          "confusion_matrix": [
+            [
+              71,
+              72
+            ],
+            [
+              67,
+              78
+            ]
+          ]
+        },
+        "holdout_2026": {
+          "n_matches": 72,
+          "log_loss": 0.69544,
+          "brier_score": 0.25115,
+          "roc_auc": 0.43704,
+          "accuracy": 0.43056,
+          "precision": 0.30556,
+          "recall": 0.40741,
+          "f1_score": 0.34921,
+          "ece": 0.12532,
+          "mean_predicted_prob": 0.50032,
+          "observed_positive_rate": 0.375,
+          "confusion_matrix": [
+            [
+              20,
+              25
+            ],
+            [
+              16,
+              11
+            ]
+          ]
+        },
+        "holdout_2026_auc_ci95": {
+          "auc_ci95_low": 0.2953,
+          "auc_ci95_high": 0.587,
+          "auc_half_width": 0.1458,
+          "n_matches": 72
+        }
+      }
+    },
+    "training_window_sensitivity_pre2026": [
+      {
+        "training_window_seasons": 2,
+        "n_matches": 288,
+        "log_loss": 0.69172,
+        "brier_score": 0.24924,
+        "roc_auc": 0.55394,
+        "accuracy": 0.55208,
+        "precision": 0.55263,
+        "recall": 0.57931,
+        "f1_score": 0.56566,
+        "ece": 0.05004,
+        "mean_predicted_prob": 0.50319,
+        "observed_positive_rate": 0.50347,
+        "confusion_matrix": [
+          [
+            75,
+            68
+          ],
+          [
+            61,
+            84
+          ]
+        ]
+      },
+      {
+        "training_window_seasons": 4,
+        "n_matches": 288,
+        "log_loss": 0.68738,
+        "brier_score": 0.24714,
+        "roc_auc": 0.55809,
+        "accuracy": 0.54514,
+        "precision": 0.54545,
+        "recall": 0.57931,
+        "f1_score": 0.56187,
+        "ece": 0.01446,
+        "mean_predicted_prob": 0.50275,
+        "observed_positive_rate": 0.50347,
+        "confusion_matrix": [
+          [
+            73,
+            70
+          ],
+          [
+            61,
+            84
+          ]
+        ]
+      },
+      {
+        "training_window_seasons": 6,
+        "n_matches": 288,
+        "log_loss": 0.68923,
+        "brier_score": 0.24805,
+        "roc_auc": 0.54898,
+        "accuracy": 0.53472,
+        "precision": 0.53741,
+        "recall": 0.54483,
+        "f1_score": 0.5411,
+        "ece": 0.01176,
+        "mean_predicted_prob": 0.50194,
+        "observed_positive_rate": 0.50347,
+        "confusion_matrix": [
+          [
+            75,
+            68
+          ],
+          [
+            66,
+            79
+          ]
+        ]
+      },
+      {
+        "training_window_seasons": "expanding_all",
+        "n_matches": 288,
+        "log_loss": 0.6905,
+        "brier_score": 0.24868,
+        "roc_auc": 0.5416,
+        "accuracy": 0.52431,
+        "precision": 0.52667,
+        "recall": 0.54483,
+        "f1_score": 0.53559,
+        "ece": 0.00809,
+        "mean_predicted_prob": 0.50141,
+        "observed_positive_rate": 0.50347,
+        "confusion_matrix": [
+          [
+            72,
+            71
+          ],
+          [
+            66,
+            79
+          ]
+        ]
+      }
+    ],
+    "loso_stability_2018_2025": [
+      {
+        "season_out": 2018,
+        "elo_log_loss": 0.69434,
+        "squad_log_loss": 0.69192
+      },
+      {
+        "season_out": 2019,
+        "elo_log_loss": 0.69362,
+        "squad_log_loss": 0.69337
+      },
+      {
+        "season_out": 2020,
+        "elo_log_loss": 0.69426,
+        "squad_log_loss": 0.69903
+      },
+      {
+        "season_out": 2021,
+        "elo_log_loss": 0.6932,
+        "squad_log_loss": 0.68844
+      },
+      {
+        "season_out": 2022,
+        "elo_log_loss": 0.69347,
+        "squad_log_loss": 0.68071
+      },
+      {
+        "season_out": 2023,
+        "elo_log_loss": 0.6935,
+        "squad_log_loss": 0.69333
+      },
+      {
+        "season_out": 2024,
+        "elo_log_loss": 0.693,
+        "squad_log_loss": 0.69015
+      },
+      {
+        "season_out": 2025,
+        "elo_log_loss": 0.69288,
+        "squad_log_loss": 0.68772
+      }
+    ],
+    "recommended_default_model": "A_elo_baseline",
+    "recommendation_rationale": "Retain A_elo_baseline as primary conservative baseline (best locked 2026 Log Loss 0.69131, AUC 0.5210). On n=72 holdout matches, 95% bootstrap AUC CIs span ~\u00b10.13 AUC, meaning apparent differences between 0.44 and 0.52 AUC lie inside sampling noise. Squad-only & ensemble models remain valuable sensitivity signals."
+  },
+  "availability_summary_by_team": {
+    "CSK": {
+      "confirmed_retained": 7,
+      "unconfirmed_trade_or_auction": 3,
+      "overseas_duty_uncertainty": 4,
+      "unknown_debut": 4
+    },
+    "DC": {
+      "confirmed_retained": 6,
+      "unconfirmed_trade_or_auction": 2,
+      "overseas_duty_uncertainty": 3,
+      "unknown_debut": 3
+    },
+    "GT": {
+      "confirmed_retained": 10,
+      "unconfirmed_trade_or_auction": 1,
+      "overseas_duty_uncertainty": 5,
+      "unknown_debut": 1
+    },
+    "KKR": {
+      "confirmed_retained": 4,
+      "unconfirmed_trade_or_auction": 0,
+      "overseas_duty_uncertainty": 2,
+      "unknown_debut": 4
+    },
+    "LSG": {
+      "confirmed_retained": 6,
+      "unconfirmed_trade_or_auction": 1,
+      "overseas_duty_uncertainty": 3,
+      "unknown_debut": 5
+    },
+    "MI": {
+      "confirmed_retained": 6,
+      "unconfirmed_trade_or_auction": 1,
+      "overseas_duty_uncertainty": 4,
+      "unknown_debut": 4
+    },
+    "PBKS": {
+      "confirmed_retained": 3,
+      "unconfirmed_trade_or_auction": 1,
+      "overseas_duty_uncertainty": 1,
+      "unknown_debut": 2
+    },
+    "RCB": {
+      "confirmed_retained": 9,
+      "unconfirmed_trade_or_auction": 0,
+      "overseas_duty_uncertainty": 5,
+      "unknown_debut": 3
+    },
+    "RR": {
+      "confirmed_retained": 4,
+      "unconfirmed_trade_or_auction": 2,
+      "overseas_duty_uncertainty": 1,
+      "unknown_debut": 0
+    },
+    "SRH": {
+      "confirmed_retained": 1,
+      "unconfirmed_trade_or_auction": 2,
+      "overseas_duty_uncertainty": 5,
+      "unknown_debut": 3
+    }
+  },
+  "uncertainty_decomposition": [
+    {
+      "team": "RCB",
+      "elo_only_prob": 0.13925,
+      "squad_aware_prob": 0.1475,
+      "match_var_prob": 0.1262,
+      "rating_noise_prob": 0.1403,
+      "availability_prob": 0.14115,
+      "mc_sampling_half_width_pp": 0.48,
+      "total_scenario_spread_pp": 2.13,
+      "total_uncertainty_low_pct": 12.62,
+      "total_uncertainty_high_pct": 14.75,
+      "explanation": "RCB baseline title share is 13.93% (sampling CI \u00b10.48 pp), shifting to 14.75% with verified 2027 squad strength. Across all uncertainty sources, plausible share spans 12.62%\u201314.75%."
+    },
+    {
+      "team": "GT",
+      "elo_only_prob": 0.11615,
+      "squad_aware_prob": 0.12225,
+      "match_var_prob": 0.10705,
+      "rating_noise_prob": 0.12045,
+      "availability_prob": 0.1282,
+      "mc_sampling_half_width_pp": 0.444,
+      "total_scenario_spread_pp": 2.12,
+      "total_uncertainty_low_pct": 10.71,
+      "total_uncertainty_high_pct": 12.82,
+      "explanation": "GT baseline title share is 11.62% (sampling CI \u00b10.44 pp), shifting to 12.22% with verified 2027 squad strength. Across all uncertainty sources, plausible share spans 10.71%\u201312.82%."
+    },
+    {
+      "team": "SRH",
+      "elo_only_prob": 0.11535,
+      "squad_aware_prob": 0.10825,
+      "match_var_prob": 0.1108,
+      "rating_noise_prob": 0.111,
+      "availability_prob": 0.11165,
+      "mc_sampling_half_width_pp": 0.442,
+      "total_scenario_spread_pp": 0.71,
+      "total_uncertainty_low_pct": 10.82,
+      "total_uncertainty_high_pct": 11.54,
+      "explanation": "SRH baseline title share is 11.54% (sampling CI \u00b10.44 pp), shifting to 10.82% with verified 2027 squad strength. Across all uncertainty sources, plausible share spans 10.82%\u201311.54%."
+    },
+    {
+      "team": "DC",
+      "elo_only_prob": 0.10235,
+      "squad_aware_prob": 0.10085,
+      "match_var_prob": 0.1002,
+      "rating_noise_prob": 0.09945,
+      "availability_prob": 0.1089,
+      "mc_sampling_half_width_pp": 0.42,
+      "total_scenario_spread_pp": 0.95,
+      "total_uncertainty_low_pct": 9.95,
+      "total_uncertainty_high_pct": 10.89,
+      "explanation": "DC baseline title share is 10.23% (sampling CI \u00b10.42 pp), shifting to 10.08% with verified 2027 squad strength. Across all uncertainty sources, plausible share spans 9.95%\u201310.89%."
+    },
+    {
+      "team": "PBKS",
+      "elo_only_prob": 0.10105,
+      "squad_aware_prob": 0.101,
+      "match_var_prob": 0.10155,
+      "rating_noise_prob": 0.1005,
+      "availability_prob": 0.0926,
+      "mc_sampling_half_width_pp": 0.418,
+      "total_scenario_spread_pp": 0.9,
+      "total_uncertainty_low_pct": 9.26,
+      "total_uncertainty_high_pct": 10.15,
+      "explanation": "PBKS baseline title share is 10.11% (sampling CI \u00b10.42 pp), shifting to 10.10% with verified 2027 squad strength. Across all uncertainty sources, plausible share spans 9.26%\u201310.15%."
+    },
+    {
+      "team": "RR",
+      "elo_only_prob": 0.09665,
+      "squad_aware_prob": 0.09235,
+      "match_var_prob": 0.09885,
+      "rating_noise_prob": 0.09555,
+      "availability_prob": 0.09585,
+      "mc_sampling_half_width_pp": 0.41,
+      "total_scenario_spread_pp": 0.65,
+      "total_uncertainty_low_pct": 9.23,
+      "total_uncertainty_high_pct": 9.88,
+      "explanation": "RR baseline title share is 9.66% (sampling CI \u00b10.41 pp), shifting to 9.23% with verified 2027 squad strength. Across all uncertainty sources, plausible share spans 9.23%\u20139.88%."
+    },
+    {
+      "team": "KKR",
+      "elo_only_prob": 0.0924,
+      "squad_aware_prob": 0.09235,
+      "match_var_prob": 0.0966,
+      "rating_noise_prob": 0.09525,
+      "availability_prob": 0.09645,
+      "mc_sampling_half_width_pp": 0.402,
+      "total_scenario_spread_pp": 0.43,
+      "total_uncertainty_low_pct": 9.23,
+      "total_uncertainty_high_pct": 9.66,
+      "explanation": "KKR baseline title share is 9.24% (sampling CI \u00b10.40 pp), shifting to 9.23% with verified 2027 squad strength. Across all uncertainty sources, plausible share spans 9.23%\u20139.66%."
+    },
+    {
+      "team": "CSK",
+      "elo_only_prob": 0.08385,
+      "squad_aware_prob": 0.083,
+      "match_var_prob": 0.09,
+      "rating_noise_prob": 0.0844,
+      "availability_prob": 0.0855,
+      "mc_sampling_half_width_pp": 0.384,
+      "total_scenario_spread_pp": 0.7,
+      "total_uncertainty_low_pct": 8.3,
+      "total_uncertainty_high_pct": 9.0,
+      "explanation": "CSK baseline title share is 8.38% (sampling CI \u00b10.38 pp), shifting to 8.30% with verified 2027 squad strength. Across all uncertainty sources, plausible share spans 8.30%\u20139.00%."
+    },
+    {
+      "team": "MI",
+      "elo_only_prob": 0.0772,
+      "squad_aware_prob": 0.0777,
+      "match_var_prob": 0.08255,
+      "rating_noise_prob": 0.0774,
+      "availability_prob": 0.0723,
+      "mc_sampling_half_width_pp": 0.37,
+      "total_scenario_spread_pp": 1.02,
+      "total_uncertainty_low_pct": 7.23,
+      "total_uncertainty_high_pct": 8.25,
+      "explanation": "MI baseline title share is 7.72% (sampling CI \u00b10.37 pp), shifting to 7.77% with verified 2027 squad strength. Across all uncertainty sources, plausible share spans 7.23%\u20138.25%."
+    },
+    {
+      "team": "LSG",
+      "elo_only_prob": 0.07575,
+      "squad_aware_prob": 0.07475,
+      "match_var_prob": 0.0862,
+      "rating_noise_prob": 0.0757,
+      "availability_prob": 0.0674,
+      "mc_sampling_half_width_pp": 0.367,
+      "total_scenario_spread_pp": 1.88,
+      "total_uncertainty_low_pct": 6.74,
+      "total_uncertainty_high_pct": 8.62,
+      "explanation": "LSG baseline title share is 7.58% (sampling CI \u00b10.37 pp), shifting to 7.47% with verified 2027 squad strength. Across all uncertainty sources, plausible share spans 6.74%\u20138.62%."
+    }
+  ],
+  "squad_component_perturbation": [
+    {
+      "component": "batting_strength",
+      "weight": 0.35,
+      "delta_squad_rating": 1.75,
+      "rcb_base_prob": 0.1475,
+      "rcb_perturbed_prob": 0.1529,
+      "delta_pp": 0.54
+    },
+    {
+      "component": "bowling_strength",
+      "weight": 0.35,
+      "delta_squad_rating": 1.75,
+      "rcb_base_prob": 0.1475,
+      "rcb_perturbed_prob": 0.1529,
+      "delta_pp": 0.54
+    },
+    {
+      "component": "core_depth",
+      "weight": 0.15,
+      "delta_squad_rating": 0.75,
+      "rcb_base_prob": 0.1475,
+      "rcb_perturbed_prob": 0.1508,
+      "delta_pp": 0.33
+    },
+    {
+      "component": "squad_balance",
+      "weight": 0.15,
+      "delta_squad_rating": 0.75,
+      "rcb_base_prob": 0.1475,
+      "rcb_perturbed_prob": 0.1508,
+      "delta_pp": 0.33
+    }
+  ]
+}

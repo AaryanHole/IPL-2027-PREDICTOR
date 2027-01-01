@@ -7,6 +7,7 @@ import {
   LayoutDashboard,
   Layers,
   Shield,
+  ShieldAlert,
   Sparkles,
   Swords,
   Trophy,
@@ -22,12 +23,14 @@ import ModelInsightsPage from "./pages/ModelInsightsPage";
 import SquadsPage from "./pages/SquadsPage";
 import PlayersPage from "./pages/PlayersPage";
 import UpdatedPredictionsPage from "./pages/UpdatedPredictionsPage";
+import ModelRobustnessPage from "./pages/ModelRobustnessPage";
 
 type PageKey =
   | "overview"
   | "squads"
   | "players"
   | "updated"
+  | "robustness"
   | "teams"
   | "predictor"
   | "simulator"
@@ -38,6 +41,7 @@ type PageKey =
 const NAV_ITEMS: { key: PageKey; label: string; icon: typeof LayoutDashboard }[] = [
   { key: "overview", label: "Overview", icon: LayoutDashboard },
   { key: "updated", label: "2027 Estimates", icon: Sparkles },
+  { key: "robustness", label: "Robustness", icon: ShieldAlert },
   { key: "squads", label: "IPL 2027 Squads", icon: Shield },
   { key: "players", label: "Players", icon: Users },
   { key: "teams", label: "Team Analytics", icon: BarChart3 },
@@ -55,6 +59,7 @@ export default function App() {
     switch (page) {
       case "overview": return <OverviewPage />;
       case "updated": return <UpdatedPredictionsPage />;
+      case "robustness": return <ModelRobustnessPage />;
       case "squads": return <SquadsPage />;
       case "players": return <PlayersPage />;
       case "teams": return <TeamAnalyticsPage />;

@@ -12,6 +12,7 @@ from backend.app.api.routes import (
     models,
     overview,
     players,
+    robustness,
     simulation,
     squads,
     teams,
@@ -49,6 +50,7 @@ def create_app() -> FastAPI:
         models.router,
         players.router,
         squads.router,
+        robustness.router,
     ):
         app.include_router(r, prefix=API_PREFIX)
 

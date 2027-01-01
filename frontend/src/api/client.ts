@@ -71,4 +71,6 @@ export const api = {
       `/squads/compare?team1=${encodeURIComponent(team1)}&team2=${encodeURIComponent(team2)}`
     ),
   getUpdatedPredictions: () => fetchJson<Record<string, unknown>>("/simulation/updated-predictions"),
+  getRobustness: () => fetchJson<Record<string, unknown>>("/analytics/robustness"),
+  getUncertainty: () => fetchJson<Record<string, unknown>>("/analytics/uncertainty"),
 };
