@@ -2,9 +2,9 @@
 
 An academic sports analytics and machine learning forecasting system that estimates championship probabilities for **IPL 2027** using historical Indian Premier League ball-by-ball and match-level data (`2008–2026`), chronologically validated ML models, Monte Carlo tournament simulation, historical backtesting, a FastAPI backend, and an interactive React + TypeScript analytics dashboard.
 
-> **Status:** **Phases 0–6 Complete** — End-to-end data pipeline, leak-free features, ML model comparison, Monte Carlo simulation, 17-season historical backtesting, FastAPI API, and 7-page dark-navy analytics dashboard.
+> **Status:** **Phases 0–9 Complete** — End-to-end data pipeline, leak-free features, ML model comparison, Monte Carlo simulation, 17-season historical backtesting, verified IPL 2027 squad intelligence, robustness diagnostics, data monitoring, FastAPI API, and 12-page dark-navy analytics dashboard.
 >
-> **Academic Disclaimer:** All IPL 2027 championship probabilities are **simulated historical-baseline estimates** under an illustrative 70-match schedule. They are **not** official predictions and exclude unconfirmed 2027 squads, auctions, injuries, and schedule. No betting or wagering functionality is included.
+> **Academic Disclaimer:** All IPL 2027 championship probabilities are **simulated model estimates** under an illustrative tournament schedule (official 2027 match-by-match fixtures are not yet published as of `2027-01-01`). They are **not** official predictions or guarantees. No betting, wagering, or fabricated injury/fixture data is included.
 
 ---
 
@@ -15,7 +15,10 @@ An academic sports analytics and machine learning forecasting system that estima
 - **Phase 3:** Match-winner ML comparison (`elo_baseline`, `logistic_regression`, `random_forest`, `hist_gradient_boosting`) using expanding-window CV (`2022–2025`) + locked `2026` holdout (`elo_baseline` selected: Log Loss `0.69131`, AUC `0.52099`).
 - **Phase 4:** Vectorized Monte Carlo engine (`50,000` baseline + `20,000` × 5 sensitivity scenarios A–F = `150,000` simulated seasons).
 - **Phase 5:** Historical backtesting (`2010–2026`, 17 seasons), walk-forward match eval (`1,104` matches), and canonical points-table/NRR reconstruction (`18/19` exact top-4 seasons, `75/76` playoff teams).
-- **Phase 6:** Versioned FastAPI REST API (`/api/v1`) + 7-page interactive React/TypeScript/Recharts dashboard.
+- **Phase 6:** Versioned FastAPI REST API (`/api/v1`) + interactive React/TypeScript/Recharts dashboard.
+- **Phase 7:** Verified IPL 2027 squad ingestion (`131` entries across 10 franchises, `77.86%` matched to Cricsheet IDs), 9-module Player Intelligence & Squad Strength engine, A–D model comparison, and 50k Elo-only vs Squad-aware simulations.
+- **Phase 8:** Advanced model diagnostics (`corr(Elo, Squad) = 0.0533`, bootstrap 95% AUC CIs on locked `n=72` 2026 holdout), Models A–G comparison, player availability uncertainty, squad perturbation sensitivity, 5-source uncertainty decomposition, and **Robustness** UI page.
+- **Phase 9:** Official IPL 2027 data finalization & reconciliation (`0` duplicate conflicts, overseas cap `<= 8` compliant), fixture ingestion & change-tracking framework, timestamped player availability intelligence, pre-toss vs post-toss **Match Centre** (`POST /api/v1/matches/predict-v2` + prediction history), and **Data & Sources** freshness monitor.
 
 ---
 
@@ -54,11 +57,14 @@ python scripts/run_feature_engineering.py
 python scripts/run_phase3_modeling.py
 python scripts/run_tournament_simulation.py --n-sim 50000 --n-sens 20000 --seed 42
 python scripts/run_phase5_backtesting.py
+python scripts/run_phase7_pipeline.py
+python scripts/run_phase8_pipeline.py
+python scripts/run_phase9_pipeline.py
 ```
 
 ### 4. Run All Tests
 ```bash
-# Backend + Phases 0-5 Python regression suite
+# Backend + Phases 0-9 Python regression suite
 pytest -v
 
 # Frontend unit/component tests & production build
@@ -70,9 +76,10 @@ npm run build
 ---
 
 ## Known Limitations
-- Historical archives end on **`2026-05-31`**.
-- The selected Phase 3 `elo_baseline` model has **modest predictive signal** (`2026` holdout AUC `0.521`, `2010–2026` walk-forward AUC `0.526`).
-- IPL 2027 official schedule, confirmed squads, retentions/auctions, and injuries are not yet available.
+- Historical Cricsheet archives end on **`2026-05-31`**.
+- The selected Phase 3 `elo_baseline` model has **modest predictive signal** (`2026` holdout AUC `0.521`, bootstrap 95% CI `[0.341, 0.621]`).
+- Official IPL 2027 match-by-match fixture schedule is **not yet published** as of `2027-01-01`; the tournament simulator falls back to an explicitly labelled illustrative schedule.
+- Verified IPL 2027 core rosters (`131` entries, `102` matched to Cricsheet IDs) reflect confirmed published snapshots, with partial coverage noted for `PBKS` and `RR`; uncapped/new players retain `NULL` historical stats.
 - Simulated league-stage NRR is an approximate empirical proxy (never official NRR).
 
 See [AGENTS.md](AGENTS.md) for permanent engineering, anti-leakage, testing, and autonomous Git rules.

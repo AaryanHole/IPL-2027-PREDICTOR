@@ -1,7 +1,9 @@
 import { useState } from "react";
 import {
   BarChart3,
+  CalendarDays,
   Cpu,
+  Database,
   Dices,
   History,
   LayoutDashboard,
@@ -24,9 +26,13 @@ import SquadsPage from "./pages/SquadsPage";
 import PlayersPage from "./pages/PlayersPage";
 import UpdatedPredictionsPage from "./pages/UpdatedPredictionsPage";
 import ModelRobustnessPage from "./pages/ModelRobustnessPage";
+import FixturesPage from "./pages/FixturesPage";
+import DataFreshnessPage from "./pages/DataFreshnessPage";
 
 type PageKey =
   | "overview"
+  | "fixtures"
+  | "data"
   | "squads"
   | "players"
   | "updated"
@@ -40,10 +46,12 @@ type PageKey =
 
 const NAV_ITEMS: { key: PageKey; label: string; icon: typeof LayoutDashboard }[] = [
   { key: "overview", label: "Overview", icon: LayoutDashboard },
+  { key: "fixtures", label: "Match Centre", icon: CalendarDays },
   { key: "updated", label: "2027 Estimates", icon: Sparkles },
   { key: "robustness", label: "Robustness", icon: ShieldAlert },
   { key: "squads", label: "IPL 2027 Squads", icon: Shield },
   { key: "players", label: "Players", icon: Users },
+  { key: "data", label: "Data & Sources", icon: Database },
   { key: "teams", label: "Team Analytics", icon: BarChart3 },
   { key: "predictor", label: "Match Predictor", icon: Swords },
   { key: "simulator", label: "Simulator", icon: Dices },
@@ -58,6 +66,8 @@ export default function App() {
   const renderPage = () => {
     switch (page) {
       case "overview": return <OverviewPage />;
+      case "fixtures": return <FixturesPage />;
+      case "data": return <DataFreshnessPage />;
       case "updated": return <UpdatedPredictionsPage />;
       case "robustness": return <ModelRobustnessPage />;
       case "squads": return <SquadsPage />;

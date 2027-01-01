@@ -1,0 +1,284 @@
+{
+  "generated_at_utc": "2027-01-01T19:00:23.252525+00:00",
+  "reconciliation": {
+    "season_year": 2027,
+    "total_teams": 10,
+    "total_verified_players": 131,
+    "duplicate_conflicts": [],
+    "has_conflicts": false,
+    "all_overseas_compliant": true,
+    "teams": [
+      {
+        "team_id": "CSK",
+        "verified_count": 18,
+        "retained": 12,
+        "traded": 2,
+        "auction": 4,
+        "overseas_count": 7,
+        "overseas_cap_compliant": true,
+        "matched_registry_count": 14,
+        "registry_match_pct": 77.8,
+        "completeness_status": "complete_verified"
+      },
+      {
+        "team_id": "DC",
+        "verified_count": 14,
+        "retained": 11,
+        "traded": 2,
+        "auction": 1,
+        "overseas_count": 5,
+        "overseas_cap_compliant": true,
+        "matched_registry_count": 11,
+        "registry_match_pct": 78.6,
+        "completeness_status": "partial_verified_core"
+      },
+      {
+        "team_id": "GT",
+        "verified_count": 17,
+        "retained": 16,
+        "traded": 1,
+        "auction": 0,
+        "overseas_count": 5,
+        "overseas_cap_compliant": true,
+        "matched_registry_count": 16,
+        "registry_match_pct": 94.1,
+        "completeness_status": "partial_verified_core"
+      },
+      {
+        "team_id": "KKR",
+        "verified_count": 10,
+        "retained": 7,
+        "traded": 0,
+        "auction": 3,
+        "overseas_count": 3,
+        "overseas_cap_compliant": true,
+        "matched_registry_count": 6,
+        "registry_match_pct": 60.0,
+        "completeness_status": "partial_verified_core"
+      },
+      {
+        "team_id": "LSG",
+        "verified_count": 15,
+        "retained": 12,
+        "traded": 2,
+        "auction": 1,
+        "overseas_count": 4,
+        "overseas_cap_compliant": true,
+        "matched_registry_count": 10,
+        "registry_match_pct": 66.7,
+        "completeness_status": "partial_verified_core"
+      },
+      {
+        "team_id": "MI",
+        "verified_count": 15,
+        "retained": 13,
+        "traded": 1,
+        "auction": 1,
+        "overseas_count": 7,
+        "overseas_cap_compliant": true,
+        "matched_registry_count": 11,
+        "registry_match_pct": 73.3,
+        "completeness_status": "partial_verified_core"
+      },
+      {
+        "team_id": "PBKS",
+        "verified_count": 7,
+        "retained": 6,
+        "traded": 1,
+        "auction": 0,
+        "overseas_count": 2,
+        "overseas_cap_compliant": true,
+        "matched_registry_count": 5,
+        "registry_match_pct": 71.4,
+        "completeness_status": "partial_verified_core"
+      },
+      {
+        "team_id": "RCB",
+        "verified_count": 17,
+        "retained": 15,
+        "traded": 0,
+        "auction": 2,
+        "overseas_count": 7,
+        "overseas_cap_compliant": true,
+        "matched_registry_count": 14,
+        "registry_match_pct": 82.4,
+        "completeness_status": "partial_verified_core"
+      },
+      {
+        "team_id": "RR",
+        "verified_count": 7,
+        "retained": 5,
+        "traded": 2,
+        "auction": 0,
+        "overseas_count": 1,
+        "overseas_cap_compliant": true,
+        "matched_registry_count": 7,
+        "registry_match_pct": 100.0,
+        "completeness_status": "partial_verified_core"
+      },
+      {
+        "team_id": "SRH",
+        "verified_count": 11,
+        "retained": 5,
+        "traded": 1,
+        "auction": 5,
+        "overseas_count": 6,
+        "overseas_cap_compliant": true,
+        "matched_registry_count": 8,
+        "registry_match_pct": 72.7,
+        "completeness_status": "partial_verified_core"
+      }
+    ],
+    "metadata": {
+      "season_year": 2027,
+      "retention_announced_date": "2026-11-18",
+      "auction_date": "2026-12-16",
+      "auction_venue": "ITC Grand Goa",
+      "tournament_window": {
+        "start": "2027-03-27",
+        "end": "2027-05-30"
+      },
+      "expected_matches": 74,
+      "official_schedule_status": "unavailable_not_yet_published",
+      "total_players_retained_official": 184,
+      "total_players_bought_auction_official": 68,
+      "retrieved_at_utc": "2027-01-01T18:30:00Z",
+      "sources": [
+        {
+          "name": "IPL Official Website",
+          "url": "https://www.iplt20.com/"
+        },
+        {
+          "name": "Wikipedia - 2027 Indian Premier League",
+          "url": "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+        },
+        {
+          "name": "Wisden / Crex / NDTV / CricketWorld cross-check",
+          "url": "https://wisden.com/"
+        }
+      ],
+      "verification_note": "Includes verified retained, traded, and auction-acquired players across all 10 franchises. Unverified bench additions are omitted rather than invented."
+    }
+  },
+  "fixtures_status": {
+    "official_schedule_published": false,
+    "schedule_status": "unavailable_not_yet_published",
+    "fallback_mode": "illustrative_simulation_only",
+    "expected_tournament_window": {
+      "start": "2027-03-27",
+      "end": "2027-05-30"
+    },
+    "expected_total_matches": 74,
+    "source_url": "https://www.iplt20.com/",
+    "checked_at_utc": "2027-01-01T19:00:23.186695+00:00",
+    "fixture_count": 0,
+    "fixtures": [],
+    "validation_issues": [],
+    "changes_from_previous": [],
+    "version_hash": null
+  },
+  "availability_summary": {
+    "total_players": 131,
+    "status_counts": {
+      "confirmed_retained": 56,
+      "unknown_debut": 29,
+      "overseas_duty_uncertainty": 33,
+      "unconfirmed_trade_or_auction": 13
+    },
+    "no_fabricated_injuries_policy": true
+  },
+  "data_freshness": {
+    "checked_at_utc": "2027-01-01T19:00:23.190579+00:00",
+    "overall_status": "healthy_awaiting_official_2027_schedule",
+    "artifacts": [
+      {
+        "name": "Historical Matches (Canonical)",
+        "status": "verified_historical",
+        "exists": true,
+        "size_bytes": 76740,
+        "sha256_short": "5994B860A0A601D1",
+        "last_modified_utc": "2027-01-01T15:28:44.766932+00:00"
+      },
+      {
+        "name": "Historical Deliveries (Canonical)",
+        "status": "verified_historical",
+        "exists": true,
+        "size_bytes": 3748631,
+        "sha256_short": "B41B28D14A697977",
+        "last_modified_utc": "2027-01-01T15:29:00.896218+00:00"
+      },
+      {
+        "name": "Player Intelligence (<=2026-05-31)",
+        "status": "verified_historical",
+        "exists": true,
+        "size_bytes": 170383,
+        "sha256_short": "53DA715B29EC4952",
+        "last_modified_utc": "2027-01-01T18:31:25.305988+00:00"
+      },
+      {
+        "name": "IPL 2027 Verified Squads",
+        "status": "verified_snapshot",
+        "exists": true,
+        "size_bytes": 48656,
+        "sha256_short": "FB2ACF699B9F11F1",
+        "last_modified_utc": "2027-01-01T18:31:19.534674+00:00"
+      },
+      {
+        "name": "Phase 3 Elo Baseline Model",
+        "status": "verified_model",
+        "exists": true,
+        "size_bytes": 2049,
+        "sha256_short": "044B52B0070157EF",
+        "last_modified_utc": "2027-01-01T17:08:36.901036+00:00"
+      },
+      {
+        "name": "Phase 4 Simulation Output",
+        "status": "illustrative_simulation",
+        "exists": true,
+        "size_bytes": 67363,
+        "sha256_short": "E197335358495558",
+        "last_modified_utc": "2027-01-01T17:36:26.584077+00:00"
+      },
+      {
+        "name": "Phase 5 Backtest Output",
+        "status": "verified_backtest",
+        "exists": true,
+        "size_bytes": 57152,
+        "sha256_short": "81F1BEC6BE3AEFC3",
+        "last_modified_utc": "2027-01-01T18:02:42.142883+00:00"
+      },
+      {
+        "name": "Phase 8 Robustness Output",
+        "status": "verified_validation",
+        "exists": true,
+        "size_bytes": 23919,
+        "sha256_short": "467C88F4CD9EDACE",
+        "last_modified_utc": "2027-01-01T18:53:19.719579+00:00"
+      }
+    ],
+    "external_sources": [
+      {
+        "source_name": "Cricsheet IPL JSON (Historical)",
+        "url": "https://cricsheet.org/downloads/ipl_json.zip",
+        "coverage": "2008-04-18 to 2026-05-31 (1,243 matches)",
+        "confidence": "official_upstream",
+        "status": "loaded"
+      },
+      {
+        "source_name": "Official IPL Website (2027 Squads)",
+        "url": "https://www.iplt20.com/",
+        "coverage": "Retentions (Nov 18, 2026) & Auction (Dec 16, 2026)",
+        "confidence": "verified_snapshot",
+        "status": "partial_core_loaded"
+      },
+      {
+        "source_name": "Official IPL 2027 Fixture Schedule",
+        "url": "https://www.iplt20.com/matches/schedule/men",
+        "coverage": "Window: 2027-03-27 to 2027-05-30 (74 matches expected)",
+        "confidence": "official_upstream",
+        "status": "awaiting_publication"
+      }
+    ],
+    "safety_policy": "Never replaces verified snapshots with failed, empty, or lower-confidence fetches."
+  }
+}
