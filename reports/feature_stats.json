@@ -1,0 +1,266 @@
+{
+  "generated_at_utc": "2027-01-01T15:42:22.251442+00:00",
+  "tables": {
+    "elo_history": {
+      "rows": 1243,
+      "columns": 13,
+      "parquet_bytes": 102449,
+      "columns_with_nulls_count": 0,
+      "null_pct_by_col": {}
+    },
+    "team_match_features": {
+      "rows": 2486,
+      "columns": 45,
+      "parquet_bytes": 593148,
+      "columns_with_nulls_count": 32,
+      "null_pct_by_col": {
+        "win_rate_career": 0.6,
+        "win_rate_last5": 0.6,
+        "win_rate_last10": 0.6,
+        "runs_per_inn_career": 0.6,
+        "runs_per_inn_last5": 0.6,
+        "runs_per_inn_last10": 0.6,
+        "runs_std_last10": 1.81,
+        "bat_avg_career": 0.6,
+        "bat_sr_career": 0.6,
+        "bat_boundary_pct_career": 0.6,
+        "bat_dismissal_rate_career": 0.6,
+        "bat_pp_rpo": 0.6,
+        "bat_mid_rpo": 0.6,
+        "bat_death_rpo": 0.68,
+        "wkts_per_inn_career": 0.6,
+        "wkts_per_inn_last5": 0.6,
+        "wkts_per_inn_last10": 0.6,
+        "wkts_std_last10": 1.81,
+        "bowl_econ_career": 0.6,
+        "bowl_econ_last5": 0.6,
+        "bowl_econ_last10": 0.6,
+        "bowl_sr_career": 0.6,
+        "bowl_dot_pct_career": 0.6,
+        "bowl_boundary_conceded_pct": 0.6,
+        "bowl_pp_econ": 0.6,
+        "bowl_mid_econ": 0.6,
+        "bowl_death_econ": 0.6,
+        "venue_win_rate_prior": 13.52,
+        "venue_avg_score_prior": 13.52,
+        "h2h_win_rate_prior": 6.68,
+        "h2h_win_rate_last5": 6.68,
+        "target_win": 0.72
+      }
+    },
+    "player_match_features": {
+      "rows": 26703,
+      "columns": 32,
+      "parquet_bytes": 1863651,
+      "columns_with_nulls_count": 18,
+      "null_pct_by_col": {
+        "bat_avg_prior": 10.29,
+        "bat_sr_prior": 23.81,
+        "bat_boundary_pct_prior": 23.81,
+        "bat_runs_last5_mean": 6.68,
+        "bat_sr_last5": 6.68,
+        "bat_runs_std_last10": 16.41,
+        "bat_pp_sr": 40.33,
+        "bat_mid_sr": 18.68,
+        "bat_death_sr": 10.86,
+        "bowl_econ_prior": 38.18,
+        "bowl_sr_prior": 36.11,
+        "bowl_dot_pct_prior": 38.18,
+        "bowl_wickets_last5_mean": 29.59,
+        "bowl_econ_last5": 29.59,
+        "bowl_wickets_std_last10": 38.84,
+        "bowl_pp_econ": 41.44,
+        "bowl_mid_econ": 32.68,
+        "bowl_death_econ": 37.47
+      }
+    },
+    "venue_features": {
+      "rows": 1243,
+      "columns": 16,
+      "parquet_bytes": 111852,
+      "columns_with_nulls_count": 10,
+      "null_pct_by_col": {
+        "venue_chase_win_rate": 3.14,
+        "venue_bat_first_win_rate": 3.14,
+        "venue_avg_inn1_score": 3.14,
+        "venue_avg_inn2_score": 3.14,
+        "venue_avg_wickets_per_inn": 3.14,
+        "venue_boundary_pct": 3.14,
+        "venue_dot_pct": 3.14,
+        "venue_pp_rpo": 3.14,
+        "venue_mid_rpo": 3.14,
+        "venue_death_rpo": 3.14
+      }
+    },
+    "historical_feature_dataset": {
+      "rows": 1243,
+      "columns": 109,
+      "parquet_bytes": 815414,
+      "columns_with_nulls_count": 85,
+      "null_pct_by_col": {
+        "t1_win_rate_career": 0.64,
+        "t1_win_rate_last5": 0.64,
+        "t1_win_rate_last10": 0.64,
+        "t1_runs_per_inn_career": 0.64,
+        "t1_runs_per_inn_last5": 0.64,
+        "t1_runs_per_inn_last10": 0.64,
+        "t1_runs_std_last10": 1.77,
+        "t1_bat_avg_career": 0.64,
+        "t1_bat_sr_career": 0.64,
+        "t1_bat_boundary_pct_career": 0.64,
+        "t1_bat_dismissal_rate_career": 0.64,
+        "t1_bat_pp_rpo": 0.64,
+        "t1_bat_mid_rpo": 0.64,
+        "t1_bat_death_rpo": 0.72,
+        "t1_wkts_per_inn_career": 0.64,
+        "t1_wkts_per_inn_last5": 0.64,
+        "t1_wkts_per_inn_last10": 0.64,
+        "t1_wkts_std_last10": 1.77,
+        "t1_bowl_econ_career": 0.64,
+        "t1_bowl_econ_last5": 0.64,
+        "t1_bowl_econ_last10": 0.64,
+        "t1_bowl_sr_career": 0.64,
+        "t1_bowl_dot_pct_career": 0.64,
+        "t1_bowl_boundary_conceded_pct": 0.64,
+        "t1_bowl_pp_econ": 0.64,
+        "t1_bowl_mid_econ": 0.64,
+        "t1_bowl_death_econ": 0.64,
+        "t1_venue_win_rate_prior": 7.08,
+        "t1_venue_avg_score_prior": 7.08,
+        "t1_h2h_win_rate_prior": 6.68,
+        "t1_h2h_win_rate_last5": 6.68,
+        "t2_win_rate_career": 0.56,
+        "t2_win_rate_last5": 0.56,
+        "t2_win_rate_last10": 0.56,
+        "t2_runs_per_inn_career": 0.56,
+        "t2_runs_per_inn_last5": 0.56,
+        "t2_runs_per_inn_last10": 0.56,
+        "t2_runs_std_last10": 1.85,
+        "t2_bat_avg_career": 0.56,
+        "t2_bat_sr_career": 0.56,
+        "t2_bat_boundary_pct_career": 0.56,
+        "t2_bat_dismissal_rate_career": 0.56,
+        "t2_bat_pp_rpo": 0.56,
+        "t2_bat_mid_rpo": 0.56,
+        "t2_bat_death_rpo": 0.64,
+        "t2_wkts_per_inn_career": 0.56,
+        "t2_wkts_per_inn_last5": 0.56,
+        "t2_wkts_per_inn_last10": 0.56,
+        "t2_wkts_std_last10": 1.85,
+        "t2_bowl_econ_career": 0.56,
+        "t2_bowl_econ_last5": 0.56,
+        "t2_bowl_econ_last10": 0.56,
+        "t2_bowl_sr_career": 0.56,
+        "t2_bowl_dot_pct_career": 0.56,
+        "t2_bowl_boundary_conceded_pct": 0.56,
+        "t2_bowl_pp_econ": 0.56,
+        "t2_bowl_mid_econ": 0.56,
+        "t2_bowl_death_econ": 0.56,
+        "t2_venue_win_rate_prior": 19.95,
+        "t2_venue_avg_score_prior": 19.95,
+        "t2_h2h_win_rate_prior": 6.68,
+        "t2_h2h_win_rate_last5": 6.68,
+        "diff_win_rate_career": 0.88,
+        "diff_win_rate_last5": 0.88,
+        "diff_win_rate_last10": 0.88,
+        "diff_runs_per_inn_last5": 0.88,
+        "diff_bowl_econ_last5": 0.88,
+        "diff_bat_sr_career": 0.88,
+        "diff_bowl_econ_career": 0.88,
+        "diff_bat_death_rpo": 1.05,
+        "diff_bowl_death_econ": 0.88,
+        "h2h_team1_win_rate_prior": 6.68,
+        "h2h_team1_win_rate_last5": 6.68,
+        "venue_chase_win_rate": 3.14,
+        "venue_bat_first_win_rate": 3.14,
+        "venue_avg_inn1_score": 3.14,
+        "venue_avg_inn2_score": 3.14,
+        "venue_avg_wickets_per_inn": 3.14,
+        "venue_boundary_pct": 3.14,
+        "venue_dot_pct": 3.14,
+        "venue_pp_rpo": 3.14,
+        "venue_mid_rpo": 3.14,
+        "venue_death_rpo": 3.14,
+        "target_winner_key": 2.01,
+        "target_team1_win": 0.72
+      }
+    }
+  },
+  "final_elo_snapshot_end_2026": [
+    {
+      "team_key": "RCB",
+      "last_match_date": "2026-05-31",
+      "elo_post_2026": 1589.02
+    },
+    {
+      "team_key": "GT",
+      "last_match_date": "2026-05-31",
+      "elo_post_2026": 1544.7
+    },
+    {
+      "team_key": "RPS",
+      "last_match_date": "2017-05-21",
+      "elo_post_2026": 1533.88
+    },
+    {
+      "team_key": "SRH",
+      "last_match_date": "2026-05-27",
+      "elo_post_2026": 1530.57
+    },
+    {
+      "team_key": "DC",
+      "last_match_date": "2026-05-24",
+      "elo_post_2026": 1504.36
+    },
+    {
+      "team_key": "PBKS",
+      "last_match_date": "2026-05-23",
+      "elo_post_2026": 1503.93
+    },
+    {
+      "team_key": "RR",
+      "last_match_date": "2026-05-29",
+      "elo_post_2026": 1499.42
+    },
+    {
+      "team_key": "KKR",
+      "last_match_date": "2026-05-24",
+      "elo_post_2026": 1491.27
+    },
+    {
+      "team_key": "KTK",
+      "last_match_date": "2011-05-18",
+      "elo_post_2026": 1481.39
+    },
+    {
+      "team_key": "GL",
+      "last_match_date": "2017-05-13",
+      "elo_post_2026": 1457.46
+    },
+    {
+      "team_key": "CSK",
+      "last_match_date": "2026-05-21",
+      "elo_post_2026": 1457.37
+    },
+    {
+      "team_key": "MI",
+      "last_match_date": "2026-05-24",
+      "elo_post_2026": 1444.42
+    },
+    {
+      "team_key": "LSG",
+      "last_match_date": "2026-05-23",
+      "elo_post_2026": 1441.95
+    },
+    {
+      "team_key": "DCH",
+      "last_match_date": "2012-05-20",
+      "elo_post_2026": 1436.26
+    },
+    {
+      "team_key": "PWI",
+      "last_match_date": "2013-05-19",
+      "elo_post_2026": 1386.53
+    }
+  ]
+}

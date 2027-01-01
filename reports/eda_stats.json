@@ -1,0 +1,1211 @@
+{
+  "generated_at_utc": "2027-01-01T15:41:01.669680+00:00",
+  "total_matches": 1243,
+  "decisive_normal_matches": 1218,
+  "team_win_summary": [
+    {
+      "team_key": "GT",
+      "decisive_matches": 77,
+      "wins": 47,
+      "win_pct": 61.04
+    },
+    {
+      "team_key": "CSK",
+      "decisive_matches": 264,
+      "wins": 148,
+      "win_pct": 56.06
+    },
+    {
+      "team_key": "MI",
+      "decisive_matches": 287,
+      "wins": 155,
+      "win_pct": 54.01
+    },
+    {
+      "team_key": "KKR",
+      "decisive_matches": 271,
+      "wins": 140,
+      "win_pct": 51.66
+    },
+    {
+      "team_key": "RCB",
+      "decisive_matches": 280,
+      "wins": 143,
+      "win_pct": 51.07
+    },
+    {
+      "team_key": "RR",
+      "decisive_matches": 245,
+      "wins": 123,
+      "win_pct": 50.2
+    },
+    {
+      "team_key": "RPS",
+      "decisive_matches": 30,
+      "wins": 15,
+      "win_pct": 50.0
+    },
+    {
+      "team_key": "SRH",
+      "decisive_matches": 206,
+      "wins": 102,
+      "win_pct": 49.51
+    },
+    {
+      "team_key": "LSG",
+      "decisive_matches": 70,
+      "wins": 34,
+      "win_pct": 48.57
+    },
+    {
+      "team_key": "PBKS",
+      "decisive_matches": 271,
+      "wins": 126,
+      "win_pct": 46.49
+    },
+    {
+      "team_key": "DC",
+      "decisive_matches": 272,
+      "wins": 125,
+      "win_pct": 45.96
+    },
+    {
+      "team_key": "GL",
+      "decisive_matches": 29,
+      "wins": 13,
+      "win_pct": 44.83
+    },
+    {
+      "team_key": "KTK",
+      "decisive_matches": 14,
+      "wins": 6,
+      "win_pct": 42.86
+    },
+    {
+      "team_key": "DCH",
+      "decisive_matches": 75,
+      "wins": 29,
+      "win_pct": 38.67
+    },
+    {
+      "team_key": "PWI",
+      "decisive_matches": 45,
+      "wins": 12,
+      "win_pct": 26.67
+    }
+  ],
+  "historical_franchise_summary": [
+    {
+      "franchise_id": "RCB",
+      "decisive_matches": 46,
+      "wins": 29,
+      "win_pct": 63.04
+    },
+    {
+      "franchise_id": "GT",
+      "decisive_matches": 77,
+      "wins": 47,
+      "win_pct": 61.04
+    },
+    {
+      "franchise_id": "CSK",
+      "decisive_matches": 264,
+      "wins": 148,
+      "win_pct": 56.06
+    },
+    {
+      "franchise_id": "MI",
+      "decisive_matches": 287,
+      "wins": 155,
+      "win_pct": 54.01
+    },
+    {
+      "franchise_id": "KKR",
+      "decisive_matches": 271,
+      "wins": 140,
+      "win_pct": 51.66
+    },
+    {
+      "franchise_id": "DC",
+      "decisive_matches": 114,
+      "wins": 58,
+      "win_pct": 50.88
+    },
+    {
+      "franchise_id": "RR",
+      "decisive_matches": 245,
+      "wins": 123,
+      "win_pct": 50.2
+    },
+    {
+      "franchise_id": "RPS",
+      "decisive_matches": 30,
+      "wins": 15,
+      "win_pct": 50.0
+    },
+    {
+      "franchise_id": "SRH",
+      "decisive_matches": 206,
+      "wins": 102,
+      "win_pct": 49.51
+    },
+    {
+      "franchise_id": "RCB_BLR",
+      "decisive_matches": 234,
+      "wins": 114,
+      "win_pct": 48.72
+    },
+    {
+      "franchise_id": "LSG",
+      "decisive_matches": 70,
+      "wins": 34,
+      "win_pct": 48.57
+    },
+    {
+      "franchise_id": "PBKS",
+      "decisive_matches": 85,
+      "wins": 41,
+      "win_pct": 48.24
+    },
+    {
+      "franchise_id": "KXIP",
+      "decisive_matches": 186,
+      "wins": 85,
+      "win_pct": 45.7
+    },
+    {
+      "franchise_id": "GL",
+      "decisive_matches": 29,
+      "wins": 13,
+      "win_pct": 44.83
+    },
+    {
+      "franchise_id": "KTK",
+      "decisive_matches": 14,
+      "wins": 6,
+      "win_pct": 42.86
+    },
+    {
+      "franchise_id": "DD",
+      "decisive_matches": 158,
+      "wins": 67,
+      "win_pct": 42.41
+    },
+    {
+      "franchise_id": "DCH",
+      "decisive_matches": 75,
+      "wins": 29,
+      "win_pct": 38.67
+    },
+    {
+      "franchise_id": "PWI",
+      "decisive_matches": 45,
+      "wins": 12,
+      "win_pct": 26.67
+    }
+  ],
+  "team_batting_summary": [
+    {
+      "bat_key": "GT",
+      "innings": 77,
+      "runs": 13743,
+      "balls": 8999,
+      "wickets": 416,
+      "boundaries": 1758,
+      "runs_per_inn": 178.48,
+      "strike_rate": 152.72,
+      "boundary_pct": 19.54
+    },
+    {
+      "bat_key": "LSG",
+      "innings": 72,
+      "runs": 12753,
+      "balls": 8474,
+      "wickets": 451,
+      "boundaries": 1615,
+      "runs_per_inn": 177.12,
+      "strike_rate": 150.5,
+      "boundary_pct": 19.06
+    },
+    {
+      "bat_key": "SRH",
+      "innings": 210,
+      "runs": 34603,
+      "balls": 24379,
+      "wickets": 1238,
+      "boundaries": 4208,
+      "runs_per_inn": 164.78,
+      "strike_rate": 141.94,
+      "boundary_pct": 17.26
+    },
+    {
+      "bat_key": "CSK",
+      "innings": 265,
+      "runs": 43591,
+      "balls": 31044,
+      "wickets": 1422,
+      "boundaries": 5349,
+      "runs_per_inn": 164.49,
+      "strike_rate": 140.42,
+      "boundary_pct": 17.23
+    },
+    {
+      "bat_key": "PBKS",
+      "innings": 277,
+      "runs": 45526,
+      "balls": 31980,
+      "wickets": 1699,
+      "boundaries": 5761,
+      "runs_per_inn": 164.35,
+      "strike_rate": 142.36,
+      "boundary_pct": 18.01
+    },
+    {
+      "bat_key": "MI",
+      "innings": 291,
+      "runs": 47598,
+      "balls": 33777,
+      "wickets": 1744,
+      "boundaries": 6064,
+      "runs_per_inn": 163.57,
+      "strike_rate": 140.92,
+      "boundary_pct": 17.95
+    },
+    {
+      "bat_key": "GL",
+      "innings": 30,
+      "runs": 4856,
+      "balls": 3448,
+      "wickets": 188,
+      "boundaries": 615,
+      "runs_per_inn": 161.87,
+      "strike_rate": 140.84,
+      "boundary_pct": 17.84
+    },
+    {
+      "bat_key": "RCB",
+      "innings": 286,
+      "runs": 46291,
+      "balls": 32457,
+      "wickets": 1649,
+      "boundaries": 5814,
+      "runs_per_inn": 161.86,
+      "strike_rate": 142.62,
+      "boundary_pct": 17.91
+    },
+    {
+      "bat_key": "RR",
+      "innings": 250,
+      "runs": 40391,
+      "balls": 28815,
+      "wickets": 1501,
+      "boundaries": 5116,
+      "runs_per_inn": 161.56,
+      "strike_rate": 140.17,
+      "boundary_pct": 17.75
+    },
+    {
+      "bat_key": "DC",
+      "innings": 280,
+      "runs": 44210,
+      "balls": 32033,
+      "wickets": 1694,
+      "boundaries": 5526,
+      "runs_per_inn": 157.89,
+      "strike_rate": 138.01,
+      "boundary_pct": 17.25
+    },
+    {
+      "bat_key": "KKR",
+      "innings": 278,
+      "runs": 43606,
+      "balls": 31292,
+      "wickets": 1646,
+      "boundaries": 5531,
+      "runs_per_inn": 156.86,
+      "strike_rate": 139.35,
+      "boundary_pct": 17.68
+    },
+    {
+      "bat_key": "DCH",
+      "innings": 75,
+      "runs": 11463,
+      "balls": 8797,
+      "wickets": 484,
+      "boundaries": 1357,
+      "runs_per_inn": 152.84,
+      "strike_rate": 130.31,
+      "boundary_pct": 15.43
+    },
+    {
+      "bat_key": "RPS",
+      "innings": 30,
+      "runs": 4533,
+      "balls": 3372,
+      "wickets": 158,
+      "boundaries": 525,
+      "runs_per_inn": 151.1,
+      "strike_rate": 134.43,
+      "boundary_pct": 15.57
+    },
+    {
+      "bat_key": "PWI",
+      "innings": 45,
+      "runs": 6358,
+      "balls": 5298,
+      "wickets": 298,
+      "boundaries": 721,
+      "runs_per_inn": 141.29,
+      "strike_rate": 120.01,
+      "boundary_pct": 13.61
+    },
+    {
+      "bat_key": "KTK",
+      "innings": 14,
+      "runs": 1901,
+      "balls": 1521,
+      "wickets": 86,
+      "boundaries": 223,
+      "runs_per_inn": 135.79,
+      "strike_rate": 124.98,
+      "boundary_pct": 14.66
+    }
+  ],
+  "team_bowling_summary": [
+    {
+      "bowl_key": "KTK",
+      "innings": 14,
+      "runs_conceded": 1940,
+      "legal_balls": 1555,
+      "wickets": 62,
+      "dot_balls": 657,
+      "economy": 7.49,
+      "dot_pct": 42.25,
+      "wkts_per_inn": 4.43
+    },
+    {
+      "bowl_key": "PWI",
+      "innings": 46,
+      "runs_conceded": 6722,
+      "legal_balls": 5311,
+      "wickets": 219,
+      "dot_balls": 2018,
+      "economy": 7.59,
+      "dot_pct": 38.0,
+      "wkts_per_inn": 4.76
+    },
+    {
+      "bowl_key": "DCH",
+      "innings": 75,
+      "runs_conceded": 11336,
+      "legal_balls": 8710,
+      "wickets": 408,
+      "dot_balls": 3504,
+      "economy": 7.81,
+      "dot_pct": 40.23,
+      "wkts_per_inn": 5.44
+    },
+    {
+      "bowl_key": "RPS",
+      "innings": 30,
+      "runs_conceded": 4481,
+      "legal_balls": 3420,
+      "wickets": 170,
+      "dot_balls": 1296,
+      "economy": 7.86,
+      "dot_pct": 37.89,
+      "wkts_per_inn": 5.67
+    },
+    {
+      "bowl_key": "CSK",
+      "innings": 266,
+      "runs_conceded": 41436,
+      "legal_balls": 30659,
+      "wickets": 1516,
+      "dot_balls": 11631,
+      "economy": 8.11,
+      "dot_pct": 37.94,
+      "wkts_per_inn": 5.7
+    },
+    {
+      "bowl_key": "KKR",
+      "innings": 277,
+      "runs_conceded": 42885,
+      "legal_balls": 31645,
+      "wickets": 1489,
+      "dot_balls": 12013,
+      "economy": 8.13,
+      "dot_pct": 37.96,
+      "wkts_per_inn": 5.38
+    },
+    {
+      "bowl_key": "MI",
+      "innings": 291,
+      "runs_conceded": 45746,
+      "legal_balls": 33620,
+      "wickets": 1637,
+      "dot_balls": 12823,
+      "economy": 8.16,
+      "dot_pct": 38.14,
+      "wkts_per_inn": 5.63
+    },
+    {
+      "bowl_key": "DC",
+      "innings": 279,
+      "runs_conceded": 44401,
+      "legal_balls": 31969,
+      "wickets": 1476,
+      "dot_balls": 11764,
+      "economy": 8.33,
+      "dot_pct": 36.8,
+      "wkts_per_inn": 5.29
+    },
+    {
+      "bowl_key": "RR",
+      "innings": 251,
+      "runs_conceded": 40174,
+      "legal_balls": 28825,
+      "wickets": 1316,
+      "dot_balls": 10621,
+      "economy": 8.36,
+      "dot_pct": 36.85,
+      "wkts_per_inn": 5.24
+    },
+    {
+      "bowl_key": "RCB",
+      "innings": 285,
+      "runs_conceded": 45432,
+      "legal_balls": 32510,
+      "wickets": 1556,
+      "dot_balls": 12157,
+      "economy": 8.38,
+      "dot_pct": 37.39,
+      "wkts_per_inn": 5.46
+    },
+    {
+      "bowl_key": "SRH",
+      "innings": 211,
+      "runs_conceded": 34054,
+      "legal_balls": 24303,
+      "wickets": 1155,
+      "dot_balls": 8969,
+      "economy": 8.41,
+      "dot_pct": 36.9,
+      "wkts_per_inn": 5.47
+    },
+    {
+      "bowl_key": "PBKS",
+      "innings": 277,
+      "runs_conceded": 44800,
+      "legal_balls": 31448,
+      "wickets": 1454,
+      "dot_balls": 11496,
+      "economy": 8.55,
+      "dot_pct": 36.56,
+      "wkts_per_inn": 5.25
+    },
+    {
+      "bowl_key": "GL",
+      "innings": 30,
+      "runs_conceded": 5005,
+      "legal_balls": 3442,
+      "wickets": 131,
+      "dot_balls": 1157,
+      "economy": 8.72,
+      "dot_pct": 33.61,
+      "wkts_per_inn": 4.37
+    },
+    {
+      "bowl_key": "GT",
+      "innings": 77,
+      "runs_conceded": 13224,
+      "legal_balls": 8829,
+      "wickets": 480,
+      "dot_balls": 3310,
+      "economy": 8.99,
+      "dot_pct": 37.49,
+      "wkts_per_inn": 6.23
+    },
+    {
+      "bowl_key": "LSG",
+      "innings": 71,
+      "runs_conceded": 12645,
+      "legal_balls": 8219,
+      "wickets": 391,
+      "dot_balls": 2887,
+      "economy": 9.23,
+      "dot_pct": 35.13,
+      "wkts_per_inn": 5.51
+    }
+  ],
+  "top_batters": [
+    {
+      "player_id": "ba607b88",
+      "player_name": "V Kohli",
+      "innings": 275,
+      "runs": 9336,
+      "balls": 6926,
+      "dismissals": 231,
+      "fours": 845,
+      "sixes": 317,
+      "sr": 134.8,
+      "avg": 40.42
+    },
+    {
+      "player_id": "740742ef",
+      "player_name": "RG Sharma",
+      "innings": 275,
+      "runs": 7329,
+      "balls": 5514,
+      "dismissals": 245,
+      "fours": 661,
+      "sixes": 324,
+      "sr": 132.92,
+      "avg": 29.91
+    },
+    {
+      "player_id": "0a476045",
+      "player_name": "S Dhawan",
+      "innings": 221,
+      "runs": 6769,
+      "balls": 5324,
+      "dismissals": 193,
+      "fours": 768,
+      "sixes": 153,
+      "sr": 127.14,
+      "avg": 35.07
+    },
+    {
+      "player_id": "dcce6f09",
+      "player_name": "DA Warner",
+      "innings": 184,
+      "runs": 6565,
+      "balls": 4697,
+      "dismissals": 162,
+      "fours": 663,
+      "sixes": 236,
+      "sr": 139.77,
+      "avg": 40.52
+    },
+    {
+      "player_id": "b17e2f24",
+      "player_name": "KL Rahul",
+      "innings": 149,
+      "runs": 5815,
+      "balls": 4179,
+      "dismissals": 125,
+      "fours": 508,
+      "sixes": 239,
+      "sr": 139.15,
+      "avg": 46.52
+    },
+    {
+      "player_id": "1dc12ab9",
+      "player_name": "SK Raina",
+      "innings": 200,
+      "runs": 5528,
+      "balls": 4043,
+      "dismissals": 170,
+      "fours": 506,
+      "sixes": 203,
+      "sr": 136.73,
+      "avg": 32.52
+    },
+    {
+      "player_id": "4a8a2e3b",
+      "player_name": "MS Dhoni",
+      "innings": 241,
+      "runs": 5439,
+      "balls": 3957,
+      "dismissals": 142,
+      "fours": 375,
+      "sixes": 264,
+      "sr": 137.45,
+      "avg": 38.3
+    },
+    {
+      "player_id": "29e95537",
+      "player_name": "AM Rahane",
+      "innings": 197,
+      "runs": 5367,
+      "balls": 4273,
+      "dismissals": 178,
+      "fours": 540,
+      "sixes": 141,
+      "sr": 125.6,
+      "avg": 30.15
+    },
+    {
+      "player_id": "a4cc73aa",
+      "player_name": "SV Samson",
+      "innings": 185,
+      "runs": 5181,
+      "balls": 3671,
+      "dismissals": 163,
+      "fours": 432,
+      "sixes": 243,
+      "sr": 141.13,
+      "avg": 31.79
+    },
+    {
+      "player_id": "c4487b84",
+      "player_name": "AB de Villiers",
+      "innings": 170,
+      "runs": 5162,
+      "balls": 3403,
+      "dismissals": 130,
+      "fours": 413,
+      "sixes": 251,
+      "sr": 151.69,
+      "avg": 39.71
+    },
+    {
+      "player_id": "db584dad",
+      "player_name": "CH Gayle",
+      "innings": 141,
+      "runs": 4965,
+      "balls": 3333,
+      "dismissals": 125,
+      "fours": 405,
+      "sixes": 357,
+      "sr": 148.96,
+      "avg": 39.72
+    },
+    {
+      "player_id": "1c17e270",
+      "player_name": "RV Uthappa",
+      "innings": 197,
+      "runs": 4952,
+      "balls": 3799,
+      "dismissals": 180,
+      "fours": 481,
+      "sixes": 182,
+      "sr": 130.35,
+      "avg": 27.51
+    },
+    {
+      "player_id": "c03f1114",
+      "player_name": "KD Karthik",
+      "innings": 233,
+      "runs": 4842,
+      "balls": 3577,
+      "dismissals": 184,
+      "fours": 466,
+      "sixes": 161,
+      "sr": 135.36,
+      "avg": 26.32
+    },
+    {
+      "player_id": "3355b542",
+      "player_name": "F du Plessis",
+      "innings": 147,
+      "runs": 4773,
+      "balls": 3515,
+      "dismissals": 136,
+      "fours": 440,
+      "sixes": 174,
+      "sr": 135.79,
+      "avg": 35.1
+    },
+    {
+      "player_id": "99b75528",
+      "player_name": "JC Buttler",
+      "innings": 136,
+      "runs": 4646,
+      "balls": 3103,
+      "dismissals": 117,
+      "fours": 459,
+      "sixes": 211,
+      "sr": 149.73,
+      "avg": 39.71
+    }
+  ],
+  "top_bowlers": [
+    {
+      "player_id": "57ee1fde",
+      "player_name": "YS Chahal",
+      "innings": 184,
+      "wickets": 233,
+      "runs": 5417,
+      "legal_balls": 4037,
+      "dots": 1376,
+      "economy": 8.05,
+      "bowl_sr": 17.33
+    },
+    {
+      "player_id": "2e81a32d",
+      "player_name": "B Kumar",
+      "innings": 206,
+      "wickets": 226,
+      "runs": 5913,
+      "legal_balls": 4600,
+      "dots": 2004,
+      "economy": 7.71,
+      "bowl_sr": 20.35
+    },
+    {
+      "player_id": "9d430b40",
+      "player_name": "SP Narine",
+      "innings": 200,
+      "wickets": 207,
+      "runs": 5261,
+      "legal_balls": 4651,
+      "dots": 1857,
+      "economy": 6.79,
+      "bowl_sr": 22.47
+    },
+    {
+      "player_id": "98ae73b1",
+      "player_name": "PP Chawla",
+      "innings": 191,
+      "wickets": 192,
+      "runs": 5108,
+      "legal_balls": 3850,
+      "dots": 1358,
+      "economy": 7.96,
+      "bowl_sr": 20.05
+    },
+    {
+      "player_id": "462411b3",
+      "player_name": "JJ Bumrah",
+      "innings": 158,
+      "wickets": 187,
+      "runs": 4441,
+      "legal_balls": 3631,
+      "dots": 1531,
+      "economy": 7.34,
+      "bowl_sr": 19.42
+    },
+    {
+      "player_id": "495d42a5",
+      "player_name": "R Ashwin",
+      "innings": 217,
+      "wickets": 187,
+      "runs": 5652,
+      "legal_balls": 4710,
+      "dots": 1663,
+      "economy": 7.2,
+      "bowl_sr": 25.19
+    },
+    {
+      "player_id": "87e562a9",
+      "player_name": "DJ Bravo",
+      "innings": 158,
+      "wickets": 183,
+      "runs": 4360,
+      "legal_balls": 3120,
+      "dots": 1054,
+      "economy": 8.38,
+      "bowl_sr": 17.05
+    },
+    {
+      "player_id": "fe93fd9d",
+      "player_name": "RA Jadeja",
+      "innings": 237,
+      "wickets": 180,
+      "runs": 5465,
+      "legal_balls": 4254,
+      "dots": 1391,
+      "economy": 7.71,
+      "bowl_sr": 23.63
+    },
+    {
+      "player_id": "5f547c8b",
+      "player_name": "Rashid Khan",
+      "innings": 153,
+      "wickets": 179,
+      "runs": 4282,
+      "legal_balls": 3530,
+      "dots": 1316,
+      "economy": 7.28,
+      "bowl_sr": 19.72
+    },
+    {
+      "player_id": "6b19d823",
+      "player_name": "A Mishra",
+      "innings": 162,
+      "wickets": 174,
+      "runs": 4145,
+      "legal_balls": 3371,
+      "dots": 1220,
+      "economy": 7.38,
+      "bowl_sr": 19.37
+    },
+    {
+      "player_id": "a12e1d51",
+      "player_name": "SL Malinga",
+      "innings": 122,
+      "wickets": 170,
+      "runs": 3366,
+      "legal_balls": 2827,
+      "dots": 1217,
+      "economy": 7.14,
+      "bowl_sr": 16.63
+    },
+    {
+      "player_id": "f986ca1a",
+      "player_name": "HV Patel",
+      "innings": 121,
+      "wickets": 151,
+      "runs": 3727,
+      "legal_balls": 2506,
+      "dots": 857,
+      "economy": 8.92,
+      "bowl_sr": 16.6
+    },
+    {
+      "player_id": "ce820073",
+      "player_name": "Sandeep Sharma",
+      "innings": 142,
+      "wickets": 151,
+      "runs": 4294,
+      "legal_balls": 3159,
+      "dots": 1243,
+      "economy": 8.16,
+      "bowl_sr": 20.92
+    },
+    {
+      "player_id": "8b5b6769",
+      "player_name": "Harbhajan Singh",
+      "innings": 160,
+      "wickets": 150,
+      "runs": 4030,
+      "legal_balls": 3416,
+      "dots": 1312,
+      "economy": 7.08,
+      "bowl_sr": 22.77
+    },
+    {
+      "player_id": "e62dd25d",
+      "player_name": "K Rabada",
+      "innings": 101,
+      "wickets": 148,
+      "runs": 3358,
+      "legal_balls": 2290,
+      "dots": 948,
+      "economy": 8.8,
+      "bowl_sr": 15.47
+    }
+  ],
+  "phase_summary": [
+    {
+      "phase": "pp",
+      "runs": 120188,
+      "legal_balls": 89153,
+      "wickets": 3583,
+      "boundaries": 18182,
+      "dot_balls": 42948,
+      "rpo": 8.09,
+      "boundary_pct": 20.39,
+      "dot_pct": 48.17
+    },
+    {
+      "phase": "mid",
+      "runs": 174283,
+      "legal_balls": 131526,
+      "wickets": 5708,
+      "boundaries": 18760,
+      "dot_balls": 43726,
+      "rpo": 7.95,
+      "boundary_pct": 14.26,
+      "dot_pct": 33.25
+    },
+    {
+      "phase": "death",
+      "runs": 106952,
+      "legal_balls": 63786,
+      "wickets": 5383,
+      "boundaries": 13241,
+      "dot_balls": 19629,
+      "rpo": 10.06,
+      "boundary_pct": 20.76,
+      "dot_pct": 30.77
+    }
+  ],
+  "season_scoring_trend": [
+    {
+      "season_year": 2008,
+      "matches": 58,
+      "avg_inn1_score": 160.97
+    },
+    {
+      "season_year": 2009,
+      "matches": 57,
+      "avg_inn1_score": 150.26
+    },
+    {
+      "season_year": 2010,
+      "matches": 60,
+      "avg_inn1_score": 164.78
+    },
+    {
+      "season_year": 2011,
+      "matches": 73,
+      "avg_inn1_score": 152.37
+    },
+    {
+      "season_year": 2012,
+      "matches": 74,
+      "avg_inn1_score": 157.54
+    },
+    {
+      "season_year": 2013,
+      "matches": 76,
+      "avg_inn1_score": 155.89
+    },
+    {
+      "season_year": 2014,
+      "matches": 60,
+      "avg_inn1_score": 163.07
+    },
+    {
+      "season_year": 2015,
+      "matches": 59,
+      "avg_inn1_score": 166.25
+    },
+    {
+      "season_year": 2016,
+      "matches": 60,
+      "avg_inn1_score": 162.6
+    },
+    {
+      "season_year": 2017,
+      "matches": 59,
+      "avg_inn1_score": 165.78
+    },
+    {
+      "season_year": 2018,
+      "matches": 60,
+      "avg_inn1_score": 172.47
+    },
+    {
+      "season_year": 2019,
+      "matches": 60,
+      "avg_inn1_score": 166.73
+    },
+    {
+      "season_year": 2020,
+      "matches": 60,
+      "avg_inn1_score": 169.5
+    },
+    {
+      "season_year": 2021,
+      "matches": 60,
+      "avg_inn1_score": 159.32
+    },
+    {
+      "season_year": 2022,
+      "matches": 74,
+      "avg_inn1_score": 171.12
+    },
+    {
+      "season_year": 2023,
+      "matches": 74,
+      "avg_inn1_score": 182.73
+    },
+    {
+      "season_year": 2024,
+      "matches": 71,
+      "avg_inn1_score": 189.59
+    },
+    {
+      "season_year": 2025,
+      "matches": 74,
+      "avg_inn1_score": 188.84
+    },
+    {
+      "season_year": 2026,
+      "matches": 74,
+      "avg_inn1_score": 193.03
+    }
+  ],
+  "top_venues": [
+    {
+      "venue_id": "MUMBAI_WS",
+      "venue_canonical": "Wankhede Stadium",
+      "matches": 132,
+      "avg_inn1_score": 173.13,
+      "decisive": 131,
+      "bat_first_wins": 59,
+      "chase_win_pct": 54.96
+    },
+    {
+      "venue_id": "KOLKATA_EG",
+      "venue_canonical": "Eden Gardens",
+      "matches": 107,
+      "avg_inn1_score": 168.64,
+      "decisive": 105,
+      "bat_first_wins": 45,
+      "chase_win_pct": 57.14
+    },
+    {
+      "venue_id": "BLR_MCS",
+      "venue_canonical": "M Chinnaswamy Stadium",
+      "matches": 104,
+      "avg_inn1_score": 174.06,
+      "decisive": 100,
+      "bat_first_wins": 44,
+      "chase_win_pct": 56.0
+    },
+    {
+      "venue_id": "DELHI_AJ",
+      "venue_canonical": "Arun Jaitley Stadium",
+      "matches": 104,
+      "avg_inn1_score": 171.76,
+      "decisive": 101,
+      "bat_first_wins": 47,
+      "chase_win_pct": 53.47
+    },
+    {
+      "venue_id": "CHENNAI_MAC",
+      "venue_canonical": "MA Chidambaram Stadium",
+      "matches": 98,
+      "avg_inn1_score": 165.56,
+      "decisive": 96,
+      "bat_first_wins": 51,
+      "chase_win_pct": 46.88
+    },
+    {
+      "venue_id": "HYDERABAD_RGI",
+      "venue_canonical": "Rajiv Gandhi International Stadium",
+      "matches": 90,
+      "avg_inn1_score": 168.34,
+      "decisive": 88,
+      "bat_first_wins": 40,
+      "chase_win_pct": 54.55
+    },
+    {
+      "venue_id": "JAIPUR_SMS",
+      "venue_canonical": "Sawai Mansingh Stadium",
+      "matches": 68,
+      "avg_inn1_score": 169.06,
+      "decisive": 68,
+      "bat_first_wins": 24,
+      "chase_win_pct": 64.71
+    },
+    {
+      "venue_id": "MOHALI_PCA",
+      "venue_canonical": "Punjab Cricket Association IS Bindra Stadium",
+      "matches": 61,
+      "avg_inn1_score": 168.28,
+      "decisive": 61,
+      "bat_first_wins": 27,
+      "chase_win_pct": 55.74
+    },
+    {
+      "venue_id": "AHMEDABAD_NMS",
+      "venue_canonical": "Narendra Modi Stadium",
+      "matches": 53,
+      "avg_inn1_score": 180.68,
+      "decisive": 52,
+      "bat_first_wins": 26,
+      "chase_win_pct": 50.0
+    },
+    {
+      "venue_id": "PUNE_MCA",
+      "venue_canonical": "Maharashtra Cricket Association Stadium",
+      "matches": 51,
+      "avg_inn1_score": 162.37,
+      "decisive": 51,
+      "bat_first_wins": 28,
+      "chase_win_pct": 45.1
+    },
+    {
+      "venue_id": "DUBAI_DIC",
+      "venue_canonical": "Dubai International Cricket Stadium",
+      "matches": 46,
+      "avg_inn1_score": 163.76,
+      "decisive": 43,
+      "bat_first_wins": 21,
+      "chase_win_pct": 51.16
+    },
+    {
+      "venue_id": "ABUDHABI_SZS",
+      "venue_canonical": "Sheikh Zayed Stadium",
+      "matches": 37,
+      "avg_inn1_score": 158.89,
+      "decisive": 35,
+      "bat_first_wins": 14,
+      "chase_win_pct": 60.0
+    },
+    {
+      "venue_id": "NAVI_MUMBAI_DP",
+      "venue_canonical": "Dr DY Patil Sports Academy",
+      "matches": 37,
+      "avg_inn1_score": 159.65,
+      "decisive": 37,
+      "bat_first_wins": 17,
+      "chase_win_pct": 54.05
+    },
+    {
+      "venue_id": "LUCKNOW_EK",
+      "venue_canonical": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium",
+      "matches": 29,
+      "avg_inn1_score": 174.79,
+      "decisive": 27,
+      "bat_first_wins": 11,
+      "chase_win_pct": 59.26
+    },
+    {
+      "venue_id": "SHARJAH_SCS",
+      "venue_canonical": "Sharjah Cricket Stadium",
+      "matches": 28,
+      "avg_inn1_score": 159.04,
+      "decisive": 28,
+      "bat_first_wins": 10,
+      "chase_win_pct": 64.29
+    }
+  ],
+  "super_overs": {
+    "count": 16,
+    "by_season": {
+      "2009": 1,
+      "2010": 1,
+      "2013": 2,
+      "2014": 1,
+      "2015": 1,
+      "2017": 1,
+      "2019": 2,
+      "2020": 4,
+      "2021": 1,
+      "2025": 1,
+      "2026": 1
+    },
+    "eliminator_winners": {
+      "Delhi Capitals": 4,
+      "Kings XI Punjab": 3,
+      "Rajasthan Royals": 2,
+      "Royal Challengers Bangalore": 2,
+      "Mumbai Indians": 2,
+      "Kolkata Knight Riders": 2,
+      "Sunrisers Hyderabad": 1
+    }
+  },
+  "toss_analysis": {
+    "overall_toss_winner_win_pct": 51.56,
+    "by_decision": [
+      {
+        "toss_decision": "bat",
+        "matches": 408,
+        "toss_winner_wins": 185,
+        "win_pct": 45.34
+      },
+      {
+        "toss_decision": "field",
+        "matches": 810,
+        "toss_winner_wins": 443,
+        "win_pct": 54.69
+      }
+    ],
+    "chi2_statistic": 9.1232,
+    "p_value": 0.0025,
+    "degrees_of_freedom": 1
+  },
+  "figures_generated": [
+    "h2h_heatmap.png",
+    "phase_performance.png",
+    "season_scoring_trend.png",
+    "team_win_percentage.png",
+    "venue_scoring_profile.png"
+  ]
+}
