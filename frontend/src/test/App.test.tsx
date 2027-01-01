@@ -37,11 +37,9 @@ describe("IPL 2027 Predictor Frontend", () => {
     } as Response);
 
     render(<App />);
-    expect(screen.getByText(/IPL 2027 Predictor/i)).toBeInTheDocument();
-    await waitFor(() => {
-      expect(screen.getByText(/Academic Baseline Disclaimer/i)).toBeInTheDocument();
-      expect(screen.getByText("1,243")).toBeInTheDocument();
-    });
+    expect(screen.getByRole("heading", { name: /IPL 2027 Predictor/i })).toBeInTheDocument();
+    expect(await screen.findByText(/Academic Baseline Disclaimer/i, {}, { timeout: 5000 })).toBeInTheDocument();
+    expect(screen.getByText("1,243")).toBeInTheDocument();
   });
 
   it("handles API error gracefully", async () => {
@@ -90,7 +88,8 @@ describe("IPL 2027 Predictor Frontend", () => {
 
     render(<App />);
     fireEvent.click(screen.getByRole("button", { name: /Match Predictor/i }));
-    fireEvent.click(screen.getByRole("button", { name: /Predict Match/i }));
+    const predictBtn = await screen.findByRole("button", { name: /Predict Match/i });
+    fireEvent.click(predictBtn);
     await waitFor(() => {
       expect(screen.getByText("56.0%")).toBeInTheDocument();
       expect(screen.getByText("44.0%")).toBeInTheDocument();
@@ -101,7 +100,7 @@ describe("IPL 2027 Predictor Frontend", () => {
     vi.spyOn(globalThis, "fetch").mockResolvedValue({ ok: true, json: async () => mockOverview } as Response);
     render(<App />);
     fireEvent.click(screen.getByRole("button", { name: /Simulator/i }));
-    expect(screen.getByText(/Interactive Monte Carlo Simulator/i)).toBeInTheDocument();
+    expect(await screen.findByText(/Interactive Monte Carlo Simulator/i)).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /Run Simulation/i })).toBeInTheDocument();
   });
 });

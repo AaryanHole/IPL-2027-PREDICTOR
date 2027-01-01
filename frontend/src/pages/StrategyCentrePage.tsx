@@ -9,6 +9,14 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
+import {
+  ChartExplanation,
+  ConfidenceIndicator,
+  LimitationNotice,
+  MethodologyPanel,
+  MetricInfoTooltip,
+  SampleSizeIndicator,
+} from "../components/ExplanationSystem";
 
 const TEAMS = ["RCB", "CSK", "MI", "KKR", "SRH", "RR", "DC", "PBKS", "GT", "LSG"];
 type Tab = "batting" | "bowling" | "matchups" | "partnerships" | "simulator";
@@ -163,7 +171,20 @@ export default function StrategyCentrePage() {
                 </BarChart>
               </ResponsiveContainer>
             </div>
+            <ChartExplanation
+              text="Shrunk Strike Rate blends small-sample batting stats toward a league/position baseline prior so brief cameos do not distort rankings."
+              source="Canonical Cricsheet 2008–2026"
+            />
           </div>
+          <MethodologyPanel title="How empirical Bayes shrinkage & tactical roles work">
+            <p>
+              Small batting samples (for example, 18 balls faced) can produce inflated strike rates. Each position
+              profile blends observed runs with a 60-ball baseline prior. Veterans with 300+ balls are nearly unchanged.
+            </p>
+          </MethodologyPanel>
+          <LimitationNotice>
+            Cricsheet delivery logs do not include ball trajectory, swing/seam, pitch wear, or fielding positions.
+          </LimitationNotice>
           <div className="rounded-2xl border border-slate-800/80 bg-navy-900/70 overflow-x-auto">
             <table className="w-full text-xs text-left">
               <thead className="border-b border-slate-800 text-slate-400">
@@ -173,7 +194,9 @@ export default function StrategyCentrePage() {
                   <th className="p-3">Role</th>
                   <th className="p-3">Balls</th>
                   <th className="p-3">Raw SR</th>
-                  <th className="p-3">Shrunk SR</th>
+                  <th className="p-3">
+                    Shrunk SR <MetricInfoTooltip metricKey="shrinkage" />
+                  </th>
                   <th className="p-3">Confidence</th>
                 </tr>
               </thead>
@@ -183,10 +206,14 @@ export default function StrategyCentrePage() {
                     <td className="p-3 font-medium text-white">{r.player_name}</td>
                     <td className="p-3 text-slate-400">{r.position_group}</td>
                     <td className="p-3 text-sky-300">{r.tactical_role}</td>
-                    <td className="p-3 text-slate-300">{r.balls}</td>
+                    <td className="p-3">
+                      <SampleSizeIndicator count={r.balls} unit="balls" minReliable={120} />
+                    </td>
                     <td className="p-3 text-slate-300">{r.raw_strike_rate}</td>
                     <td className="p-3 font-semibold text-violet-300">{r.shrunk_strike_rate}</td>
-                    <td className="p-3 text-amber-300">{r.confidence}</td>
+                    <td className="p-3">
+                      <ConfidenceIndicator level={r.confidence} />
+                    </td>
                   </tr>
                 ))}
               </tbody>
@@ -212,7 +239,20 @@ export default function StrategyCentrePage() {
                 </BarChart>
               </ResponsiveContainer>
             </div>
+            <ChartExplanation
+              text="Shrunk Strike Rate blends small-sample batting stats toward a league/position baseline prior so brief cameos do not distort rankings."
+              source="Canonical Cricsheet 2008–2026"
+            />
           </div>
+          <MethodologyPanel title="How empirical Bayes shrinkage & tactical roles work">
+            <p>
+              Small batting samples (for example, 18 balls faced) can produce inflated strike rates. Each position
+              profile blends observed runs with a 60-ball baseline prior. Veterans with 300+ balls are nearly unchanged.
+            </p>
+          </MethodologyPanel>
+          <LimitationNotice>
+            Cricsheet delivery logs do not include ball trajectory, swing/seam, pitch wear, or fielding positions.
+          </LimitationNotice>
           <div className="rounded-2xl border border-slate-800/80 bg-navy-900/70 overflow-x-auto">
             <table className="w-full text-xs text-left">
               <thead className="border-b border-slate-800 text-slate-400">

@@ -1,0 +1,31 @@
+{
+  "phase": 13,
+  "scope": "UI/UX redesign, design system, grouped collapsible navigation, lazy loading, and feature explanation system",
+  "backend_api_contracts_changed": false,
+  "bundle_optimization": {
+    "before_entry_js_kb": 672.25,
+    "after_entry_js_kb": 179.97,
+    "after_entry_js_gzip_kb": 56.86,
+    "reduction_pct": 73.2
+  },
+  "reusable_explanation_components": [
+    "MetricInfoTooltip",
+    "MetricExplanation",
+    "ChartExplanation",
+    "MethodologyPanel",
+    "DataSourceLabel",
+    "ConfidenceIndicator",
+    "SampleSizeIndicator",
+    "LimitationNotice",
+    "PageHeader",
+    "GlossaryDrawer"
+  ],
+  "plain_english_metrics_documented": 10,
+  "navigation_groups": [
+    "Overview",
+    "Team & Player Analytics",
+    "Prediction & Simulation",
+    "Research & Validation"
+  ],
+  "pages_code_split": 15
+}

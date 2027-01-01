@@ -11,7 +11,7 @@ export function LoadingView({ label = "Loading analytics..." }: { label?: string
 
 export function ErrorView({ message }: { message: string }) {
   return (
-    <div className="rounded-2xl border border-rose-500/40 bg-rose-950/30 p-5 text-rose-200" role="alert">
+    <div className="rounded-xl border border-rose-500/35 bg-rose-950/25 p-5 text-rose-200" role="alert">
       <div className="flex items-center gap-2 font-semibold">
         <AlertTriangle className="h-5 w-5 text-rose-400" />
         Unable to load data
