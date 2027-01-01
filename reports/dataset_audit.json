@@ -1,0 +1,1975 @@
+{
+  "generated_at_utc": "2027-01-01T15:20:03.542363+00:00",
+  "archives": [
+    {
+      "filename": "archive (1).zip",
+      "dataset_key": "ipl_extended_csv",
+      "size_bytes": 6239222,
+      "uncompressed_bytes": 108879212,
+      "sha256": "AFA6DAF4E2D387A00C7BF6153C84C0AF8828E92475FB638FEF97FB43B8A65006",
+      "entry_count": 1,
+      "sample_entries": [
+        "IPL.csv"
+      ]
+    },
+    {
+      "filename": "archive (2).zip",
+      "dataset_key": "ipl_csv_bundle",
+      "size_bytes": 3451198,
+      "uncompressed_bytes": 54684501,
+      "sha256": "4BB75AE85028BD9AD4C38EA5421075E80BD6D935DBFB367D1531BCA5381DA882",
+      "entry_count": 2,
+      "sample_entries": [
+        "ipl_match_ball_by_ball_data.csv",
+        "ipl_match_info_data.csv"
+      ]
+    },
+    {
+      "filename": "archive (3).zip",
+      "dataset_key": "cricsheet_json",
+      "size_bytes": 4632481,
+      "uncompressed_bytes": 93618755,
+      "sha256": "1BD1B443D1894B39E3C5489CE613014B96BCCBB973C1C70610113C416C48878E",
+      "entry_count": 1244,
+      "sample_entries": [
+        "1082591.json",
+        "1082592.json",
+        "1082593.json",
+        "1082594.json",
+        "1082595.json"
+      ]
+    }
+  ],
+  "datasets": {
+    "cricsheet_json": {
+      "dataset_name": "Dataset A: Cricsheet JSON",
+      "directory": "C:/IPL-2027-PREDICTOR/data/raw/cricsheet_json",
+      "total_files": 1244,
+      "json_file_count": 1243,
+      "non_json_files": [
+        "README.txt"
+      ],
+      "total_size_bytes": 93618755,
+      "parse_error_count": 0,
+      "parse_errors": [],
+      "data_versions": {
+        "1.0.0": 845,
+        "1.1.0": 398
+      },
+      "total_matches": 1243,
+      "unique_match_ids": 1243,
+      "duplicate_match_ids": {},
+      "total_deliveries": 295732,
+      "regular_deliveries": 295557,
+      "super_over_deliveries": 175,
+      "duplicate_delivery_slots": 0,
+      "exact_duplicate_deliveries": 0,
+      "date_range": {
+        "min": "2008-04-18",
+        "max": "2026-05-31"
+      },
+      "unique_seasons_raw": 19,
+      "season_counts_raw": {
+        "2007/08": 58,
+        "2009": 57,
+        "2009/10": 60,
+        "2011": 73,
+        "2012": 74,
+        "2013": 76,
+        "2014": 60,
+        "2015": 59,
+        "2016": 60,
+        "2017": 59,
+        "2018": 60,
+        "2019": 60,
+        "2020/21": 60,
+        "2021": 60,
+        "2022": 74,
+        "2023": 74,
+        "2024": 71,
+        "2025": 74,
+        "2026": 74
+      },
+      "season_counts_normalized": {
+        "2008": 58,
+        "2009": 57,
+        "2010": 60,
+        "2011": 73,
+        "2012": 74,
+        "2013": 76,
+        "2014": 60,
+        "2015": 59,
+        "2016": 60,
+        "2017": 59,
+        "2018": 60,
+        "2019": 60,
+        "2020": 60,
+        "2021": 60,
+        "2022": 74,
+        "2023": 74,
+        "2024": 71,
+        "2025": 74,
+        "2026": 74
+      },
+      "info_keys_presence": {
+        "balls_per_over": 1243,
+        "city": 1192,
+        "dates": 1243,
+        "event": 1243,
+        "gender": 1243,
+        "match_type": 1243,
+        "officials": 1243,
+        "outcome": 1243,
+        "overs": 1243,
+        "player_of_match": 1234,
+        "players": 1243,
+        "registry": 1243,
+        "season": 1243,
+        "team_type": 1243,
+        "teams": 1243,
+        "toss": 1243,
+        "venue": 1243
+      },
+      "info_missing_counts": {
+        "city": 51,
+        "player_of_match": 9
+      },
+      "unique_team_count": 19,
+      "teams": {
+        "Chennai Super Kings": 266,
+        "Deccan Chargers": 75,
+        "Delhi Capitals": 120,
+        "Delhi Daredevils": 161,
+        "Gujarat Lions": 30,
+        "Gujarat Titans": 77,
+        "Kings XI Punjab": 190,
+        "Kochi Tuskers Kerala": 14,
+        "Kolkata Knight Riders": 278,
+        "Lucknow Super Giants": 72,
+        "Mumbai Indians": 291,
+        "Pune Warriors": 46,
+        "Punjab Kings": 88,
+        "Rajasthan Royals": 251,
+        "Rising Pune Supergiant": 16,
+        "Rising Pune Supergiants": 14,
+        "Royal Challengers Bangalore": 240,
+        "Royal Challengers Bengaluru": 46,
+        "Sunrisers Hyderabad": 211
+      },
+      "unique_venue_count": 60,
+      "unique_city_count": 37,
+      "venues": {
+        "Arun Jaitley Stadium": 14,
+        "Arun Jaitley Stadium, Delhi": 30,
+        "Barabati Stadium": 7,
+        "Barsapara Cricket Stadium, Guwahati": 8,
+        "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow": 29,
+        "Brabourne Stadium": 10,
+        "Brabourne Stadium, Mumbai": 17,
+        "Buffalo Park": 3,
+        "De Beers Diamond Oval": 3,
+        "Dr DY Patil Sports Academy": 17,
+        "Dr DY Patil Sports Academy, Mumbai": 20,
+        "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium": 13,
+        "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam": 4,
+        "Dubai International Cricket Stadium": 46,
+        "Eden Gardens": 77,
+        "Eden Gardens, Kolkata": 30,
+        "Feroz Shah Kotla": 60,
+        "Green Park": 4,
+        "Himachal Pradesh Cricket Association Stadium": 9,
+        "Himachal Pradesh Cricket Association Stadium, Dharamsala": 10,
+        "Holkar Cricket Stadium": 9,
+        "JSCA International Stadium Complex": 7,
+        "Kingsmead": 15,
+        "M Chinnaswamy Stadium": 65,
+        "M Chinnaswamy Stadium, Bengaluru": 24,
+        "M.Chinnaswamy Stadium": 15,
+        "MA Chidambaram Stadium": 9,
+        "MA Chidambaram Stadium, Chepauk": 48,
+        "MA Chidambaram Stadium, Chepauk, Chennai": 41,
+        "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur": 10,
+        "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh": 7,
+        "Maharashtra Cricket Association Stadium": 22,
+        "Maharashtra Cricket Association Stadium, Pune": 13,
+        "Narendra Modi Stadium, Ahmedabad": 41,
+        "Nehru Stadium": 5,
+        "New Wanderers Stadium": 8,
+        "Newlands": 7,
+        "OUTsurance Oval": 2,
+        "Punjab Cricket Association IS Bindra Stadium": 10,
+        "Punjab Cricket Association IS Bindra Stadium, Mohali": 11,
+        "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh": 5,
+        "Punjab Cricket Association Stadium, Mohali": 35,
+        "Rajiv Gandhi International Stadium": 15,
+        "Rajiv Gandhi International Stadium, Uppal": 49,
+        "Rajiv Gandhi International Stadium, Uppal, Hyderabad": 26,
+        "Sardar Patel Stadium, Motera": 12,
+        "Saurashtra Cricket Association Stadium": 10,
+        "Sawai Mansingh Stadium": 47,
+        "Sawai Mansingh Stadium, Jaipur": 21,
+        "Shaheed Veer Narayan Singh International Stadium": 6,
+        "Shaheed Veer Narayan Singh International Stadium, Raipur": 2,
+        "Sharjah Cricket Stadium": 28,
+        "Sheikh Zayed Stadium": 29,
+        "St George's Park": 7,
+        "Subrata Roy Sahara Stadium": 16,
+        "SuperSport Park": 12,
+        "Vidarbha Cricket Association Stadium, Jamtha": 3,
+        "Wankhede Stadium": 73,
+        "Wankhede Stadium, Mumbai": 59,
+        "Zayed Cricket Stadium, Abu Dhabi": 8
+      },
+      "venue_city_pairs_count": 64,
+      "missing_winners": 25,
+      "tied_matches": 16,
+      "no_result_matches": 9,
+      "dls_matches": 23,
+      "other_outcomes": {},
+      "invalid_record_count": 0,
+      "invalid_records": []
+    },
+    "ipl_csv_bundle": {
+      "dataset_name": "Dataset B: IPL CSV Bundle",
+      "directory": "C:/IPL-2027-PREDICTOR/data/raw/ipl_csv_bundle",
+      "total_files": 2,
+      "total_size_bytes": 54684501,
+      "match_info_csv": {
+        "file": "ipl_match_info_data.csv",
+        "size_bytes": 343151,
+        "total_rows": 1243,
+        "column_count": 30,
+        "columns": [
+          "match_id",
+          "season",
+          "date",
+          "city",
+          "venue",
+          "team1",
+          "team2",
+          "toss_winner",
+          "toss_decision",
+          "player_of_match",
+          "winner",
+          "winner_wickets",
+          "winner_runs",
+          "outcome",
+          "result_type",
+          "results",
+          "gender",
+          "event",
+          "match_number",
+          "umpire1",
+          "umpire2",
+          "reserve_umpire",
+          "tv_umpire",
+          "match_referee",
+          "eliminator",
+          "method",
+          "date_1",
+          "match_type",
+          "balls_per_over",
+          "stage"
+        ],
+        "schema": [
+          {
+            "column": "match_id",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "season",
+            "inferred_type": "mixed(int,str)",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "date",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "city",
+            "inferred_type": "str",
+            "blank_missing": 51,
+            "sentinel_missing": 0,
+            "total_missing": 51,
+            "missing_pct": 4.1
+          },
+          {
+            "column": "venue",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "team1",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "team2",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "toss_winner",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "toss_decision",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "player_of_match",
+            "inferred_type": "str",
+            "blank_missing": 9,
+            "sentinel_missing": 0,
+            "total_missing": 9,
+            "missing_pct": 0.72
+          },
+          {
+            "column": "winner",
+            "inferred_type": "str",
+            "blank_missing": 25,
+            "sentinel_missing": 0,
+            "total_missing": 25,
+            "missing_pct": 2.01
+          },
+          {
+            "column": "winner_wickets",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "winner_runs",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "outcome",
+            "inferred_type": "str",
+            "blank_missing": 1218,
+            "sentinel_missing": 0,
+            "total_missing": 1218,
+            "missing_pct": 97.99
+          },
+          {
+            "column": "result_type",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "results",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "gender",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "event",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "match_number",
+            "inferred_type": "int",
+            "blank_missing": 74,
+            "sentinel_missing": 0,
+            "total_missing": 74,
+            "missing_pct": 5.95
+          },
+          {
+            "column": "umpire1",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "umpire2",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "reserve_umpire",
+            "inferred_type": "str",
+            "blank_missing": 24,
+            "sentinel_missing": 0,
+            "total_missing": 24,
+            "missing_pct": 1.93
+          },
+          {
+            "column": "tv_umpire",
+            "inferred_type": "str",
+            "blank_missing": 4,
+            "sentinel_missing": 0,
+            "total_missing": 4,
+            "missing_pct": 0.32
+          },
+          {
+            "column": "match_referee",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "eliminator",
+            "inferred_type": "str",
+            "blank_missing": 1227,
+            "sentinel_missing": 0,
+            "total_missing": 1227,
+            "missing_pct": 98.71
+          },
+          {
+            "column": "method",
+            "inferred_type": "str",
+            "blank_missing": 1220,
+            "sentinel_missing": 0,
+            "total_missing": 1220,
+            "missing_pct": 98.15
+          },
+          {
+            "column": "date_1",
+            "inferred_type": "str",
+            "blank_missing": 1241,
+            "sentinel_missing": 0,
+            "total_missing": 1241,
+            "missing_pct": 99.84
+          },
+          {
+            "column": "match_type",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "balls_per_over",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "stage",
+            "inferred_type": "str",
+            "blank_missing": 1169,
+            "sentinel_missing": 0,
+            "total_missing": 1169,
+            "missing_pct": 94.05
+          }
+        ],
+        "unique_match_ids": 1243,
+        "duplicate_rows": 0,
+        "duplicate_delivery_keys": null,
+        "delivery_key_cols": null
+      },
+      "ball_by_ball_csv": {
+        "file": "ipl_match_ball_by_ball_data.csv",
+        "size_bytes": 54341350,
+        "total_rows": 295732,
+        "column_count": 28,
+        "columns": [
+          "match_id",
+          "season",
+          "start_date",
+          "venue",
+          "innings",
+          "ball",
+          "batting_team",
+          "bowling_team",
+          "striker",
+          "non_striker",
+          "bowler",
+          "runs_off_bat",
+          "extras",
+          "wides",
+          "noballs",
+          "byes",
+          "legbyes",
+          "penalty",
+          "wicket_type",
+          "player_dismissed",
+          "other_wicket_type",
+          "other_player_dismissed",
+          "over",
+          "ball_in_over",
+          "fielder",
+          "striker_id",
+          "non_striker_id",
+          "bowler_id"
+        ],
+        "schema": [
+          {
+            "column": "match_id",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "season",
+            "inferred_type": "mixed(int,str)",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "start_date",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "venue",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "innings",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "ball",
+            "inferred_type": "float",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "batting_team",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "bowling_team",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "striker",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "non_striker",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "bowler",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "runs_off_bat",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "extras",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "wides",
+            "inferred_type": "int",
+            "blank_missing": 285856,
+            "sentinel_missing": 0,
+            "total_missing": 285856,
+            "missing_pct": 96.66
+          },
+          {
+            "column": "noballs",
+            "inferred_type": "int",
+            "blank_missing": 294506,
+            "sentinel_missing": 0,
+            "total_missing": 294506,
+            "missing_pct": 99.59
+          },
+          {
+            "column": "byes",
+            "inferred_type": "int",
+            "blank_missing": 294987,
+            "sentinel_missing": 0,
+            "total_missing": 294987,
+            "missing_pct": 99.75
+          },
+          {
+            "column": "legbyes",
+            "inferred_type": "int",
+            "blank_missing": 291326,
+            "sentinel_missing": 0,
+            "total_missing": 291326,
+            "missing_pct": 98.51
+          },
+          {
+            "column": "penalty",
+            "inferred_type": "int",
+            "blank_missing": 295730,
+            "sentinel_missing": 0,
+            "total_missing": 295730,
+            "missing_pct": 100.0
+          },
+          {
+            "column": "wicket_type",
+            "inferred_type": "str",
+            "blank_missing": 281027,
+            "sentinel_missing": 0,
+            "total_missing": 281027,
+            "missing_pct": 95.03
+          },
+          {
+            "column": "player_dismissed",
+            "inferred_type": "str",
+            "blank_missing": 281027,
+            "sentinel_missing": 0,
+            "total_missing": 281027,
+            "missing_pct": 95.03
+          },
+          {
+            "column": "other_wicket_type",
+            "inferred_type": "empty",
+            "blank_missing": 295732,
+            "sentinel_missing": 0,
+            "total_missing": 295732,
+            "missing_pct": 100.0
+          },
+          {
+            "column": "other_player_dismissed",
+            "inferred_type": "empty",
+            "blank_missing": 295732,
+            "sentinel_missing": 0,
+            "total_missing": 295732,
+            "missing_pct": 100.0
+          },
+          {
+            "column": "over",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "ball_in_over",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "fielder",
+            "inferred_type": "str",
+            "blank_missing": 285011,
+            "sentinel_missing": 0,
+            "total_missing": 285011,
+            "missing_pct": 96.37
+          },
+          {
+            "column": "striker_id",
+            "inferred_type": "mixed(float,int,str)",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "non_striker_id",
+            "inferred_type": "mixed(float,int,str)",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "bowler_id",
+            "inferred_type": "mixed(float,int,str)",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          }
+        ],
+        "unique_match_ids": 1243,
+        "duplicate_rows": 0,
+        "duplicate_delivery_keys": 0,
+        "delivery_key_cols": [
+          "match_id",
+          "innings",
+          "over",
+          "ball_in_over"
+        ]
+      },
+      "innings_distribution": {
+        "1": 153254,
+        "2": 142303,
+        "3": 86,
+        "4": 77,
+        "5": 8,
+        "6": 4
+      },
+      "duplicate_match_ids_in_info": {},
+      "info_only_match_ids": [],
+      "bbb_only_match_ids": [],
+      "date_range": {
+        "min": "2008-04-18",
+        "max": "2026-05-31"
+      },
+      "unique_seasons_raw": 19,
+      "season_counts_raw": {
+        "2007/08": 58,
+        "2009": 57,
+        "2009/10": 60,
+        "2011": 73,
+        "2012": 74,
+        "2013": 76,
+        "2014": 60,
+        "2015": 59,
+        "2016": 60,
+        "2017": 59,
+        "2018": 60,
+        "2019": 60,
+        "2020/21": 60,
+        "2021": 60,
+        "2022": 74,
+        "2023": 74,
+        "2024": 71,
+        "2025": 74,
+        "2026": 74
+      },
+      "season_counts_normalized": {
+        "2008": 58,
+        "2009": 57,
+        "2010": 60,
+        "2011": 73,
+        "2012": 74,
+        "2013": 76,
+        "2014": 60,
+        "2015": 59,
+        "2016": 60,
+        "2017": 59,
+        "2018": 60,
+        "2019": 60,
+        "2020": 60,
+        "2021": 60,
+        "2022": 74,
+        "2023": 74,
+        "2024": 71,
+        "2025": 74,
+        "2026": 74
+      },
+      "unique_team_count": 19,
+      "teams": {
+        "Chennai Super Kings": 266,
+        "Deccan Chargers": 75,
+        "Delhi Capitals": 120,
+        "Delhi Daredevils": 161,
+        "Gujarat Lions": 30,
+        "Gujarat Titans": 77,
+        "Kings XI Punjab": 190,
+        "Kochi Tuskers Kerala": 14,
+        "Kolkata Knight Riders": 278,
+        "Lucknow Super Giants": 72,
+        "Mumbai Indians": 291,
+        "Pune Warriors": 46,
+        "Punjab Kings": 88,
+        "Rajasthan Royals": 251,
+        "Rising Pune Supergiant": 16,
+        "Rising Pune Supergiants": 14,
+        "Royal Challengers Bangalore": 240,
+        "Royal Challengers Bengaluru": 46,
+        "Sunrisers Hyderabad": 211
+      },
+      "unique_venue_count": 41,
+      "venues": {
+        "Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam": 17,
+        "Arun Jaitley Stadium": 30,
+        "Barabati Stadium, Cuttack": 7,
+        "Barsapara Cricket Stadium, Guwahati": 8,
+        "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow": 29,
+        "Brabourne Stadium, Mumbai": 27,
+        "Buffalo Park, East London": 3,
+        "Diamond Oval, Kimberley": 3,
+        "Dr DY Patil Sports Academy, Navi Mumbai": 37,
+        "Dubai International Cricket Stadium": 46,
+        "Eden Gardens, Kolkata": 107,
+        "Feroz Shah Kotla, Delhi": 74,
+        "Green Park, Kanpur": 4,
+        "Himachal Pradesh Cricket Association Stadium, Dharamsala": 19,
+        "Holkar Cricket Stadium, Indore": 9,
+        "JSCA International Stadium Complex, Ranchi": 7,
+        "Kingsmead, Durban": 15,
+        "M Chinnaswamy Stadium, Bangalore": 42,
+        "M Chinnaswamy Stadium, Bengaluru": 62,
+        "MA Chidambaram Stadium": 98,
+        "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh": 17,
+        "Maharashtra Cricket Association Stadium, Pune": 42,
+        "Mangaung Oval, Bloemfontein": 2,
+        "Narendra Modi Stadium, Ahmedabad": 45,
+        "Nehru Stadium, Kochi": 5,
+        "Newlands, Cape Town": 7,
+        "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh": 30,
+        "Punjab Cricket Association Stadium, Mohali, Chandigarh": 31,
+        "Rajiv Gandhi International Stadium, Uppal": 90,
+        "Sardar Patel Stadium, Motera, Ahmedabad": 8,
+        "Saurashtra Cricket Association Stadium, Rajkot": 10,
+        "Sawai Mansingh Stadium, Jaipur": 68,
+        "Shaheed Veer Narayan Singh International Stadium, Raipur": 8,
+        "Sharjah Cricket Stadium": 28,
+        "Sheikh Zayed Stadium, Abu Dhabi": 37,
+        "St George's Park, Port Elizabeth": 7,
+        "Subrata Roy Sahara Stadium, Pune": 9,
+        "SuperSport Park, Centurion": 12,
+        "Vidarbha Cricket Association Stadium, Jamtha, Nagpur": 3,
+        "Wanderers Stadium, Johannesburg": 8,
+        "Wankhede Stadium, Mumbai": 132
+      },
+      "missing_winners": 25,
+      "tied_matches": 16,
+      "no_result_matches": 9,
+      "dls_matches": 23
+    },
+    "ipl_extended_csv": {
+      "dataset_name": "Dataset C: Extended IPL CSV",
+      "directory": "C:/IPL-2027-PREDICTOR/data/raw/ipl_extended_csv",
+      "total_files": 1,
+      "total_size_bytes": 108879212,
+      "ipl_csv": {
+        "file": "IPL.csv",
+        "size_bytes": 108879212,
+        "total_rows": 295732,
+        "column_count": 64,
+        "columns": [
+          "match_id",
+          "date",
+          "match_type",
+          "event_name",
+          "innings",
+          "batting_team",
+          "bowling_team",
+          "over",
+          "ball",
+          "ball_no",
+          "batter",
+          "bat_pos",
+          "runs_batter",
+          "balls_faced",
+          "bowler",
+          "valid_ball",
+          "runs_extras",
+          "runs_total",
+          "runs_bowler",
+          "runs_not_boundary",
+          "extra_type",
+          "non_striker",
+          "non_striker_pos",
+          "wicket_kind",
+          "player_out",
+          "fielders",
+          "runs_target",
+          "review_batter",
+          "team_reviewed",
+          "review_decision",
+          "umpire",
+          "umpires_call",
+          "player_of_match",
+          "match_won_by",
+          "win_outcome",
+          "toss_winner",
+          "toss_decision",
+          "venue",
+          "city",
+          "day",
+          "month",
+          "year",
+          "season",
+          "gender",
+          "team_type",
+          "superover_winner",
+          "result_type",
+          "method",
+          "balls_per_over",
+          "overs",
+          "event_match_no",
+          "stage",
+          "match_number",
+          "team_runs",
+          "team_balls",
+          "team_wicket",
+          "new_batter",
+          "power_surge_start",
+          "batter_runs",
+          "batter_balls",
+          "bowler_wicket",
+          "batting_partners",
+          "striker_out",
+          "next_batter"
+        ],
+        "schema": [
+          {
+            "column": "match_id",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "date",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "match_type",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "event_name",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "innings",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "batting_team",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "bowling_team",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "over",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "ball",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "ball_no",
+            "inferred_type": "float",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "batter",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "bat_pos",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "runs_batter",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "balls_faced",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "bowler",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "valid_ball",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "runs_extras",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "runs_total",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "runs_bowler",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "runs_not_boundary",
+            "inferred_type": "bool",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "extra_type",
+            "inferred_type": "str",
+            "blank_missing": 279505,
+            "sentinel_missing": 0,
+            "total_missing": 279505,
+            "missing_pct": 94.51
+          },
+          {
+            "column": "non_striker",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "non_striker_pos",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "wicket_kind",
+            "inferred_type": "str",
+            "blank_missing": 281027,
+            "sentinel_missing": 0,
+            "total_missing": 281027,
+            "missing_pct": 95.03
+          },
+          {
+            "column": "player_out",
+            "inferred_type": "str",
+            "blank_missing": 281027,
+            "sentinel_missing": 0,
+            "total_missing": 281027,
+            "missing_pct": 95.03
+          },
+          {
+            "column": "fielders",
+            "inferred_type": "str",
+            "blank_missing": 285011,
+            "sentinel_missing": 0,
+            "total_missing": 285011,
+            "missing_pct": 96.37
+          },
+          {
+            "column": "runs_target",
+            "inferred_type": "int",
+            "blank_missing": 153429,
+            "sentinel_missing": 0,
+            "total_missing": 153429,
+            "missing_pct": 51.88
+          },
+          {
+            "column": "review_batter",
+            "inferred_type": "str",
+            "blank_missing": 294742,
+            "sentinel_missing": 0,
+            "total_missing": 294742,
+            "missing_pct": 99.67
+          },
+          {
+            "column": "team_reviewed",
+            "inferred_type": "str",
+            "blank_missing": 294742,
+            "sentinel_missing": 0,
+            "total_missing": 294742,
+            "missing_pct": 99.67
+          },
+          {
+            "column": "review_decision",
+            "inferred_type": "str",
+            "blank_missing": 294742,
+            "sentinel_missing": 0,
+            "total_missing": 294742,
+            "missing_pct": 99.67
+          },
+          {
+            "column": "umpire",
+            "inferred_type": "str",
+            "blank_missing": 294742,
+            "sentinel_missing": 0,
+            "total_missing": 294742,
+            "missing_pct": 99.67
+          },
+          {
+            "column": "umpires_call",
+            "inferred_type": "bool",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "player_of_match",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 828,
+            "total_missing": 828,
+            "missing_pct": 0.28
+          },
+          {
+            "column": "match_won_by",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 4980,
+            "total_missing": 4980,
+            "missing_pct": 1.68
+          },
+          {
+            "column": "win_outcome",
+            "inferred_type": "str",
+            "blank_missing": 4980,
+            "sentinel_missing": 0,
+            "total_missing": 4980,
+            "missing_pct": 1.68
+          },
+          {
+            "column": "toss_winner",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "toss_decision",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "venue",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "city",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 12397,
+            "total_missing": 12397,
+            "missing_pct": 4.19
+          },
+          {
+            "column": "day",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "month",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "year",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "season",
+            "inferred_type": "mixed(int,str)",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "gender",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "team_type",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "superover_winner",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 291580,
+            "total_missing": 291580,
+            "missing_pct": 98.6
+          },
+          {
+            "column": "result_type",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 290752,
+            "total_missing": 290752,
+            "missing_pct": 98.32
+          },
+          {
+            "column": "method",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 291601,
+            "total_missing": 291601,
+            "missing_pct": 98.6
+          },
+          {
+            "column": "balls_per_over",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "overs",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "event_match_no",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 17688,
+            "total_missing": 17688,
+            "missing_pct": 5.98
+          },
+          {
+            "column": "stage",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 278044,
+            "total_missing": 278044,
+            "missing_pct": 94.02
+          },
+          {
+            "column": "match_number",
+            "inferred_type": "empty",
+            "blank_missing": 0,
+            "sentinel_missing": 295732,
+            "total_missing": 295732,
+            "missing_pct": 100.0
+          },
+          {
+            "column": "team_runs",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "team_balls",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "team_wicket",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "new_batter",
+            "inferred_type": "str",
+            "blank_missing": 281569,
+            "sentinel_missing": 0,
+            "total_missing": 281569,
+            "missing_pct": 95.21
+          },
+          {
+            "column": "power_surge_start",
+            "inferred_type": "empty",
+            "blank_missing": 295732,
+            "sentinel_missing": 0,
+            "total_missing": 295732,
+            "missing_pct": 100.0
+          },
+          {
+            "column": "batter_runs",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "batter_balls",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "bowler_wicket",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "batting_partners",
+            "inferred_type": "str",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "striker_out",
+            "inferred_type": "int",
+            "blank_missing": 0,
+            "sentinel_missing": 0,
+            "total_missing": 0,
+            "missing_pct": 0.0
+          },
+          {
+            "column": "next_batter",
+            "inferred_type": "str",
+            "blank_missing": 281569,
+            "sentinel_missing": 0,
+            "total_missing": 281569,
+            "missing_pct": 95.21
+          }
+        ],
+        "unique_match_ids": 1243,
+        "duplicate_rows": 0,
+        "duplicate_delivery_keys": 11075,
+        "delivery_key_cols": [
+          "match_id",
+          "innings",
+          "over",
+          "ball"
+        ]
+      },
+      "innings_distribution": {
+        "1": 153254,
+        "2": 142303,
+        "3": 86,
+        "4": 77,
+        "5": 8,
+        "6": 4
+      },
+      "total_matches": 1243,
+      "unique_match_ids": 1243,
+      "date_range": {
+        "min": "2008-04-18",
+        "max": "2026-05-31"
+      },
+      "unique_seasons_raw": 19,
+      "season_counts_raw": {
+        "2007/08": 58,
+        "2009": 57,
+        "2009/10": 60,
+        "2011": 73,
+        "2012": 74,
+        "2013": 76,
+        "2014": 60,
+        "2015": 59,
+        "2016": 60,
+        "2017": 59,
+        "2018": 60,
+        "2019": 60,
+        "2020/21": 60,
+        "2021": 60,
+        "2022": 74,
+        "2023": 74,
+        "2024": 71,
+        "2025": 74,
+        "2026": 74
+      },
+      "season_counts_normalized": {
+        "2008": 58,
+        "2009": 57,
+        "2010": 60,
+        "2011": 73,
+        "2012": 74,
+        "2013": 76,
+        "2014": 60,
+        "2015": 59,
+        "2016": 60,
+        "2017": 59,
+        "2018": 60,
+        "2019": 60,
+        "2020": 60,
+        "2021": 60,
+        "2022": 74,
+        "2023": 74,
+        "2024": 71,
+        "2025": 74,
+        "2026": 74
+      },
+      "unique_team_count": 19,
+      "teams": {
+        "Chennai Super Kings": 266,
+        "Deccan Chargers": 75,
+        "Delhi Capitals": 120,
+        "Delhi Daredevils": 161,
+        "Gujarat Lions": 30,
+        "Gujarat Titans": 77,
+        "Kings XI Punjab": 190,
+        "Kochi Tuskers Kerala": 14,
+        "Kolkata Knight Riders": 278,
+        "Lucknow Super Giants": 72,
+        "Mumbai Indians": 291,
+        "Pune Warriors": 46,
+        "Punjab Kings": 88,
+        "Rajasthan Royals": 251,
+        "Rising Pune Supergiant": 16,
+        "Rising Pune Supergiants": 14,
+        "Royal Challengers Bangalore": 240,
+        "Royal Challengers Bengaluru": 46,
+        "Sunrisers Hyderabad": 211
+      },
+      "unique_venue_count": 60,
+      "venues": {
+        "Arun Jaitley Stadium": 14,
+        "Arun Jaitley Stadium, Delhi": 30,
+        "Barabati Stadium": 7,
+        "Barsapara Cricket Stadium, Guwahati": 8,
+        "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow": 29,
+        "Brabourne Stadium": 10,
+        "Brabourne Stadium, Mumbai": 17,
+        "Buffalo Park": 3,
+        "De Beers Diamond Oval": 3,
+        "Dr DY Patil Sports Academy": 17,
+        "Dr DY Patil Sports Academy, Mumbai": 20,
+        "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium": 13,
+        "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam": 4,
+        "Dubai International Cricket Stadium": 46,
+        "Eden Gardens": 77,
+        "Eden Gardens, Kolkata": 30,
+        "Feroz Shah Kotla": 60,
+        "Green Park": 4,
+        "Himachal Pradesh Cricket Association Stadium": 9,
+        "Himachal Pradesh Cricket Association Stadium, Dharamsala": 10,
+        "Holkar Cricket Stadium": 9,
+        "JSCA International Stadium Complex": 7,
+        "Kingsmead": 15,
+        "M Chinnaswamy Stadium": 65,
+        "M Chinnaswamy Stadium, Bengaluru": 24,
+        "M.Chinnaswamy Stadium": 15,
+        "MA Chidambaram Stadium": 9,
+        "MA Chidambaram Stadium, Chepauk": 48,
+        "MA Chidambaram Stadium, Chepauk, Chennai": 41,
+        "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur": 10,
+        "Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh": 7,
+        "Maharashtra Cricket Association Stadium": 22,
+        "Maharashtra Cricket Association Stadium, Pune": 13,
+        "Narendra Modi Stadium, Ahmedabad": 41,
+        "Nehru Stadium": 5,
+        "New Wanderers Stadium": 8,
+        "Newlands": 7,
+        "OUTsurance Oval": 2,
+        "Punjab Cricket Association IS Bindra Stadium": 10,
+        "Punjab Cricket Association IS Bindra Stadium, Mohali": 11,
+        "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh": 5,
+        "Punjab Cricket Association Stadium, Mohali": 35,
+        "Rajiv Gandhi International Stadium": 15,
+        "Rajiv Gandhi International Stadium, Uppal": 49,
+        "Rajiv Gandhi International Stadium, Uppal, Hyderabad": 26,
+        "Sardar Patel Stadium, Motera": 12,
+        "Saurashtra Cricket Association Stadium": 10,
+        "Sawai Mansingh Stadium": 47,
+        "Sawai Mansingh Stadium, Jaipur": 21,
+        "Shaheed Veer Narayan Singh International Stadium": 6,
+        "Shaheed Veer Narayan Singh International Stadium, Raipur": 2,
+        "Sharjah Cricket Stadium": 28,
+        "Sheikh Zayed Stadium": 29,
+        "St George's Park": 7,
+        "Subrata Roy Sahara Stadium": 16,
+        "SuperSport Park": 12,
+        "Vidarbha Cricket Association Stadium, Jamtha": 3,
+        "Wankhede Stadium": 73,
+        "Wankhede Stadium, Mumbai": 59,
+        "Zayed Cricket Stadium, Abu Dhabi": 8
+      },
+      "missing_winners": 25,
+      "tied_matches": 16,
+      "no_result_matches": 9,
+      "dls_matches": 23
+    }
+  },
+  "comparison": {
+    "match_id_overlap": {
+      "dataset_a_count": 1243,
+      "dataset_b_count": 1243,
+      "dataset_c_count": 1243,
+      "intersection_all_three": 1243,
+      "a_only": [],
+      "b_only": [],
+      "c_only": [],
+      "a_minus_b": [],
+      "b_minus_a": [],
+      "a_minus_c": [],
+      "c_minus_a": [],
+      "b_minus_c": [],
+      "c_minus_b": []
+    },
+    "season_comparison_normalized": {
+      "2008": {
+        "dataset_a_cricsheet": 58,
+        "dataset_b_csv_bundle": 58,
+        "dataset_c_extended_csv": 58
+      },
+      "2009": {
+        "dataset_a_cricsheet": 57,
+        "dataset_b_csv_bundle": 57,
+        "dataset_c_extended_csv": 57
+      },
+      "2010": {
+        "dataset_a_cricsheet": 60,
+        "dataset_b_csv_bundle": 60,
+        "dataset_c_extended_csv": 60
+      },
+      "2011": {
+        "dataset_a_cricsheet": 73,
+        "dataset_b_csv_bundle": 73,
+        "dataset_c_extended_csv": 73
+      },
+      "2012": {
+        "dataset_a_cricsheet": 74,
+        "dataset_b_csv_bundle": 74,
+        "dataset_c_extended_csv": 74
+      },
+      "2013": {
+        "dataset_a_cricsheet": 76,
+        "dataset_b_csv_bundle": 76,
+        "dataset_c_extended_csv": 76
+      },
+      "2014": {
+        "dataset_a_cricsheet": 60,
+        "dataset_b_csv_bundle": 60,
+        "dataset_c_extended_csv": 60
+      },
+      "2015": {
+        "dataset_a_cricsheet": 59,
+        "dataset_b_csv_bundle": 59,
+        "dataset_c_extended_csv": 59
+      },
+      "2016": {
+        "dataset_a_cricsheet": 60,
+        "dataset_b_csv_bundle": 60,
+        "dataset_c_extended_csv": 60
+      },
+      "2017": {
+        "dataset_a_cricsheet": 59,
+        "dataset_b_csv_bundle": 59,
+        "dataset_c_extended_csv": 59
+      },
+      "2018": {
+        "dataset_a_cricsheet": 60,
+        "dataset_b_csv_bundle": 60,
+        "dataset_c_extended_csv": 60
+      },
+      "2019": {
+        "dataset_a_cricsheet": 60,
+        "dataset_b_csv_bundle": 60,
+        "dataset_c_extended_csv": 60
+      },
+      "2020": {
+        "dataset_a_cricsheet": 60,
+        "dataset_b_csv_bundle": 60,
+        "dataset_c_extended_csv": 60
+      },
+      "2021": {
+        "dataset_a_cricsheet": 60,
+        "dataset_b_csv_bundle": 60,
+        "dataset_c_extended_csv": 60
+      },
+      "2022": {
+        "dataset_a_cricsheet": 74,
+        "dataset_b_csv_bundle": 74,
+        "dataset_c_extended_csv": 74
+      },
+      "2023": {
+        "dataset_a_cricsheet": 74,
+        "dataset_b_csv_bundle": 74,
+        "dataset_c_extended_csv": 74
+      },
+      "2024": {
+        "dataset_a_cricsheet": 71,
+        "dataset_b_csv_bundle": 71,
+        "dataset_c_extended_csv": 71
+      },
+      "2025": {
+        "dataset_a_cricsheet": 74,
+        "dataset_b_csv_bundle": 74,
+        "dataset_c_extended_csv": 74
+      },
+      "2026": {
+        "dataset_a_cricsheet": 74,
+        "dataset_b_csv_bundle": 74,
+        "dataset_c_extended_csv": 74
+      }
+    },
+    "delivery_counts": {
+      "dataset_a_total": 295732,
+      "dataset_a_regular": 295557,
+      "dataset_a_super_over": 175,
+      "dataset_b_total": 295732,
+      "dataset_c_total": 295732
+    },
+    "consistency_a_vs_b": {
+      "shared_matches": 1243,
+      "winner_mismatch_count": 0,
+      "winner_mismatches_sample": [],
+      "venue_mismatch_count": 845,
+      "venue_mismatches_sample": [
+        {
+          "match_id": "1082592",
+          "A": "Maharashtra Cricket Association Stadium",
+          "B": "Maharashtra Cricket Association Stadium, Pune"
+        },
+        {
+          "match_id": "1082593",
+          "A": "Saurashtra Cricket Association Stadium",
+          "B": "Saurashtra Cricket Association Stadium, Rajkot"
+        },
+        {
+          "match_id": "1082594",
+          "A": "Holkar Cricket Stadium",
+          "B": "Holkar Cricket Stadium, Indore"
+        },
+        {
+          "match_id": "1082595",
+          "A": "M.Chinnaswamy Stadium",
+          "B": "M Chinnaswamy Stadium, Bengaluru"
+        },
+        {
+          "match_id": "1082597",
+          "A": "Wankhede Stadium",
+          "B": "Wankhede Stadium, Mumbai"
+        },
+        {
+          "match_id": "1082598",
+          "A": "Holkar Cricket Stadium",
+          "B": "Holkar Cricket Stadium, Indore"
+        },
+        {
+          "match_id": "1082599",
+          "A": "Maharashtra Cricket Association Stadium",
+          "B": "Maharashtra Cricket Association Stadium, Pune"
+        },
+        {
+          "match_id": "1082600",
+          "A": "Wankhede Stadium",
+          "B": "Wankhede Stadium, Mumbai"
+        },
+        {
+          "match_id": "1082601",
+          "A": "Eden Gardens",
+          "B": "Eden Gardens, Kolkata"
+        },
+        {
+          "match_id": "1082602",
+          "A": "M Chinnaswamy Stadium",
+          "B": "M Chinnaswamy Stadium, Bengaluru"
+        }
+      ],
+      "runs_mismatch_count": 0,
+      "runs_mismatches_sample": [],
+      "deliveries_mismatch_count": 0,
+      "deliveries_mismatches_sample": [],
+      "season_mismatch_count": 0,
+      "season_mismatches_sample": []
+    },
+    "consistency_a_vs_c": {
+      "shared_matches": 1243,
+      "winner_mismatch_count": 0,
+      "winner_mismatches_sample": [],
+      "venue_mismatch_count": 0,
+      "venue_mismatches_sample": [],
+      "runs_mismatch_count": 0,
+      "runs_mismatches_sample": [],
+      "deliveries_mismatch_count": 0,
+      "deliveries_mismatches_sample": [],
+      "season_mismatch_count": 0,
+      "season_mismatches_sample": []
+    },
+    "consistency_b_vs_c": {
+      "shared_matches": 1243,
+      "winner_mismatch_count": 0,
+      "winner_mismatches_sample": [],
+      "venue_mismatch_count": 845,
+      "venue_mismatches_sample": [
+        {
+          "match_id": "1082592",
+          "B": "Maharashtra Cricket Association Stadium, Pune",
+          "C": "Maharashtra Cricket Association Stadium"
+        },
+        {
+          "match_id": "1082593",
+          "B": "Saurashtra Cricket Association Stadium, Rajkot",
+          "C": "Saurashtra Cricket Association Stadium"
+        },
+        {
+          "match_id": "1082594",
+          "B": "Holkar Cricket Stadium, Indore",
+          "C": "Holkar Cricket Stadium"
+        },
+        {
+          "match_id": "1082595",
+          "B": "M Chinnaswamy Stadium, Bengaluru",
+          "C": "M.Chinnaswamy Stadium"
+        },
+        {
+          "match_id": "1082597",
+          "B": "Wankhede Stadium, Mumbai",
+          "C": "Wankhede Stadium"
+        },
+        {
+          "match_id": "1082598",
+          "B": "Holkar Cricket Stadium, Indore",
+          "C": "Holkar Cricket Stadium"
+        },
+        {
+          "match_id": "1082599",
+          "B": "Maharashtra Cricket Association Stadium, Pune",
+          "C": "Maharashtra Cricket Association Stadium"
+        },
+        {
+          "match_id": "1082600",
+          "B": "Wankhede Stadium, Mumbai",
+          "C": "Wankhede Stadium"
+        },
+        {
+          "match_id": "1082601",
+          "B": "Eden Gardens, Kolkata",
+          "C": "Eden Gardens"
+        },
+        {
+          "match_id": "1082602",
+          "B": "M Chinnaswamy Stadium, Bengaluru",
+          "C": "M Chinnaswamy Stadium"
+        }
+      ],
+      "runs_mismatch_count": 0,
+      "runs_mismatches_sample": [],
+      "deliveries_mismatch_count": 0,
+      "deliveries_mismatches_sample": [],
+      "season_mismatch_count": 0,
+      "season_mismatches_sample": []
+    },
+    "extended_csv_extra_columns_vs_bundle": [
+      "ball_no",
+      "balls_faced",
+      "bat_pos",
+      "batter",
+      "batter_balls",
+      "batter_runs",
+      "batting_partners",
+      "bowler_wicket",
+      "day",
+      "event_match_no",
+      "event_name",
+      "extra_type",
+      "fielders",
+      "match_won_by",
+      "month",
+      "new_batter",
+      "next_batter",
+      "non_striker_pos",
+      "overs",
+      "player_out",
+      "power_surge_start",
+      "review_batter",
+      "review_decision",
+      "runs_batter",
+      "runs_bowler",
+      "runs_extras",
+      "runs_not_boundary",
+      "runs_target",
+      "runs_total",
+      "striker_out",
+      "superover_winner",
+      "team_balls",
+      "team_reviewed",
+      "team_runs",
+      "team_type",
+      "team_wicket",
+      "umpire",
+      "umpires_call",
+      "valid_ball",
+      "wicket_kind",
+      "win_outcome",
+      "year"
+    ]
+  }
+}

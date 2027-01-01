@@ -1,0 +1,227 @@
+{
+  "generated_at_utc": "2027-01-01T15:29:17.024234+00:00",
+  "primary_source": "data/raw/cricsheet_json",
+  "supplementary_source": "data/raw/ipl_extended_csv/IPL.csv",
+  "output_directory": "data/processed",
+  "outputs": {
+    "matches": {
+      "rows": 1243,
+      "columns": 47,
+      "parquet_bytes": 76740,
+      "csv_bytes": 462049
+    },
+    "deliveries": {
+      "rows": 295732,
+      "columns": 53,
+      "parquet_bytes": 3748631,
+      "csv_bytes": 66497218
+    },
+    "players": {
+      "rows": 809,
+      "columns": 8,
+      "parquet_bytes": 43503,
+      "csv_bytes": 56861
+    },
+    "officials": {
+      "rows": 6187,
+      "columns": 4,
+      "parquet_bytes": 29514,
+      "csv_bytes": 247868
+    }
+  },
+  "enrichment": {
+    "source_csv": "IPL.csv",
+    "csv_rows_read": 295732,
+    "canonical_deliveries": 295732,
+    "matched_deliveries": 295732,
+    "unmatched_canonical_deliveries": 0,
+    "csv_key_missing_in_canonical": 0,
+    "attribute_conflicts_rejected": 0,
+    "coverage_pct": 100.0,
+    "non_null_field_counts": {
+      "supp_bat_pos": 295732,
+      "supp_non_striker_pos": 295732,
+      "supp_valid_ball": 295732,
+      "supp_runs_bowler": 295732,
+      "supp_runs_target": 142303,
+      "supp_review_batter": 990,
+      "supp_team_reviewed": 990,
+      "supp_review_decision": 990,
+      "supp_umpires_call": 295732,
+      "supp_team_runs": 295732,
+      "supp_team_balls": 295732,
+      "supp_team_wicket": 295732,
+      "supp_batter_runs": 295732,
+      "supp_batter_balls": 295732,
+      "supp_bowler_wicket": 295732,
+      "supp_striker_out": 295732
+    },
+    "conflict_samples": []
+  },
+  "validation": {
+    "total_checks": 14,
+    "passed": 14,
+    "warnings": 0,
+    "failed": 0,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "check": "match_id_uniqueness",
+        "status": "PASS",
+        "detail": "1243 unique match IDs, 0 duplicates",
+        "metrics": {
+          "unique_match_ids": 1243,
+          "duplicate_count": 0
+        }
+      },
+      {
+        "check": "delivery_match_referential_integrity",
+        "status": "PASS",
+        "detail": "Orphan deliveries: 0, orphan officials: 0",
+        "metrics": {
+          "orphan_deliveries": 0,
+          "orphan_officials": 0
+        }
+      },
+      {
+        "check": "valid_season_values",
+        "status": "PASS",
+        "detail": "Invalid season_year count: 0",
+        "metrics": {
+          "invalid_count": 0,
+          "sample": []
+        }
+      },
+      {
+        "check": "valid_innings_identifiers",
+        "status": "PASS",
+        "detail": "Invalid innings identifiers: 0",
+        "metrics": {
+          "invalid_count": 0
+        }
+      },
+      {
+        "check": "delivery_ordering",
+        "status": "PASS",
+        "detail": "Duplicate canonical delivery slots: 0",
+        "metrics": {
+          "duplicate_slots": 0
+        }
+      },
+      {
+        "check": "runs_consistency",
+        "status": "PASS",
+        "detail": "Total runs mismatches: 0, extras component mismatches: 0",
+        "metrics": {
+          "runs_mismatch": 0,
+          "extras_mismatch": 0
+        }
+      },
+      {
+        "check": "super_over_separation",
+        "status": "PASS",
+        "detail": "Super Over deliveries: 175 across 16 matches; low-innings anomalies: 0",
+        "metrics": {
+          "super_over_deliveries": 175,
+          "super_over_matches": 16,
+          "low_innings_anomalies": 0
+        }
+      },
+      {
+        "check": "legal_ball_calculations",
+        "status": "PASS",
+        "detail": "Legal balls: 284,630, non-legal (wides/no-balls): 11,102, flag errors: 0",
+        "metrics": {
+          "legal_balls": 284630,
+          "non_legal_balls": 11102,
+          "flag_errors": 0
+        }
+      },
+      {
+        "check": "team_normalization_consistency",
+        "status": "PASS",
+        "detail": "Unknown team refs \u2014 matches: 0, deliveries: 0; canonical franchise IDs: 18",
+        "metrics": {
+          "unknown_matches": 0,
+          "unknown_deliveries": 0,
+          "franchise_ids": [
+            "CSK",
+            "DC",
+            "DCH",
+            "DD",
+            "GL",
+            "GT",
+            "KKR",
+            "KTK",
+            "KXIP",
+            "LSG",
+            "MI",
+            "PBKS",
+            "PWI",
+            "RCB",
+            "RCB_BLR",
+            "RPS",
+            "RR",
+            "SRH"
+          ]
+        }
+      },
+      {
+        "check": "venue_normalization_consistency",
+        "status": "PASS",
+        "detail": "Unknown venue refs: 0; canonical stadium IDs: 36",
+        "metrics": {
+          "unknown_venues": 0,
+          "canonical_venue_count": 36
+        }
+      },
+      {
+        "check": "player_identity_consistency",
+        "status": "PASS",
+        "detail": "Players: 809, duplicate IDs: 0, missing registry ID: 0, multi-name variants: 3",
+        "metrics": {
+          "player_count": 809,
+          "duplicate_ids": 0,
+          "missing_registry_id": 0,
+          "multi_name_variants": 3
+        }
+      },
+      {
+        "check": "missing_values_documented",
+        "status": "PASS",
+        "detail": "Key match nulls documented: {'city_raw': 51, 'player_of_match': 9, 'winner_raw': 25, 'stage': 1169, 'match_number': 74, 'result_method': 1220}",
+        "metrics": {
+          "city_raw": 51,
+          "player_of_match": 9,
+          "winner_raw": 25,
+          "stage": 1169,
+          "match_number": 74,
+          "result_method": 1220
+        }
+      },
+      {
+        "check": "supplementary_enrichment_coverage",
+        "status": "PASS",
+        "detail": "Coverage: 100.0000% (295,732/295,732), conflicts rejected: 0",
+        "metrics": {
+          "coverage_pct": 100.0,
+          "matched_deliveries": 295732,
+          "unmatched_canonical": 0,
+          "conflicts_rejected": 0
+        }
+      },
+      {
+        "check": "source_to_output_conservation",
+        "status": "PASS",
+        "detail": "Matches: 1243/1243, Deliveries: 295732/295732, Runs sum consistent: True",
+        "metrics": {
+          "matches_output": 1243,
+          "matches_source": 1243,
+          "deliveries_output": 295732,
+          "deliveries_source": 295732,
+          "runs_sum_consistent": true
+        }
+      }
+    ]
+  }
+}
