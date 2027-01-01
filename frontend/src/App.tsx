@@ -3,6 +3,7 @@ import {
   Activity,
   BarChart3,
   CalendarDays,
+  Compass,
   Cpu,
   Database,
   Dices,
@@ -30,9 +31,11 @@ import ModelRobustnessPage from "./pages/ModelRobustnessPage";
 import FixturesPage from "./pages/FixturesPage";
 import DataFreshnessPage from "./pages/DataFreshnessPage";
 import MatchIntelligencePage from "./pages/MatchIntelligencePage";
+import StrategyCentrePage from "./pages/StrategyCentrePage";
 
 type PageKey =
   | "overview"
+  | "strategy"
   | "match-intel"
   | "fixtures"
   | "data"
@@ -49,6 +52,7 @@ type PageKey =
 
 const NAV_ITEMS: { key: PageKey; label: string; icon: typeof LayoutDashboard }[] = [
   { key: "overview", label: "Overview", icon: LayoutDashboard },
+  { key: "strategy", label: "Strategy Centre", icon: Compass },
   { key: "match-intel", label: "Live Replay", icon: Activity },
   { key: "fixtures", label: "Match Centre", icon: CalendarDays },
   { key: "updated", label: "2027 Estimates", icon: Sparkles },
@@ -70,6 +74,7 @@ export default function App() {
   const renderPage = () => {
     switch (page) {
       case "overview": return <OverviewPage />;
+      case "strategy": return <StrategyCentrePage />;
       case "match-intel": return <MatchIntelligencePage />;
       case "fixtures": return <FixturesPage />;
       case "data": return <DataFreshnessPage />;

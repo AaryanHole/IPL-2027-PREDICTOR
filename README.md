@@ -2,7 +2,7 @@
 
 An academic sports analytics and machine learning forecasting system that estimates championship probabilities for **IPL 2027** using historical Indian Premier League ball-by-ball and match-level data (`2008–2026`), chronologically validated ML models, Monte Carlo tournament simulation, historical backtesting, a FastAPI backend, and an interactive React + TypeScript analytics dashboard.
 
-> **Status:** **Phases 0–10 Complete** — End-to-end data pipeline, leak-free features, ML model comparison, Monte Carlo simulation, 17-season historical backtesting, verified IPL 2027 squad intelligence, robustness diagnostics, data monitoring, ball-by-ball match intelligence & live-style replay engine, FastAPI API, and 13-page dark-navy analytics dashboard.
+> **Status:** **Phases 0–12 Complete** — End-to-end data pipeline, leak-free features, ML model comparison, Monte Carlo simulation, 17-season historical backtesting, verified IPL 2027 squad intelligence, robustness diagnostics, data monitoring, ball-by-ball match intelligence, optional free live feed adapters, strategy intelligence & tactical what-if simulator, FastAPI API, and 14-page dark-navy analytics dashboard.
 >
 > **Academic Disclaimer:** All IPL 2027 championship probabilities are **simulated model estimates** under an illustrative tournament schedule (official 2027 match-by-match fixtures are not yet published as of `2027-01-01`). They are **not** official predictions or guarantees. No betting, wagering, or fabricated injury/fixture data is included.
 
@@ -21,6 +21,7 @@ An academic sports analytics and machine learning forecasting system that estima
 - **Phase 9:** Official IPL 2027 data finalization & reconciliation (`0` duplicate conflicts, overseas cap `<= 8` compliant), fixture ingestion & change-tracking framework, timestamped player availability intelligence, pre-toss vs post-toss **Match Centre** (`POST /api/v1/matches/predict-v2` + prediction history), and **Data & Sources** freshness monitor.
 - **Phase 10:** Ball-by-ball Match Intelligence engine (`src/match_intelligence/`), chronologically validated in-match win probability model (`logistic_regression`: 2026 holdout Log Loss `0.53040`, ROC-AUC `0.8028`), offline Cricsheet historical replay (`12/12` exact conservation), provider-independent `LiveFeedProvider` adapter, `/api/v1/match-intelligence/*` API, and **Live Replay** interactive UI.
 - **Phase 11:** Optional free-only live cricket provider architecture (`src/match_intelligence/providers/`: `CricketData.org` 100 hits/day via `CRICKETDATA_API_KEY`, `SportScore` no-key via `ENABLE_SPORTSCORE_FEED=true` with required attribution, deterministic `MockCricketProvider`), delivery synchronization engine (`src/match_intelligence/synchronization/`: dedup, gap detection, scorecard reconciliation, state recovery), quota/cache/circuit-breaker monitoring, and `/api/v1/match-intelligence/live/*` API with automatic offline `HISTORICAL REPLAY` fallback.
+- **Phase 12:** Advanced IPL Strategy Intelligence (`src/strategy_intelligence/`: batting-order shrinkage analyzer, phase-specific batting/bowling engines, 4-over bowling cap validator, batter-bowler matchups, partnership intelligence, tactical decision engine, reproducible 2-over Monte Carlo simulator), `/api/v1/strategy/*` API, and **Strategy Centre** interactive UI.
 
 ---
 

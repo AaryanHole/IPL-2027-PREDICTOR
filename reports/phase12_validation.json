@@ -1,0 +1,167 @@
+{
+  "phase": 12,
+  "chronological_cutoff": "2026-01-01",
+  "batting_sample_team": "RCB",
+  "batting_phases_rcb": {
+    "powerplay": {
+      "runs_total": 12636,
+      "runs_batter": 11935,
+      "balls_faced": 9722,
+      "wickets_lost": 377,
+      "run_rate": 7.83,
+      "strike_rate": 122.76,
+      "shrunk_strike_rate": 122.81,
+      "boundary_pct": 19.49,
+      "balls_per_boundary": 5.13,
+      "dot_pct": 48.63,
+      "balls_per_wicket": 25.79,
+      "confidence": "high"
+    },
+    "middle": {
+      "runs_total": 18642,
+      "runs_batter": 17828,
+      "balls_faced": 14144,
+      "wickets_lost": 610,
+      "run_rate": 7.93,
+      "strike_rate": 126.05,
+      "shrunk_strike_rate": 126.04,
+      "boundary_pct": 13.82,
+      "balls_per_boundary": 7.23,
+      "dot_pct": 32.88,
+      "balls_per_wicket": 23.19,
+      "confidence": "high"
+    },
+    "death": {
+      "runs_total": 11956,
+      "runs_batter": 11334,
+      "balls_faced": 6833,
+      "wickets_lost": 578,
+      "run_rate": 10.58,
+      "strike_rate": 165.87,
+      "shrunk_strike_rate": 165.84,
+      "boundary_pct": 22.52,
+      "balls_per_boundary": 4.44,
+      "dot_pct": 30.92,
+      "balls_per_wicket": 11.82,
+      "confidence": "high"
+    }
+  },
+  "bowling_sample_team": "MI",
+  "bowling_phases_mi": {
+    "powerplay": {
+      "legal_balls": 9972,
+      "runs_conceded": 12392,
+      "wickets": 391,
+      "economy": 7.46,
+      "strike_rate": 25.5,
+      "dot_pct": 50.32,
+      "confidence": "high"
+    },
+    "middle": {
+      "legal_balls": 14919,
+      "runs_conceded": 19358,
+      "wickets": 626,
+      "economy": 7.79,
+      "strike_rate": 23.83,
+      "dot_pct": 33.47,
+      "confidence": "high"
+    },
+    "death": {
+      "legal_balls": 7186,
+      "runs_conceded": 11380,
+      "wickets": 547,
+      "economy": 9.5,
+      "strike_rate": 13.14,
+      "dot_pct": 32.02,
+      "confidence": "high"
+    }
+  },
+  "top_partnerships_count": 10,
+  "top_partnership": {
+    "batter1": "AB de Villiers",
+    "batter2": "V Kohli",
+    "matches": 76,
+    "runs": 3123,
+    "balls": 2005,
+    "run_rate": 9.35,
+    "runs_per_match": 41.1,
+    "wickets_lost": 71,
+    "match_win_rate_when_batting": 50.4,
+    "confidence": "high"
+  },
+  "top_matchups_count": 10,
+  "top_matchup": {
+    "batter_id": "ba607b88",
+    "batter": "V Kohli",
+    "bowler_id": "fe93fd9d",
+    "bowler": "RA Jadeja",
+    "matches": 21,
+    "balls": 160,
+    "runs": 179,
+    "dismissals": 3,
+    "raw_strike_rate": 111.87,
+    "shrunk_strike_rate": 115.2,
+    "dot_pct": 31.87,
+    "average": 59.67,
+    "confidence": "high",
+    "sample_warning": false
+  },
+  "bowling_cap_validation": {
+    "valid_4_over_cap": true,
+    "invalid_5_over_rejected": true
+  },
+  "tactical_decision_sample": {
+    "candidates_count": 4,
+    "model_name": "logistic_regression"
+  },
+  "tactical_simulation_5000": {
+    "seed": 42,
+    "n_sim": 5000,
+    "model_name": "logistic_regression",
+    "state": {
+      "innings_number": 2,
+      "runs": 110,
+      "wickets_remaining": 6,
+      "balls_remaining": 42,
+      "target": 175
+    },
+    "baseline_strategy": {
+      "n_sim": 5000,
+      "mean_win_prob": 0.6159,
+      "std_outcome_prob": 0.1555,
+      "sampling_se": 0.0022,
+      "sampling_ci_95": [
+        0.6116,
+        0.6202
+      ],
+      "p10_win_prob": 0.3934,
+      "p50_win_prob": 0.6177,
+      "p90_win_prob": 0.8198,
+      "mean_runs_next_2ov": 15.89,
+      "wicket_rate_next_2ov": 0.252
+    },
+    "alternative_strategy": {
+      "n_sim": 5000,
+      "mean_win_prob": 0.7399,
+      "std_outcome_prob": 0.174,
+      "sampling_se": 0.00246,
+      "sampling_ci_95": [
+        0.7351,
+        0.7447
+      ],
+      "p10_win_prob": 0.4876,
+      "p50_win_prob": 0.7794,
+      "p90_win_prob": 0.9286,
+      "mean_runs_next_2ov": 21.99,
+      "wicket_rate_next_2ov": 0.45
+    },
+    "expected_delta_win_prob": 0.124,
+    "preferred": "alternative",
+    "uncertainty_note": "sampling_ci_95 captures Monte Carlo sampling variance only; real-world model and execution uncertainty are substantially wider."
+  },
+  "limitations": [
+    "Cricsheet data lacks pitch speed, swing/seam trajectory, and fielding placement coordinates.",
+    "Tactical simulations represent hypothetical 2-over distributions, not guaranteed causal gains.",
+    "Small-sample matchups and positions apply empirical Bayes shrinkage and confidence warnings."
+  ]
+}
