@@ -18,6 +18,8 @@ APP_VERSION: str = "1.0.0"
 CORS_ORIGINS: list[str] = [
     "http://127.0.0.1:5173",
     "http://localhost:5173",
+    "http://127.0.0.1:5174",
+    "http://localhost:5174",
     "http://127.0.0.1:4173",
     "http://localhost:4173",
 ]

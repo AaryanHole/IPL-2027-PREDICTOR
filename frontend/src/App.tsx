@@ -6,8 +6,11 @@ import {
   History,
   LayoutDashboard,
   Layers,
+  Shield,
+  Sparkles,
   Swords,
   Trophy,
+  Users,
 } from "lucide-react";
 import OverviewPage from "./pages/OverviewPage";
 import TeamAnalyticsPage from "./pages/TeamAnalyticsPage";
@@ -16,9 +19,15 @@ import SimulatorPage from "./pages/SimulatorPage";
 import ScenarioAnalysisPage from "./pages/ScenarioAnalysisPage";
 import HistoricalBacktestPage from "./pages/HistoricalBacktestPage";
 import ModelInsightsPage from "./pages/ModelInsightsPage";
+import SquadsPage from "./pages/SquadsPage";
+import PlayersPage from "./pages/PlayersPage";
+import UpdatedPredictionsPage from "./pages/UpdatedPredictionsPage";
 
 type PageKey =
   | "overview"
+  | "squads"
+  | "players"
+  | "updated"
   | "teams"
   | "predictor"
   | "simulator"
@@ -28,6 +37,9 @@ type PageKey =
 
 const NAV_ITEMS: { key: PageKey; label: string; icon: typeof LayoutDashboard }[] = [
   { key: "overview", label: "Overview", icon: LayoutDashboard },
+  { key: "updated", label: "2027 Estimates", icon: Sparkles },
+  { key: "squads", label: "IPL 2027 Squads", icon: Shield },
+  { key: "players", label: "Players", icon: Users },
   { key: "teams", label: "Team Analytics", icon: BarChart3 },
   { key: "predictor", label: "Match Predictor", icon: Swords },
   { key: "simulator", label: "Simulator", icon: Dices },
@@ -42,6 +54,9 @@ export default function App() {
   const renderPage = () => {
     switch (page) {
       case "overview": return <OverviewPage />;
+      case "updated": return <UpdatedPredictionsPage />;
+      case "squads": return <SquadsPage />;
+      case "players": return <PlayersPage />;
       case "teams": return <TeamAnalyticsPage />;
       case "predictor": return <MatchPredictorPage />;
       case "simulator": return <SimulatorPage />;

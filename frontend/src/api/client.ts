@@ -52,4 +52,23 @@ export const api = {
   getModelsPerformance: () => fetchJson<Record<string, unknown>>("/models/performance"),
   getModelsCalibration: () => fetchJson<Record<string, unknown>>("/models/calibration"),
   getModelsLimitations: () => fetchJson<{ predictive_signal_note: string; limitations: string[] }>("/models/limitations"),
+  getPlayers: (params: { team?: string; role?: string; search?: string; limit?: number } = {}) => {
+    const qs = new URLSearchParams();
+    if (params.team) qs.set("team", params.team);
+    if (params.role) qs.set("role", params.role);
+    if (params.search) qs.set("search", params.search);
+    if (params.limit) qs.set("limit", String(params.limit));
+    const q = qs.toString();
+    return fetchJson<{ total_matching: number; players: Record<string, unknown>[] }>(`/players${q ? `?${q}` : ""}`);
+  },
+  comparePlayers: (player1: string, player2: string) =>
+    fetchJson<{ player1: Record<string, unknown>; player2: Record<string, unknown>; overall_rating_diff: number | null }>(
+      `/players/compare?player1=${encodeURIComponent(player1)}&player2=${encodeURIComponent(player2)}`
+    ),
+  getSquads: () => fetchJson<{ metadata: Record<string, unknown>; teams: Record<string, unknown>[] }>("/squads"),
+  compareSquads: (team1: string, team2: string) =>
+    fetchJson<{ team1: Record<string, unknown>; team2: Record<string, unknown>; metrics: { metric: string; team1: number; team2: number }[] }>(
+      `/squads/compare?team1=${encodeURIComponent(team1)}&team2=${encodeURIComponent(team2)}`
+    ),
+  getUpdatedPredictions: () => fetchJson<Record<string, unknown>>("/simulation/updated-predictions"),
 };

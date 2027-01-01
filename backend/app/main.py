@@ -11,7 +11,9 @@ from backend.app.api.routes import (
     matches,
     models,
     overview,
+    players,
     simulation,
+    squads,
     teams,
 )
 from backend.app.config import API_PREFIX, APP_TITLE, APP_VERSION, CORS_ORIGINS
@@ -37,7 +39,17 @@ def create_app() -> FastAPI:
 
     register_exception_handlers(app)
 
-    for r in (health.router, overview.router, teams.router, matches.router, simulation.router, historical.router, models.router):
+    for r in (
+        health.router,
+        overview.router,
+        teams.router,
+        matches.router,
+        simulation.router,
+        historical.router,
+        models.router,
+        players.router,
+        squads.router,
+    ):
         app.include_router(r, prefix=API_PREFIX)
 
     return app

@@ -1,0 +1,2013 @@
+{
+  "generated_at_utc": "2027-01-01T18:32:20.259448+00:00",
+  "data_acquisition": {
+    "metadata": {
+      "season_year": 2027,
+      "retention_announced_date": "2026-11-18",
+      "auction_date": "2026-12-16",
+      "auction_venue": "ITC Grand Goa",
+      "tournament_window": {
+        "start": "2027-03-27",
+        "end": "2027-05-30"
+      },
+      "expected_matches": 74,
+      "official_schedule_status": "unavailable_not_yet_published",
+      "total_players_retained_official": 184,
+      "total_players_bought_auction_official": 68,
+      "retrieved_at_utc": "2027-01-01T18:30:00Z",
+      "sources": [
+        {
+          "name": "IPL Official Website",
+          "url": "https://www.iplt20.com/"
+        },
+        {
+          "name": "Wikipedia - 2027 Indian Premier League",
+          "url": "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
+        },
+        {
+          "name": "Wisden / Crex / NDTV / CricketWorld cross-check",
+          "url": "https://wisden.com/"
+        }
+      ],
+      "verification_note": "Includes verified retained, traded, and auction-acquired players across all 10 franchises. Unverified bench additions are omitted rather than invented."
+    },
+    "total_teams": 10,
+    "total_players_recorded": 131,
+    "matched_to_historical_registry": 102,
+    "uncapped_or_new_players": 29,
+    "match_rate_pct": 77.86,
+    "players_per_team": {
+      "CSK": 18,
+      "DC": 14,
+      "GT": 17,
+      "KKR": 10,
+      "LSG": 15,
+      "MI": 15,
+      "PBKS": 7,
+      "RCB": 17,
+      "RR": 7,
+      "SRH": 11
+    }
+  },
+  "player_intelligence": {
+    "players_total": 804,
+    "players_with_reliable_rating": 686,
+    "top_10_players": [
+      {
+        "player_id": "470f446b",
+        "player_name": "V Suryavanshi",
+        "role": "batter",
+        "overall_rating": 95.0,
+        "batting_rating": 95.0,
+        "bowling_rating": NaN,
+        "ipl_matches_prior": 23
+      },
+      {
+        "player_id": "64d43928",
+        "player_name": "Sohail Tanvir",
+        "role": "bowler",
+        "overall_rating": 75.63,
+        "batting_rating": 47.86,
+        "bowling_rating": 75.63,
+        "ipl_matches_prior": 11
+      },
+      {
+        "player_id": "b5797845",
+        "player_name": "Priyansh Arya",
+        "role": "batter",
+        "overall_rating": 75.37,
+        "batting_rating": 75.37,
+        "bowling_rating": NaN,
+        "ipl_matches_prior": 31
+      },
+      {
+        "player_id": "bf74b130",
+        "player_name": "FH Allen",
+        "role": "batter",
+        "overall_rating": 74.64,
+        "batting_rating": 74.64,
+        "bowling_rating": NaN,
+        "ipl_matches_prior": 11
+      },
+      {
+        "player_id": "235c2bb6",
+        "player_name": "H Klaasen",
+        "role": "wicketkeeper_batter",
+        "overall_rating": 72.52,
+        "batting_rating": 72.52,
+        "bowling_rating": NaN,
+        "ipl_matches_prior": 60
+      },
+      {
+        "player_id": "d5130a30",
+        "player_name": "B Sai Sudharsan",
+        "role": "batter",
+        "overall_rating": 72.02,
+        "batting_rating": 72.02,
+        "bowling_rating": NaN,
+        "ipl_matches_prior": 57
+      },
+      {
+        "player_id": "f29185a1",
+        "player_name": "Abhishek Sharma",
+        "role": "batter",
+        "overall_rating": 71.73,
+        "batting_rating": 71.73,
+        "bowling_rating": 35.22,
+        "ipl_matches_prior": 92
+      },
+      {
+        "player_id": "3d284ca3",
+        "player_name": "PD Salt",
+        "role": "wicketkeeper_batter",
+        "overall_rating": 71.56,
+        "batting_rating": 71.56,
+        "bowling_rating": NaN,
+        "ipl_matches_prior": 40
+      },
+      {
+        "player_id": "12b610c2",
+        "player_name": "TM Head",
+        "role": "batter",
+        "overall_rating": 70.31,
+        "batting_rating": 70.31,
+        "bowling_rating": 39.25,
+        "ipl_matches_prior": 52
+      },
+      {
+        "player_id": "b2b4f545",
+        "player_name": "A Mhatre",
+        "role": "batter",
+        "overall_rating": 70.27,
+        "batting_rating": 70.27,
+        "bowling_rating": NaN,
+        "ipl_matches_prior": 13
+      }
+    ]
+  },
+  "squad_strength_leaderboard": [
+    {
+      "team_id": "RCB",
+      "overall_squad_strength": 57.45,
+      "batting_strength": 65.37,
+      "bowling_strength": 49.83,
+      "allrounder_strength": 54.48,
+      "squad_balance_score": 51.44,
+      "phase_profile": {
+        "pp_bat_sr_avg": 137.1,
+        "death_bat_sr_avg": 195.3,
+        "death_bowl_econ_avg": 9.06
+      },
+      "composition": {
+        "team_id": "RCB",
+        "squad_size_verified": 17,
+        "domestic_count": 10,
+        "overseas_count": 7,
+        "retained_count": 15,
+        "traded_count": 0,
+        "auction_count": 2,
+        "wicketkeeper_count": 2,
+        "players_with_reliable_ipl_rating": 14,
+        "historical_coverage_pct": 82.4,
+        "avg_ipl_experience": 69.4,
+        "role_counts": {
+          "batter": 5,
+          "wicketkeeper_batter": 2,
+          "allrounder": 3,
+          "bowler": 4,
+          "insufficient_data": 3
+        }
+      },
+      "uncertainty_level": "moderate",
+      "top_contributors": [
+        {
+          "player_id": "3d284ca3",
+          "player_name": "Phil Salt",
+          "role": "wicketkeeper_batter",
+          "overall_rating": 71.56,
+          "batting_rating": 71.56,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "c740ea83",
+          "player_name": "Rajat Patidar",
+          "role": "batter",
+          "overall_rating": 69.62,
+          "batting_rating": 69.62,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "f1f99156",
+          "player_name": "Tim David",
+          "role": "batter",
+          "overall_rating": 64.59,
+          "batting_rating": 64.59,
+          "bowling_rating": 49.0
+        },
+        {
+          "player_id": "ba607b88",
+          "player_name": "Virat Kohli",
+          "role": "batter",
+          "overall_rating": 62.66,
+          "batting_rating": 62.66,
+          "bowling_rating": 31.99
+        },
+        {
+          "player_id": "a24be938",
+          "player_name": "Venkatesh Iyer",
+          "role": "batter",
+          "overall_rating": 59.33,
+          "batting_rating": 59.33,
+          "bowling_rating": 38.76
+        }
+      ]
+    },
+    {
+      "team_id": "GT",
+      "overall_squad_strength": 56.84,
+      "batting_strength": 60.38,
+      "bowling_strength": 54.15,
+      "allrounder_strength": 48.83,
+      "squad_balance_score": 51.6,
+      "phase_profile": {
+        "pp_bat_sr_avg": 135.7,
+        "death_bat_sr_avg": 176.2,
+        "death_bowl_econ_avg": 8.55
+      },
+      "composition": {
+        "team_id": "GT",
+        "squad_size_verified": 17,
+        "domestic_count": 12,
+        "overseas_count": 5,
+        "retained_count": 16,
+        "traded_count": 1,
+        "auction_count": 0,
+        "wicketkeeper_count": 3,
+        "players_with_reliable_ipl_rating": 15,
+        "historical_coverage_pct": 88.2,
+        "avg_ipl_experience": 74.8,
+        "role_counts": {
+          "batter": 3,
+          "bowler": 8,
+          "wicketkeeper_batter": 3,
+          "allrounder": 2,
+          "insufficient_data": 1
+        }
+      },
+      "uncertainty_level": "moderate",
+      "top_contributors": [
+        {
+          "player_id": "d5130a30",
+          "player_name": "Sai Sudharsan",
+          "role": "batter",
+          "overall_rating": 72.02,
+          "batting_rating": 72.02,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "b4b99816",
+          "player_name": "Shubman Gill",
+          "role": "batter",
+          "overall_rating": 66.09,
+          "batting_rating": 66.09,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "99b75528",
+          "player_name": "Jos Buttler",
+          "role": "wicketkeeper_batter",
+          "overall_rating": 65.68,
+          "batting_rating": 65.68,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "5f547c8b",
+          "player_name": "Rashid Khan",
+          "role": "bowler",
+          "overall_rating": 56.19,
+          "batting_rating": 48.37,
+          "bowling_rating": 55.18
+        },
+        {
+          "player_id": "0f721006",
+          "player_name": "Jason Holder",
+          "role": "bowler",
+          "overall_rating": 54.52,
+          "batting_rating": 42.05,
+          "bowling_rating": 54.52
+        }
+      ]
+    },
+    {
+      "team_id": "MI",
+      "overall_squad_strength": 55.8,
+      "batting_strength": 59.2,
+      "bowling_strength": 52.59,
+      "allrounder_strength": 55.89,
+      "squad_balance_score": 53.08,
+      "phase_profile": {
+        "pp_bat_sr_avg": 131.7,
+        "death_bat_sr_avg": 147.2,
+        "death_bowl_econ_avg": 8.68
+      },
+      "composition": {
+        "team_id": "MI",
+        "squad_size_verified": 15,
+        "domestic_count": 8,
+        "overseas_count": 7,
+        "retained_count": 13,
+        "traded_count": 1,
+        "auction_count": 1,
+        "wicketkeeper_count": 2,
+        "players_with_reliable_ipl_rating": 11,
+        "historical_coverage_pct": 73.3,
+        "avg_ipl_experience": 74.3,
+        "role_counts": {
+          "batter": 4,
+          "bowler": 5,
+          "allrounder": 1,
+          "insufficient_data": 3,
+          "wicketkeeper_batter": 2
+        }
+      },
+      "uncertainty_level": "moderate",
+      "top_contributors": [
+        {
+          "player_id": "9caf69a1",
+          "player_name": "Will Jacks",
+          "role": "allrounder",
+          "overall_rating": 60.9,
+          "batting_rating": 60.9,
+          "bowling_rating": 40.79
+        },
+        {
+          "player_id": "271f83cd",
+          "player_name": "Suryakumar Yadav",
+          "role": "batter",
+          "overall_rating": 60.72,
+          "batting_rating": 60.72,
+          "bowling_rating": 49.0
+        },
+        {
+          "player_id": "b0482a1d",
+          "player_name": "Tilak Varma",
+          "role": "batter",
+          "overall_rating": 59.61,
+          "batting_rating": 59.61,
+          "bowling_rating": 47.58
+        },
+        {
+          "player_id": "fffa744b",
+          "player_name": "Naman Dhir",
+          "role": "batter",
+          "overall_rating": 59.11,
+          "batting_rating": 59.11,
+          "bowling_rating": 41.22
+        },
+        {
+          "player_id": "462411b3",
+          "player_name": "Jasprit Bumrah",
+          "role": "bowler",
+          "overall_rating": 57.52,
+          "batting_rating": 34.85,
+          "bowling_rating": 57.52
+        }
+      ]
+    },
+    {
+      "team_id": "CSK",
+      "overall_squad_strength": 54.53,
+      "batting_strength": 57.44,
+      "bowling_strength": 51.55,
+      "allrounder_strength": 56.31,
+      "squad_balance_score": 52.69,
+      "phase_profile": {
+        "pp_bat_sr_avg": 122.0,
+        "death_bat_sr_avg": 178.0,
+        "death_bowl_econ_avg": 7.34
+      },
+      "composition": {
+        "team_id": "CSK",
+        "squad_size_verified": 18,
+        "domestic_count": 11,
+        "overseas_count": 7,
+        "retained_count": 12,
+        "traded_count": 2,
+        "auction_count": 4,
+        "wicketkeeper_count": 1,
+        "players_with_reliable_ipl_rating": 14,
+        "historical_coverage_pct": 77.8,
+        "avg_ipl_experience": 51.9,
+        "role_counts": {
+          "batter": 4,
+          "wicketkeeper_batter": 1,
+          "insufficient_data": 4,
+          "bowler": 7,
+          "allrounder": 2
+        }
+      },
+      "uncertainty_level": "moderate",
+      "top_contributors": [
+        {
+          "player_id": "a4cc73aa",
+          "player_name": "Sanju Samson",
+          "role": "wicketkeeper_batter",
+          "overall_rating": 59.63,
+          "batting_rating": 59.63,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "45a43fe2",
+          "player_name": "Ruturaj Gaikwad",
+          "role": "batter",
+          "overall_rating": 58.48,
+          "batting_rating": 58.48,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "a4e37e47",
+          "player_name": "Shivam Dube",
+          "role": "batter",
+          "overall_rating": 58.14,
+          "batting_rating": 58.14,
+          "bowling_rating": 30.87
+        },
+        {
+          "player_id": "59559bc2",
+          "player_name": "Jamie Overton",
+          "role": "allrounder",
+          "overall_rating": 57.35,
+          "batting_rating": 55.71,
+          "bowling_rating": 50.45
+        },
+        {
+          "player_id": "efc04be7",
+          "player_name": "Noor Ahmad",
+          "role": "bowler",
+          "overall_rating": 55.98,
+          "batting_rating": 31.88,
+          "bowling_rating": 55.98
+        }
+      ]
+    },
+    {
+      "team_id": "DC",
+      "overall_squad_strength": 53.23,
+      "batting_strength": 60.74,
+      "bowling_strength": 44.95,
+      "allrounder_strength": 49.73,
+      "squad_balance_score": 49.92,
+      "phase_profile": {
+        "pp_bat_sr_avg": 110.9,
+        "death_bat_sr_avg": 178.7,
+        "death_bowl_econ_avg": 10.08
+      },
+      "composition": {
+        "team_id": "DC",
+        "squad_size_verified": 14,
+        "domestic_count": 9,
+        "overseas_count": 5,
+        "retained_count": 11,
+        "traded_count": 2,
+        "auction_count": 1,
+        "wicketkeeper_count": 3,
+        "players_with_reliable_ipl_rating": 11,
+        "historical_coverage_pct": 78.6,
+        "avg_ipl_experience": 58.7,
+        "role_counts": {
+          "wicketkeeper_batter": 3,
+          "allrounder": 1,
+          "batter": 4,
+          "bowler": 4,
+          "insufficient_data": 2
+        }
+      },
+      "uncertainty_level": "moderate",
+      "top_contributors": [
+        {
+          "player_id": "b17e2f24",
+          "player_name": "KL Rahul",
+          "role": "wicketkeeper_batter",
+          "overall_rating": 67.85,
+          "batting_rating": 67.85,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "84d9c311",
+          "player_name": "Ashutosh Sharma",
+          "role": "batter",
+          "overall_rating": 61.82,
+          "batting_rating": 61.82,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "919a3be2",
+          "player_name": "Rishabh Pant",
+          "role": "wicketkeeper_batter",
+          "overall_rating": 60.24,
+          "batting_rating": 60.24,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "f834dcfc",
+          "player_name": "Lungi Ngidi",
+          "role": "bowler",
+          "overall_rating": 58.84,
+          "batting_rating": 49.3,
+          "bowling_rating": 58.84
+        },
+        {
+          "player_id": "8b3e9c7c",
+          "player_name": "Prithvi Shaw",
+          "role": "batter",
+          "overall_rating": 58.13,
+          "batting_rating": 58.13,
+          "bowling_rating": null
+        }
+      ]
+    },
+    {
+      "team_id": "LSG",
+      "overall_squad_strength": 52.57,
+      "batting_strength": 55.05,
+      "bowling_strength": 49.27,
+      "allrounder_strength": 58.55,
+      "squad_balance_score": 53.67,
+      "phase_profile": {
+        "pp_bat_sr_avg": 125.5,
+        "death_bat_sr_avg": 142.2,
+        "death_bowl_econ_avg": 9.28
+      },
+      "composition": {
+        "team_id": "LSG",
+        "squad_size_verified": 15,
+        "domestic_count": 11,
+        "overseas_count": 4,
+        "retained_count": 12,
+        "traded_count": 2,
+        "auction_count": 1,
+        "wicketkeeper_count": 2,
+        "players_with_reliable_ipl_rating": 10,
+        "historical_coverage_pct": 66.7,
+        "avg_ipl_experience": 39.4,
+        "role_counts": {
+          "wicketkeeper_batter": 2,
+          "allrounder": 3,
+          "insufficient_data": 4,
+          "bowler": 5,
+          "batter": 1
+        }
+      },
+      "uncertainty_level": "elevated_partial_roster_or_new_players",
+      "top_contributors": [
+        {
+          "player_id": "3d8feaf8",
+          "player_name": "Mitchell Marsh",
+          "role": "allrounder",
+          "overall_rating": 66.27,
+          "batting_rating": 63.44,
+          "bowling_rating": 54.44
+        },
+        {
+          "player_id": "3241e3fd",
+          "player_name": "Nicholas Pooran",
+          "role": "wicketkeeper_batter",
+          "overall_rating": 63.38,
+          "batting_rating": 63.38,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "c33d8116",
+          "player_name": "Mohsin Khan",
+          "role": "bowler",
+          "overall_rating": 53.41,
+          "batting_rating": 44.42,
+          "bowling_rating": 53.41
+        },
+        {
+          "player_id": "8e514b4c",
+          "player_name": "Abdul Samad",
+          "role": "batter",
+          "overall_rating": 51.35,
+          "batting_rating": 51.35,
+          "bowling_rating": 31.5
+        },
+        {
+          "player_id": "e94915e6",
+          "player_name": "Sam Curran",
+          "role": "allrounder",
+          "overall_rating": 49.47,
+          "batting_rating": 49.47,
+          "bowling_rating": 34.66
+        }
+      ]
+    },
+    {
+      "team_id": "SRH",
+      "overall_squad_strength": 51.64,
+      "batting_strength": 61.41,
+      "bowling_strength": 40.68,
+      "allrounder_strength": 50.0,
+      "squad_balance_score": 48.25,
+      "phase_profile": {
+        "pp_bat_sr_avg": 133.6,
+        "death_bat_sr_avg": 170.8,
+        "death_bowl_econ_avg": 10.18
+      },
+      "composition": {
+        "team_id": "SRH",
+        "squad_size_verified": 11,
+        "domestic_count": 5,
+        "overseas_count": 6,
+        "retained_count": 5,
+        "traded_count": 1,
+        "auction_count": 5,
+        "wicketkeeper_count": 3,
+        "players_with_reliable_ipl_rating": 8,
+        "historical_coverage_pct": 72.7,
+        "avg_ipl_experience": 46.2,
+        "role_counts": {
+          "bowler": 2,
+          "wicketkeeper_batter": 3,
+          "batter": 4,
+          "insufficient_data": 2
+        }
+      },
+      "uncertainty_level": "moderate",
+      "top_contributors": [
+        {
+          "player_id": "235c2bb6",
+          "player_name": "Heinrich Klaasen",
+          "role": "wicketkeeper_batter",
+          "overall_rating": 72.52,
+          "batting_rating": 72.52,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "f29185a1",
+          "player_name": "Abhishek Sharma",
+          "role": "batter",
+          "overall_rating": 71.73,
+          "batting_rating": 71.73,
+          "bowling_rating": 35.22
+        },
+        {
+          "player_id": "ad3b6e95",
+          "player_name": "Abishek Porel",
+          "role": "wicketkeeper_batter",
+          "overall_rating": 54.48,
+          "batting_rating": 54.48,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "6a26221c",
+          "player_name": "Aiden Markram",
+          "role": "batter",
+          "overall_rating": 53.71,
+          "batting_rating": 53.71,
+          "bowling_rating": 32.69
+        },
+        {
+          "player_id": "ba5e1069",
+          "player_name": "Rachin Ravindra",
+          "role": "batter",
+          "overall_rating": 53.47,
+          "batting_rating": 53.47,
+          "bowling_rating": 48.07
+        }
+      ]
+    },
+    {
+      "team_id": "KKR",
+      "overall_squad_strength": 51.44,
+      "batting_strength": 49.86,
+      "bowling_strength": 52.82,
+      "allrounder_strength": 50.61,
+      "squad_balance_score": 48.81,
+      "phase_profile": {
+        "pp_bat_sr_avg": 145.4,
+        "death_bat_sr_avg": 124.3,
+        "death_bowl_econ_avg": 8.54
+      },
+      "composition": {
+        "team_id": "KKR",
+        "squad_size_verified": 10,
+        "domestic_count": 7,
+        "overseas_count": 3,
+        "retained_count": 7,
+        "traded_count": 0,
+        "auction_count": 3,
+        "wicketkeeper_count": 0,
+        "players_with_reliable_ipl_rating": 6,
+        "historical_coverage_pct": 60.0,
+        "avg_ipl_experience": 46.1,
+        "role_counts": {
+          "batter": 2,
+          "bowler": 3,
+          "insufficient_data": 4,
+          "allrounder": 1
+        }
+      },
+      "uncertainty_level": "elevated_partial_roster_or_new_players",
+      "top_contributors": [
+        {
+          "player_id": "9d430b40",
+          "player_name": "Sunil Narine",
+          "role": "bowler",
+          "overall_rating": 64.03,
+          "batting_rating": 57.41,
+          "bowling_rating": 60.31
+        },
+        {
+          "player_id": "be24ead0",
+          "player_name": "Ramandeep Singh",
+          "role": "batter",
+          "overall_rating": 56.67,
+          "batting_rating": 48.11,
+          "bowling_rating": 55.74
+        },
+        {
+          "player_id": "0a509d6b",
+          "player_name": "Rinku Singh",
+          "role": "batter",
+          "overall_rating": 55.96,
+          "batting_rating": 55.96,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "5b7ab5a9",
+          "player_name": "Varun Chakravarthy",
+          "role": "bowler",
+          "overall_rating": 55.25,
+          "batting_rating": 33.95,
+          "bowling_rating": 55.25
+        },
+        {
+          "player_id": "e087956b",
+          "player_name": "Ben Stokes",
+          "role": "allrounder",
+          "overall_rating": 51.12,
+          "batting_rating": 51.12,
+          "bowling_rating": 39.53
+        }
+      ]
+    },
+    {
+      "team_id": "PBKS",
+      "overall_squad_strength": 51.07,
+      "batting_strength": 53.82,
+      "bowling_strength": 45.53,
+      "allrounder_strength": 56.46,
+      "squad_balance_score": 52.94,
+      "phase_profile": {
+        "pp_bat_sr_avg": 118.7,
+        "death_bat_sr_avg": 135.4,
+        "death_bowl_econ_avg": 11.59
+      },
+      "composition": {
+        "team_id": "PBKS",
+        "squad_size_verified": 7,
+        "domestic_count": 5,
+        "overseas_count": 2,
+        "retained_count": 6,
+        "traded_count": 1,
+        "auction_count": 0,
+        "wicketkeeper_count": 1,
+        "players_with_reliable_ipl_rating": 5,
+        "historical_coverage_pct": 71.4,
+        "avg_ipl_experience": 92.9,
+        "role_counts": {
+          "batter": 2,
+          "allrounder": 2,
+          "wicketkeeper_batter": 1,
+          "bowler": 1,
+          "insufficient_data": 1
+        }
+      },
+      "uncertainty_level": "moderate",
+      "top_contributors": [
+        {
+          "player_id": "26989d80",
+          "player_name": "Shashank Singh",
+          "role": "batter",
+          "overall_rating": 63.99,
+          "batting_rating": 63.32,
+          "bowling_rating": 47.24
+        },
+        {
+          "player_id": "85ec8e33",
+          "player_name": "Shreyas Iyer",
+          "role": "batter",
+          "overall_rating": 59.24,
+          "batting_rating": 59.24,
+          "bowling_rating": 49.0
+        },
+        {
+          "player_id": "d9273ee7",
+          "player_name": "Marcus Stoinis",
+          "role": "allrounder",
+          "overall_rating": 58.71,
+          "batting_rating": 58.71,
+          "bowling_rating": 33.19
+        },
+        {
+          "player_id": "57ee1fde",
+          "player_name": "Yuzvendra Chahal",
+          "role": "bowler",
+          "overall_rating": 54.4,
+          "batting_rating": 27.05,
+          "bowling_rating": 54.4
+        },
+        {
+          "player_id": "dbe50b21",
+          "player_name": "Hardik Pandya",
+          "role": "allrounder",
+          "overall_rating": 53.81,
+          "batting_rating": 53.81,
+          "bowling_rating": 36.95
+        }
+      ]
+    },
+    {
+      "team_id": "RR",
+      "overall_squad_strength": 50.93,
+      "batting_strength": 52.95,
+      "bowling_strength": 47.71,
+      "allrounder_strength": 50.0,
+      "squad_balance_score": 51.36,
+      "phase_profile": {
+        "pp_bat_sr_avg": 152.9,
+        "death_bat_sr_avg": 181.2,
+        "death_bowl_econ_avg": 10.39
+      },
+      "composition": {
+        "team_id": "RR",
+        "squad_size_verified": 7,
+        "domestic_count": 6,
+        "overseas_count": 1,
+        "retained_count": 5,
+        "traded_count": 2,
+        "auction_count": 0,
+        "wicketkeeper_count": 1,
+        "players_with_reliable_ipl_rating": 7,
+        "historical_coverage_pct": 100.0,
+        "avg_ipl_experience": 81.9,
+        "role_counts": {
+          "batter": 2,
+          "wicketkeeper_batter": 1,
+          "bowler": 4
+        }
+      },
+      "uncertainty_level": "moderate",
+      "top_contributors": [
+        {
+          "player_id": "6c19c6e5",
+          "player_name": "Yashasvi Jaiswal",
+          "role": "batter",
+          "overall_rating": 64.68,
+          "batting_rating": 64.68,
+          "bowling_rating": 49.83
+        },
+        {
+          "player_id": "bcf325d2",
+          "player_name": "Dhruv Jurel",
+          "role": "wicketkeeper_batter",
+          "overall_rating": 58.66,
+          "batting_rating": 58.66,
+          "bowling_rating": null
+        },
+        {
+          "player_id": "04a418e8",
+          "player_name": "Riyan Parag",
+          "role": "batter",
+          "overall_rating": 56.18,
+          "batting_rating": 56.18,
+          "bowling_rating": 33.62
+        },
+        {
+          "player_id": "5574750c",
+          "player_name": "Jofra Archer",
+          "role": "bowler",
+          "overall_rating": 51.3,
+          "batting_rating": 47.57,
+          "bowling_rating": 50.53
+        },
+        {
+          "player_id": "ce820073",
+          "player_name": "Sandeep Sharma",
+          "role": "bowler",
+          "overall_rating": 45.73,
+          "batting_rating": 36.2,
+          "bowling_rating": 45.73
+        }
+      ]
+    }
+  ],
+  "model_comparison": {
+    "eval_seasons": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "validation_seasons": [
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "locked_holdout_season": 2026,
+    "selection_criterion": "lowest_oof_2022_2025_log_loss",
+    "selected_model": "C_squad_only",
+    "retained_elo_baseline": false,
+    "models": {
+      "A_elo_baseline": {
+        "oof_2022_2025": {
+          "n_matches": 288,
+          "log_loss": 0.69844,
+          "brier_score": 0.25264,
+          "roc_auc": 0.46998,
+          "accuracy": 0.47222,
+          "precision": 0.47586,
+          "recall": 0.47586,
+          "f1_score": 0.47586,
+          "ece": 0.04866,
+          "mean_predicted_prob": 0.50074,
+          "observed_positive_rate": 0.50347,
+          "confusion_matrix": [
+            [
+              67,
+              76
+            ],
+            [
+              76,
+              69
+            ]
+          ]
+        },
+        "holdout_2026": {
+          "n_matches": 72,
+          "log_loss": 0.69131,
+          "brier_score": 0.24908,
+          "roc_auc": 0.52099,
+          "accuracy": 0.5,
+          "precision": 0.35484,
+          "recall": 0.40741,
+          "f1_score": 0.37931,
+          "ece": 0.12274,
+          "mean_predicted_prob": 0.49774,
+          "observed_positive_rate": 0.375,
+          "confusion_matrix": [
+            [
+              25,
+              20
+            ],
+            [
+              16,
+              11
+            ]
+          ]
+        }
+      },
+      "B_franchise_only_lr": {
+        "oof_2022_2025": {
+          "n_matches": 288,
+          "log_loss": 0.71435,
+          "brier_score": 0.26023,
+          "roc_auc": 0.48314,
+          "accuracy": 0.48611,
+          "precision": 0.48936,
+          "recall": 0.47586,
+          "f1_score": 0.48252,
+          "ece": 0.09635,
+          "mean_predicted_prob": 0.49803,
+          "observed_positive_rate": 0.50347,
+          "confusion_matrix": [
+            [
+              71,
+              72
+            ],
+            [
+              76,
+              69
+            ]
+          ]
+        },
+        "holdout_2026": {
+          "n_matches": 72,
+          "log_loss": 0.69763,
+          "brier_score": 0.25231,
+          "roc_auc": 0.47737,
+          "accuracy": 0.45833,
+          "precision": 0.32353,
+          "recall": 0.40741,
+          "f1_score": 0.36066,
+          "ece": 0.11602,
+          "mean_predicted_prob": 0.49102,
+          "observed_positive_rate": 0.375,
+          "confusion_matrix": [
+            [
+              22,
+              23
+            ],
+            [
+              16,
+              11
+            ]
+          ]
+        }
+      },
+      "C_squad_only": {
+        "features": [
+          "squad_diff"
+        ],
+        "oof_2022_2025": {
+          "n_matches": 288,
+          "log_loss": 0.68973,
+          "brier_score": 0.2483,
+          "roc_auc": 0.56354,
+          "accuracy": 0.5625,
+          "precision": 0.56209,
+          "recall": 0.5931,
+          "f1_score": 0.57718,
+          "ece": 0.04763,
+          "mean_predicted_prob": 0.50119,
+          "observed_positive_rate": 0.50347,
+          "confusion_matrix": [
+            [
+              76,
+              67
+            ],
+            [
+              59,
+              86
+            ]
+          ]
+        },
+        "holdout_2026": {
+          "n_matches": 72,
+          "log_loss": 0.6974,
+          "brier_score": 0.25213,
+          "roc_auc": 0.44444,
+          "accuracy": 0.45833,
+          "precision": 0.32353,
+          "recall": 0.40741,
+          "f1_score": 0.36066,
+          "ece": 0.12508,
+          "mean_predicted_prob": 0.50008,
+          "observed_positive_rate": 0.375,
+          "confusion_matrix": [
+            [
+              22,
+              23
+            ],
+            [
+              16,
+              11
+            ]
+          ]
+        }
+      },
+      "D_elo_plus_squad": {
+        "features": [
+          "elo_diff_pre",
+          "squad_diff"
+        ],
+        "oof_2022_2025": {
+          "n_matches": 288,
+          "log_loss": 0.6905,
+          "brier_score": 0.24868,
+          "roc_auc": 0.5416,
+          "accuracy": 0.52431,
+          "precision": 0.52667,
+          "recall": 0.54483,
+          "f1_score": 0.53559,
+          "ece": 0.00809,
+          "mean_predicted_prob": 0.50141,
+          "observed_positive_rate": 0.50347,
+          "confusion_matrix": [
+            [
+              72,
+              71
+            ],
+            [
+              66,
+              79
+            ]
+          ]
+        },
+        "holdout_2026": {
+          "n_matches": 72,
+          "log_loss": 0.69802,
+          "brier_score": 0.25243,
+          "roc_auc": 0.42798,
+          "accuracy": 0.43056,
+          "precision": 0.30556,
+          "recall": 0.40741,
+          "f1_score": 0.34921,
+          "ece": 0.1255,
+          "mean_predicted_prob": 0.5005,
+          "observed_positive_rate": 0.375,
+          "confusion_matrix": [
+            [
+              20,
+              25
+            ],
+            [
+              16,
+              11
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "simulation_comparison_50k": {
+    "is_illustrative_schedule": true,
+    "n_simulations": 50000,
+    "seed": 42,
+    "elo_only_baseline": {
+      "n_simulations": 50000,
+      "seed": 42,
+      "rating_noise_std": 0.0,
+      "champ_prob_sum": 1.0,
+      "playoff_prob_sum": 4.0,
+      "final_prob_sum": 2.0,
+      "team_results": [
+        {
+          "team": "RCB",
+          "elo_input": 1566.77,
+          "champ_prob": 0.13872,
+          "champ_ci95_low": 0.13572,
+          "champ_ci95_high": 0.14178,
+          "final_prob": 0.26518,
+          "playoff_prob": 0.4825,
+          "q1_prob": 0.26224,
+          "elim_prob": 0.22026,
+          "q2_prob": 0.23862,
+          "avg_points": 14.795,
+          "avg_position": 4.929,
+          "position_distribution": [
+            0.1401,
+            0.12214,
+            0.11534,
+            0.10492,
+            0.10118,
+            0.09482,
+            0.08846,
+            0.08416,
+            0.07738,
+            0.0715
+          ]
+        },
+        {
+          "team": "GT",
+          "elo_input": 1533.52,
+          "champ_prob": 0.11712,
+          "champ_ci95_low": 0.11433,
+          "champ_ci95_high": 0.11997,
+          "final_prob": 0.22794,
+          "playoff_prob": 0.4401,
+          "q1_prob": 0.22736,
+          "elim_prob": 0.21274,
+          "q2_prob": 0.21924,
+          "avg_points": 14.415,
+          "avg_position": 5.204,
+          "position_distribution": [
+            0.11518,
+            0.11218,
+            0.109,
+            0.10374,
+            0.1031,
+            0.0992,
+            0.0969,
+            0.0929,
+            0.08738,
+            0.08042
+          ]
+        },
+        {
+          "team": "SRH",
+          "elo_input": 1522.92,
+          "champ_prob": 0.1136,
+          "champ_ci95_low": 0.11085,
+          "champ_ci95_high": 0.11641,
+          "final_prob": 0.22338,
+          "playoff_prob": 0.42788,
+          "q1_prob": 0.22188,
+          "elim_prob": 0.206,
+          "q2_prob": 0.21522,
+          "avg_points": 14.287,
+          "avg_position": 5.299,
+          "position_distribution": [
+            0.11234,
+            0.10954,
+            0.10268,
+            0.10332,
+            0.10024,
+            0.10044,
+            0.09582,
+            0.09464,
+            0.09506,
+            0.08592
+          ]
+        },
+        {
+          "team": "DC",
+          "elo_input": 1503.27,
+          "champ_prob": 0.10174,
+          "champ_ci95_low": 0.09912,
+          "champ_ci95_high": 0.10442,
+          "final_prob": 0.20662,
+          "playoff_prob": 0.40932,
+          "q1_prob": 0.20622,
+          "elim_prob": 0.2031,
+          "q2_prob": 0.20456,
+          "avg_points": 14.104,
+          "avg_position": 5.426,
+          "position_distribution": [
+            0.1056,
+            0.10062,
+            0.10062,
+            0.10248,
+            0.1014,
+            0.10048,
+            0.09902,
+            0.09906,
+            0.09572,
+            0.095
+          ]
+        },
+        {
+          "team": "PBKS",
+          "elo_input": 1502.95,
+          "champ_prob": 0.09812,
+          "champ_ci95_low": 0.09554,
+          "champ_ci95_high": 0.10076,
+          "final_prob": 0.19988,
+          "playoff_prob": 0.40018,
+          "q1_prob": 0.19988,
+          "elim_prob": 0.2003,
+          "q2_prob": 0.2001,
+          "avg_points": 14.01,
+          "avg_position": 5.495,
+          "position_distribution": [
+            0.09934,
+            0.10054,
+            0.09882,
+            0.10148,
+            0.10126,
+            0.10052,
+            0.1002,
+            0.09838,
+            0.1003,
+            0.09916
+          ]
+        },
+        {
+          "team": "RR",
+          "elo_input": 1499.56,
+          "champ_prob": 0.0974,
+          "champ_ci95_low": 0.09483,
+          "champ_ci95_high": 0.10003,
+          "final_prob": 0.19382,
+          "playoff_prob": 0.3924,
+          "q1_prob": 0.19506,
+          "elim_prob": 0.19734,
+          "q2_prob": 0.19526,
+          "avg_points": 13.947,
+          "avg_position": 5.545,
+          "position_distribution": [
+            0.09618,
+            0.09888,
+            0.09812,
+            0.09922,
+            0.10022,
+            0.1031,
+            0.09942,
+            0.10098,
+            0.10224,
+            0.10164
+          ]
+        },
+        {
+          "team": "KKR",
+          "elo_input": 1493.45,
+          "champ_prob": 0.09444,
+          "champ_ci95_low": 0.09191,
+          "champ_ci95_high": 0.09703,
+          "final_prob": 0.19092,
+          "playoff_prob": 0.39256,
+          "q1_prob": 0.1914,
+          "elim_prob": 0.20116,
+          "q2_prob": 0.19858,
+          "avg_points": 13.932,
+          "avg_position": 5.547,
+          "position_distribution": [
+            0.09598,
+            0.09542,
+            0.10146,
+            0.0997,
+            0.0997,
+            0.1023,
+            0.10226,
+            0.10078,
+            0.10098,
+            0.10142
+          ]
+        },
+        {
+          "team": "CSK",
+          "elo_input": 1468.03,
+          "champ_prob": 0.08394,
+          "champ_ci95_low": 0.08154,
+          "champ_ci95_high": 0.0864,
+          "final_prob": 0.17292,
+          "playoff_prob": 0.36562,
+          "q1_prob": 0.17452,
+          "elim_prob": 0.1911,
+          "q2_prob": 0.18548,
+          "avg_points": 13.659,
+          "avg_position": 5.743,
+          "position_distribution": [
+            0.08388,
+            0.09064,
+            0.09456,
+            0.09654,
+            0.09998,
+            0.09942,
+            0.10524,
+            0.10738,
+            0.10756,
+            0.1148
+          ]
+        },
+        {
+          "team": "LSG",
+          "elo_input": 1456.46,
+          "champ_prob": 0.07752,
+          "champ_ci95_low": 0.07521,
+          "champ_ci95_high": 0.0799,
+          "final_prob": 0.16104,
+          "playoff_prob": 0.34766,
+          "q1_prob": 0.16218,
+          "elim_prob": 0.18548,
+          "q2_prob": 0.17404,
+          "avg_points": 13.449,
+          "avg_position": 5.888,
+          "position_distribution": [
+            0.07486,
+            0.08732,
+            0.09004,
+            0.09544,
+            0.09654,
+            0.10002,
+            0.10596,
+            0.1103,
+            0.11514,
+            0.12438
+          ]
+        },
+        {
+          "team": "MI",
+          "elo_input": 1458.32,
+          "champ_prob": 0.0774,
+          "champ_ci95_low": 0.07509,
+          "champ_ci95_high": 0.07977,
+          "final_prob": 0.1583,
+          "playoff_prob": 0.34178,
+          "q1_prob": 0.15926,
+          "elim_prob": 0.18252,
+          "q2_prob": 0.1689,
+          "avg_points": 13.401,
+          "avg_position": 5.923,
+          "position_distribution": [
+            0.07654,
+            0.08272,
+            0.08936,
+            0.09316,
+            0.09638,
+            0.0997,
+            0.10672,
+            0.11142,
+            0.11824,
+            0.12576
+          ]
+        }
+      ],
+      "convergence_trace": [
+        {
+          "n_simulations": 100,
+          "champ_probs": {
+            "CSK": 0.06,
+            "DC": 0.17,
+            "GT": 0.19,
+            "KKR": 0.04,
+            "LSG": 0.07,
+            "MI": 0.08,
+            "PBKS": 0.13,
+            "RCB": 0.12,
+            "RR": 0.06,
+            "SRH": 0.08
+          }
+        },
+        {
+          "n_simulations": 500,
+          "champ_probs": {
+            "CSK": 0.082,
+            "DC": 0.122,
+            "GT": 0.122,
+            "KKR": 0.092,
+            "LSG": 0.066,
+            "MI": 0.064,
+            "PBKS": 0.096,
+            "RCB": 0.148,
+            "RR": 0.088,
+            "SRH": 0.12
+          }
+        },
+        {
+          "n_simulations": 1000,
+          "champ_probs": {
+            "CSK": 0.097,
+            "DC": 0.108,
+            "GT": 0.117,
+            "KKR": 0.079,
+            "LSG": 0.072,
+            "MI": 0.082,
+            "PBKS": 0.096,
+            "RCB": 0.148,
+            "RR": 0.089,
+            "SRH": 0.112
+          }
+        },
+        {
+          "n_simulations": 2500,
+          "champ_probs": {
+            "CSK": 0.0836,
+            "DC": 0.0992,
+            "GT": 0.1252,
+            "KKR": 0.0936,
+            "LSG": 0.068,
+            "MI": 0.0812,
+            "PBKS": 0.1004,
+            "RCB": 0.1424,
+            "RR": 0.094,
+            "SRH": 0.1124
+          }
+        },
+        {
+          "n_simulations": 5000,
+          "champ_probs": {
+            "CSK": 0.0852,
+            "DC": 0.099,
+            "GT": 0.1202,
+            "KKR": 0.0926,
+            "LSG": 0.0752,
+            "MI": 0.0802,
+            "PBKS": 0.094,
+            "RCB": 0.138,
+            "RR": 0.1,
+            "SRH": 0.1156
+          }
+        },
+        {
+          "n_simulations": 10000,
+          "champ_probs": {
+            "CSK": 0.0858,
+            "DC": 0.1004,
+            "GT": 0.1156,
+            "KKR": 0.091,
+            "LSG": 0.0726,
+            "MI": 0.0772,
+            "PBKS": 0.1009,
+            "RCB": 0.1429,
+            "RR": 0.1001,
+            "SRH": 0.1135
+          }
+        },
+        {
+          "n_simulations": 25000,
+          "champ_probs": {
+            "CSK": 0.085,
+            "DC": 0.1032,
+            "GT": 0.1166,
+            "KKR": 0.09324,
+            "LSG": 0.07808,
+            "MI": 0.07616,
+            "PBKS": 0.10088,
+            "RCB": 0.13828,
+            "RR": 0.0958,
+            "SRH": 0.11276
+          }
+        },
+        {
+          "n_simulations": 50000,
+          "champ_probs": {
+            "CSK": 0.08394,
+            "DC": 0.10174,
+            "GT": 0.11712,
+            "KKR": 0.09444,
+            "LSG": 0.07752,
+            "MI": 0.0774,
+            "PBKS": 0.09812,
+            "RCB": 0.13872,
+            "RR": 0.0974,
+            "SRH": 0.1136
+          }
+        }
+      ]
+    },
+    "squad_aware_hybrid": {
+      "n_simulations": 50000,
+      "seed": 42,
+      "rating_noise_std": 0.0,
+      "champ_prob_sum": 1.0,
+      "playoff_prob_sum": 4.0,
+      "final_prob_sum": 2.0,
+      "team_results": [
+        {
+          "team": "RCB",
+          "elo_input": 1578.47,
+          "champ_prob": 0.1468,
+          "champ_ci95_low": 0.14373,
+          "champ_ci95_high": 0.14993,
+          "final_prob": 0.27728,
+          "playoff_prob": 0.49718,
+          "q1_prob": 0.27364,
+          "elim_prob": 0.22354,
+          "q2_prob": 0.2462,
+          "avg_points": 14.938,
+          "avg_position": 4.828,
+          "position_distribution": [
+            0.1479,
+            0.12574,
+            0.11766,
+            0.10588,
+            0.10118,
+            0.09416,
+            0.08526,
+            0.08204,
+            0.0735,
+            0.06668
+          ]
+        },
+        {
+          "team": "GT",
+          "elo_input": 1543.39,
+          "champ_prob": 0.12378,
+          "champ_ci95_low": 0.12092,
+          "champ_ci95_high": 0.1267,
+          "final_prob": 0.23864,
+          "playoff_prob": 0.45338,
+          "q1_prob": 0.23708,
+          "elim_prob": 0.2163,
+          "q2_prob": 0.22612,
+          "avg_points": 14.537,
+          "avg_position": 5.116,
+          "position_distribution": [
+            0.12036,
+            0.11672,
+            0.11114,
+            0.10516,
+            0.10318,
+            0.09768,
+            0.09586,
+            0.08932,
+            0.08486,
+            0.07572
+          ]
+        },
+        {
+          "team": "SRH",
+          "elo_input": 1517.19,
+          "champ_prob": 0.11046,
+          "champ_ci95_low": 0.10774,
+          "champ_ci95_high": 0.11324,
+          "final_prob": 0.2176,
+          "playoff_prob": 0.42144,
+          "q1_prob": 0.21576,
+          "elim_prob": 0.20568,
+          "q2_prob": 0.2117,
+          "avg_points": 14.216,
+          "avg_position": 5.35,
+          "position_distribution": [
+            0.10782,
+            0.10794,
+            0.10222,
+            0.10346,
+            0.09968,
+            0.10046,
+            0.09734,
+            0.09588,
+            0.09612,
+            0.08908
+          ]
+        },
+        {
+          "team": "DC",
+          "elo_input": 1502.31,
+          "champ_prob": 0.10048,
+          "champ_ci95_low": 0.09788,
+          "champ_ci95_high": 0.10315,
+          "final_prob": 0.20564,
+          "playoff_prob": 0.4088,
+          "q1_prob": 0.20486,
+          "elim_prob": 0.20394,
+          "q2_prob": 0.20422,
+          "avg_points": 14.097,
+          "avg_position": 5.43,
+          "position_distribution": [
+            0.10518,
+            0.09968,
+            0.10136,
+            0.10258,
+            0.1017,
+            0.10084,
+            0.0989,
+            0.09814,
+            0.09648,
+            0.09514
+          ]
+        },
+        {
+          "team": "PBKS",
+          "elo_input": 1495.51,
+          "champ_prob": 0.09398,
+          "champ_ci95_low": 0.09145,
+          "champ_ci95_high": 0.09657,
+          "final_prob": 0.19276,
+          "playoff_prob": 0.39102,
+          "q1_prob": 0.19324,
+          "elim_prob": 0.19778,
+          "q2_prob": 0.19664,
+          "avg_points": 13.914,
+          "avg_position": 5.563,
+          "position_distribution": [
+            0.0951,
+            0.09814,
+            0.09674,
+            0.10104,
+            0.1004,
+            0.10144,
+            0.10018,
+            0.1003,
+            0.10332,
+            0.10334
+          ]
+        },
+        {
+          "team": "RR",
+          "elo_input": 1491.7,
+          "champ_prob": 0.09208,
+          "champ_ci95_low": 0.08958,
+          "champ_ci95_high": 0.09465,
+          "final_prob": 0.18614,
+          "playoff_prob": 0.38308,
+          "q1_prob": 0.18806,
+          "elim_prob": 0.19502,
+          "q2_prob": 0.19124,
+          "avg_points": 13.852,
+          "avg_position": 5.612,
+          "position_distribution": [
+            0.09242,
+            0.09564,
+            0.09698,
+            0.09804,
+            0.0989,
+            0.10356,
+            0.10116,
+            0.10372,
+            0.10396,
+            0.10562
+          ]
+        },
+        {
+          "team": "KKR",
+          "elo_input": 1487.12,
+          "champ_prob": 0.09074,
+          "champ_ci95_low": 0.08825,
+          "champ_ci95_high": 0.09329,
+          "final_prob": 0.18534,
+          "playoff_prob": 0.38408,
+          "q1_prob": 0.18608,
+          "elim_prob": 0.198,
+          "q2_prob": 0.19408,
+          "avg_points": 13.852,
+          "avg_position": 5.604,
+          "position_distribution": [
+            0.09298,
+            0.0931,
+            0.09858,
+            0.09942,
+            0.09946,
+            0.10328,
+            0.10312,
+            0.10238,
+            0.10316,
+            0.10452
+          ]
+        },
+        {
+          "team": "CSK",
+          "elo_input": 1470.97,
+          "champ_prob": 0.08556,
+          "champ_ci95_low": 0.08314,
+          "champ_ci95_high": 0.08804,
+          "final_prob": 0.17518,
+          "playoff_prob": 0.36816,
+          "q1_prob": 0.17654,
+          "elim_prob": 0.19162,
+          "q2_prob": 0.1857,
+          "avg_points": 13.692,
+          "avg_position": 5.721,
+          "position_distribution": [
+            0.08476,
+            0.09178,
+            0.09558,
+            0.09604,
+            0.10066,
+            0.09926,
+            0.10506,
+            0.10668,
+            0.10746,
+            0.11272
+          ]
+        },
+        {
+          "team": "MI",
+          "elo_input": 1465.07,
+          "champ_prob": 0.07956,
+          "champ_ci95_low": 0.07722,
+          "champ_ci95_high": 0.08196,
+          "final_prob": 0.16288,
+          "playoff_prob": 0.34928,
+          "q1_prob": 0.16496,
+          "elim_prob": 0.18432,
+          "q2_prob": 0.17248,
+          "avg_points": 13.49,
+          "avg_position": 5.86,
+          "position_distribution": [
+            0.07968,
+            0.08528,
+            0.091,
+            0.09332,
+            0.09756,
+            0.09948,
+            0.10702,
+            0.11056,
+            0.11568,
+            0.12042
+          ]
+        },
+        {
+          "team": "LSG",
+          "elo_input": 1453.52,
+          "champ_prob": 0.07656,
+          "champ_ci95_low": 0.07426,
+          "champ_ci95_high": 0.07892,
+          "final_prob": 0.15854,
+          "playoff_prob": 0.34358,
+          "q1_prob": 0.15978,
+          "elim_prob": 0.1838,
+          "q2_prob": 0.17162,
+          "avg_points": 13.412,
+          "avg_position": 5.915,
+          "position_distribution": [
+            0.0738,
+            0.08598,
+            0.08874,
+            0.09506,
+            0.09728,
+            0.09984,
+            0.1061,
+            0.11098,
+            0.11546,
+            0.12676
+          ]
+        }
+      ],
+      "convergence_trace": [
+        {
+          "n_simulations": 100,
+          "champ_probs": {
+            "CSK": 0.07,
+            "DC": 0.17,
+            "GT": 0.2,
+            "KKR": 0.04,
+            "LSG": 0.08,
+            "MI": 0.09,
+            "PBKS": 0.11,
+            "RCB": 0.12,
+            "RR": 0.05,
+            "SRH": 0.07
+          }
+        },
+        {
+          "n_simulations": 500,
+          "champ_probs": {
+            "CSK": 0.084,
+            "DC": 0.12,
+            "GT": 0.126,
+            "KKR": 0.086,
+            "LSG": 0.064,
+            "MI": 0.068,
+            "PBKS": 0.094,
+            "RCB": 0.154,
+            "RR": 0.08,
+            "SRH": 0.124
+          }
+        },
+        {
+          "n_simulations": 1000,
+          "champ_probs": {
+            "CSK": 0.097,
+            "DC": 0.108,
+            "GT": 0.123,
+            "KKR": 0.078,
+            "LSG": 0.073,
+            "MI": 0.081,
+            "PBKS": 0.096,
+            "RCB": 0.152,
+            "RR": 0.081,
+            "SRH": 0.111
+          }
+        },
+        {
+          "n_simulations": 2500,
+          "champ_probs": {
+            "CSK": 0.0852,
+            "DC": 0.0988,
+            "GT": 0.134,
+            "KKR": 0.0936,
+            "LSG": 0.0668,
+            "MI": 0.0808,
+            "PBKS": 0.0988,
+            "RCB": 0.1488,
+            "RR": 0.0844,
+            "SRH": 0.1088
+          }
+        },
+        {
+          "n_simulations": 5000,
+          "champ_probs": {
+            "CSK": 0.0876,
+            "DC": 0.0982,
+            "GT": 0.1286,
+            "KKR": 0.0916,
+            "LSG": 0.0744,
+            "MI": 0.081,
+            "PBKS": 0.0906,
+            "RCB": 0.1452,
+            "RR": 0.091,
+            "SRH": 0.1118
+          }
+        },
+        {
+          "n_simulations": 10000,
+          "champ_probs": {
+            "CSK": 0.0876,
+            "DC": 0.0988,
+            "GT": 0.1244,
+            "KKR": 0.0879,
+            "LSG": 0.0722,
+            "MI": 0.0789,
+            "PBKS": 0.0967,
+            "RCB": 0.1502,
+            "RR": 0.0937,
+            "SRH": 0.1096
+          }
+        },
+        {
+          "n_simulations": 25000,
+          "champ_probs": {
+            "CSK": 0.0864,
+            "DC": 0.10204,
+            "GT": 0.12296,
+            "KKR": 0.08972,
+            "LSG": 0.07784,
+            "MI": 0.07792,
+            "PBKS": 0.0972,
+            "RCB": 0.14572,
+            "RR": 0.08996,
+            "SRH": 0.11024
+          }
+        },
+        {
+          "n_simulations": 50000,
+          "champ_probs": {
+            "CSK": 0.08556,
+            "DC": 0.10048,
+            "GT": 0.12378,
+            "KKR": 0.09074,
+            "LSG": 0.07656,
+            "MI": 0.07956,
+            "PBKS": 0.09398,
+            "RCB": 0.1468,
+            "RR": 0.09208,
+            "SRH": 0.11046
+          }
+        }
+      ]
+    },
+    "delta_comparison": [
+      {
+        "team": "RCB",
+        "elo_only_prob": 0.13872,
+        "squad_aware_prob": 0.1468,
+        "delta_pp": 0.81,
+        "squad_strength": 57.45,
+        "elo_regressed_2027": 1566.77,
+        "squad_adjusted_elo": 1578.47
+      },
+      {
+        "team": "GT",
+        "elo_only_prob": 0.11712,
+        "squad_aware_prob": 0.12378,
+        "delta_pp": 0.67,
+        "squad_strength": 56.84,
+        "elo_regressed_2027": 1533.52,
+        "squad_adjusted_elo": 1543.39
+      },
+      {
+        "team": "SRH",
+        "elo_only_prob": 0.1136,
+        "squad_aware_prob": 0.11046,
+        "delta_pp": -0.31,
+        "squad_strength": 51.64,
+        "elo_regressed_2027": 1522.92,
+        "squad_adjusted_elo": 1517.19
+      },
+      {
+        "team": "DC",
+        "elo_only_prob": 0.10174,
+        "squad_aware_prob": 0.10048,
+        "delta_pp": -0.13,
+        "squad_strength": 53.23,
+        "elo_regressed_2027": 1503.27,
+        "squad_adjusted_elo": 1502.31
+      },
+      {
+        "team": "PBKS",
+        "elo_only_prob": 0.09812,
+        "squad_aware_prob": 0.09398,
+        "delta_pp": -0.41,
+        "squad_strength": 51.07,
+        "elo_regressed_2027": 1502.95,
+        "squad_adjusted_elo": 1495.51
+      },
+      {
+        "team": "RR",
+        "elo_only_prob": 0.0974,
+        "squad_aware_prob": 0.09208,
+        "delta_pp": -0.53,
+        "squad_strength": 50.93,
+        "elo_regressed_2027": 1499.56,
+        "squad_adjusted_elo": 1491.7
+      },
+      {
+        "team": "KKR",
+        "elo_only_prob": 0.09444,
+        "squad_aware_prob": 0.09074,
+        "delta_pp": -0.37,
+        "squad_strength": 51.44,
+        "elo_regressed_2027": 1493.45,
+        "squad_adjusted_elo": 1487.12
+      },
+      {
+        "team": "CSK",
+        "elo_only_prob": 0.08394,
+        "squad_aware_prob": 0.08556,
+        "delta_pp": 0.16,
+        "squad_strength": 54.53,
+        "elo_regressed_2027": 1468.03,
+        "squad_adjusted_elo": 1470.97
+      },
+      {
+        "team": "MI",
+        "elo_only_prob": 0.0774,
+        "squad_aware_prob": 0.07956,
+        "delta_pp": 0.22,
+        "squad_strength": 55.8,
+        "elo_regressed_2027": 1458.32,
+        "squad_adjusted_elo": 1465.07
+      },
+      {
+        "team": "LSG",
+        "elo_only_prob": 0.07752,
+        "squad_aware_prob": 0.07656,
+        "delta_pp": -0.1,
+        "squad_strength": 52.57,
+        "elo_regressed_2027": 1456.46,
+        "squad_adjusted_elo": 1453.52
+      }
+    ]
+  }
+}
