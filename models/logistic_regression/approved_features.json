@@ -1,0 +1,22 @@
+[
+  "elo_diff_pre",
+  "diff_win_rate_career",
+  "diff_win_rate_last5",
+  "diff_win_rate_last10",
+  "diff_runs_per_inn_last5",
+  "diff_runs_per_inn_last10",
+  "diff_runs_std_last10",
+  "diff_bat_sr_career",
+  "diff_bat_boundary_pct_career",
+  "diff_bat_pp_rpo",
+  "diff_bat_mid_rpo",
+  "diff_bat_death_rpo",
+  "diff_bowl_econ_career",
+  "diff_bowl_econ_last5",
+  "diff_bowl_dot_pct_career",
+  "diff_bowl_death_econ",
+  "diff_wkts_per_inn_last5",
+  "diff_venue_win_rate_prior",
+  "h2h_diff_centered",
+  "h2h_last5_diff_centered"
+]
