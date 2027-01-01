@@ -1,0 +1,31 @@
+{
+  "phase": 11,
+  "free_only_policy": true,
+  "paid_apis_used": false,
+  "providers": {
+    "cricketdata": {
+      "configured_by_default": false,
+      "env_var": "CRICKETDATA_API_KEY",
+      "free_daily_quota": 100,
+      "ball_by_ball_on_free_tier": false,
+      "data_mode": "PERIODIC SCORECARD"
+    },
+    "sportscore": {
+      "configured_by_default": false,
+      "env_var": "ENABLE_SPORTSCORE_FEED",
+      "free_daily_quota": 10000,
+      "requires_api_key": false,
+      "attribution_required": "Powered by SportScore (https://sportscore.com)",
+      "ball_by_ball_on_free_tier": false,
+      "data_mode": "PERIODIC SCORECARD"
+    },
+    "cricsheet_replay_fallback": {
+      "configured_by_default": true,
+      "offline": true,
+      "ball_by_ball": true,
+      "data_mode": "HISTORICAL REPLAY"
+    }
+  },
+  "real_ipl_live_feed_verified": false,
+  "note": "No live IPL match or external API key is active as of 2027-01-02; all provider and synchronization tests run against deterministic offline mocks."
+}

@@ -105,6 +105,8 @@ export default function MatchIntelligencePage() {
   const [activeTab, setActiveTab] = useState<TabKey>("timeline");
   const [error, setError] = useState<string>("");
   const [metrics, setMetrics] = useState<any>(null);
+  const [liveHealth, setLiveHealth] = useState<any>(null);
+  const [refreshMsg, setRefreshMsg] = useState<string>("");
   const [scenarioReq, setScenarioReq] = useState({
     team1: "RCB",
     team2: "GT",
@@ -131,7 +133,25 @@ export default function MatchIntelligencePage() {
       .then((r) => r.json())
       .then((d) => setMetrics(d))
       .catch(() => {});
+
+    fetch("/api/v1/match-intelligence/live/providers/health")
+      .then((r) => r.json())
+      .then((d) => setLiveHealth(d))
+      .catch(() => {});
   }, []);
+
+  const refreshLiveFeeds = async () => {
+    setRefreshMsg("");
+    try {
+      const r = await fetch("/api/v1/match-intelligence/live/providers/refresh", { method: "POST" });
+      const d = await r.json();
+      setRefreshMsg(d.message || "Refresh complete.");
+      const h = await fetch("/api/v1/match-intelligence/live/providers/health").then((x) => x.json());
+      setLiveHealth(h);
+    } catch {
+      setRefreshMsg("Provider refresh failed; offline historical replay remains active.");
+    }
+  };
 
   useEffect(() => {
     if (!selectedId) return;
@@ -221,6 +241,35 @@ export default function MatchIntelligencePage() {
           {error}
         </div>
       )}
+
+      {/* Optional Free Live Provider Status (Phase 11) */}
+      <div className="rounded-2xl border border-slate-800/80 bg-navy-900/70 p-4 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        <div className="space-y-1">
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            <span className="font-semibold text-white">Live Feed Providers (Free-Only Policy)</span>
+            <span className="rounded-full border border-slate-700 bg-slate-800 px-2.5 py-0.5 text-[10px] font-semibold text-slate-300">
+              {liveHealth?.any_live_provider_healthy ? "PERIODIC SCORECARD" : "HISTORICAL REPLAY FALLBACK"}
+            </span>
+          </div>
+          <div className="flex flex-wrap gap-3 text-[11px] text-slate-400">
+            {(liveHealth?.providers ?? []).map((p: any) => (
+              <span key={p.provider}>
+                <strong className="text-slate-200">{p.provider}</strong>:{" "}
+                {p.configured ? (p.healthy ? "connected" : "degraded") : "not configured"} · quota{" "}
+                {p.quota?.used_today ?? 0}/{p.quota?.daily_limit ?? 0}
+              </span>
+            ))}
+          </div>
+          {refreshMsg && <div className="text-[11px] text-sky-300">{refreshMsg}</div>}
+        </div>
+        <button
+          type="button"
+          onClick={refreshLiveFeeds}
+          className="rounded-xl border border-slate-700 bg-slate-800/80 px-3.5 py-2 text-xs font-semibold text-slate-200 hover:bg-slate-700 shrink-0"
+        >
+          Refresh Providers
+        </button>
+      </div>
 
       {/* Match selector & playback controls */}
       <div className="rounded-2xl border border-slate-800/80 bg-navy-900/70 p-4 space-y-4">
