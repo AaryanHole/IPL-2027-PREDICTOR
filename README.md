@@ -1,75 +1,78 @@
 # IPL 2027 PREDICTOR
 
-An academic machine learning project aimed at estimating calibrated win probabilities for **IPL 2027** using historical Indian Premier League ball-by-ball and match-level data (2008–2026), chronological validation, and (in later phases) Monte Carlo tournament simulation.
+An academic sports analytics and machine learning forecasting system that estimates championship probabilities for **IPL 2027** using historical Indian Premier League ball-by-ball and match-level data (`2008–2026`), chronologically validated ML models, Monte Carlo tournament simulation, historical backtesting, a FastAPI backend, and an interactive React + TypeScript analytics dashboard.
 
-> **Current Status:** **Phase 1 Complete** — Canonical Historical Data Pipeline built, enriched (100% verified), exported to Parquet/CSV, and validated (14/14 checks passed). No ML models, predictions, backend, or frontend have been implemented yet.
+> **Status:** **Phases 0–6 Complete** — End-to-end data pipeline, leak-free features, ML model comparison, Monte Carlo simulation, 17-season historical backtesting, FastAPI API, and 7-page dark-navy analytics dashboard.
+>
+> **Academic Disclaimer:** All IPL 2027 championship probabilities are **simulated historical-baseline estimates** under an illustrative 70-match schedule. They are **not** official predictions and exclude unconfirmed 2027 squads, auctions, injuries, and schedule. No betting or wagering functionality is included.
 
-## Repository Structure
+---
 
-```text
-IPL-2027-PREDICTOR/
-├── archive (1).zip          # Original raw archive — Extended IPL CSV (preserved)
-├── archive (2).zip          # Original raw archive — IPL CSV bundle (preserved)
-├── archive (3).zip          # Original raw archive — Cricsheet JSON (preserved)
-├── data/
-│   ├── raw/                 # Extracted raw datasets (gitignored, never modified)
-│   │   ├── cricsheet_json/
-│   │   ├── ipl_csv_bundle/
-│   │   └── ipl_extended_csv/
-│   ├── processed/           # Canonical Parquet & CSV outputs (Phase 1, gitignored)
-│   │   ├── matches.parquet / matches.csv
-│   │   ├── deliveries.parquet / deliveries.csv
-│   │   ├── players.parquet / players.csv
-│   │   └── officials.parquet / officials.csv
-│   └── external/            # External IPL 2027 squad/schedule data (future phases)
-├── notebooks/               # Exploratory analysis notebooks (future phases)
-├── reports/
-│   ├── dataset_audit.md / dataset_audit.json
-│   ├── canonical_schema.md
-│   ├── data_engineering_report.md
-│   ├── data_quality_report.md
-│   └── phase1_validation.json
-├── scripts/
-│   ├── audit_datasets.py    # Phase 0 reusable raw dataset audit script
-│   └── run_ingestion.py     # Phase 1 canonical ingestion CLI runner
-├── src/
-│   ├── data_processing/     # Parsers, normalizers, enrichment, validation & pipeline
-│   ├── feature_engineering/ # Leak-free pre-match & in-match features (future)
-│   ├── models/              # Model training & chronological CV (future)
-│   ├── prediction/          # Probability estimation & explanations (future)
-│   └── simulation/          # Monte Carlo tournament simulation (future)
-├── backend/                 # API layer (future phase)
-├── frontend/                # Interactive dashboard (future phase)
-├── models/                  # Saved model artifacts (gitignored)
-├── tests/
-│   ├── test_data_audit.py       # Phase 0 audit tests
-│   └── test_phase1_pipeline.py  # Phase 1 parser, normalizer, enrichment & integration tests
-├── AGENTS.md                # Permanent engineering, ML & safety rules
-├── requirements.txt         # Phase 0 & Phase 1 dependencies
-└── .gitignore
-```
+## Features
+- **Phase 0:** Raw dataset audit across 3 overlapping archives (SHA-256 verified, 1,243 matches, 295,732 deliveries).
+- **Phase 1:** Canonical Parquet/CSV pipeline with franchise/venue normalization, 100% verified enrichment, and 14/14 data validation checks.
+- **Phase 2:** Exploratory analytics (5 figures) & chronologically leak-free features (same-date batching, Elo, rolling form, phase splits, H2H, venue).
+- **Phase 3:** Match-winner ML comparison (`elo_baseline`, `logistic_regression`, `random_forest`, `hist_gradient_boosting`) using expanding-window CV (`2022–2025`) + locked `2026` holdout (`elo_baseline` selected: Log Loss `0.69131`, AUC `0.52099`).
+- **Phase 4:** Vectorized Monte Carlo engine (`50,000` baseline + `20,000` × 5 sensitivity scenarios A–F = `150,000` simulated seasons).
+- **Phase 5:** Historical backtesting (`2010–2026`, 17 seasons), walk-forward match eval (`1,104` matches), and canonical points-table/NRR reconstruction (`18/19` exact top-4 seasons, `75/76` playoff teams).
+- **Phase 6:** Versioned FastAPI REST API (`/api/v1`) + 7-page interactive React/TypeScript/Recharts dashboard.
 
-## Dataset Sources
+---
 
-- **Primary Source:** `data/raw/cricsheet_json/` — 1,243 official Cricsheet IPL match JSONs (2008–2026, v1.0.0/v1.1.0).
-- **Supplementary Source:** `data/raw/ipl_extended_csv/IPL.csv` — 295,732 deliveries with batting position, DRS, and cumulative state fields (100% matched & verified without overriding primary fields).
-- **Cross-Validation Source:** `data/raw/ipl_csv_bundle/` — Verified 100% match-ID overlap in Phase 0.
+## Technology Stack
+- **Data & ML:** Python 3.14, Pandas, NumPy, PyArrow, Scikit-learn, Joblib, SciPy, Matplotlib
+- **Backend:** FastAPI, Uvicorn, Pydantic, HTTPX
+- **Frontend:** React 18, TypeScript, Vite 5, Tailwind CSS 3, Recharts, Lucide React
+- **Testing:** Pytest, FastAPI TestClient, Vitest, React Testing Library
 
-## Running the Pipeline & Validation
+---
 
+## Quick Start (Local)
+
+### 1. Run Backend (`http://127.0.0.1:8000`)
 ```bash
-# Phase 0 raw dataset audit (Python stdlib only)
+pip install -r requirements.txt
+python scripts/run_backend.py
+```
+- API Docs (Swagger UI): `http://127.0.0.1:8000/docs`
+- Health Check: `http://127.0.0.1:8000/api/v1/health`
+
+### 2. Run Frontend (`http://127.0.0.1:5173`)
+```bash
+cd frontend
+npm install
+npm run dev
+```
+*(Vite proxies `/api` requests automatically to `http://127.0.0.1:8000`.)*
+
+### 3. Reproduce Data / ML / Simulation Pipelines
+```bash
 python scripts/audit_datasets.py
-
-# Phase 1 canonical ingestion, enrichment, Parquet/CSV export & 14-check validation
 python scripts/run_ingestion.py
-
-# Run all automated tests
-pytest -v
+python scripts/run_eda.py
+python scripts/run_feature_engineering.py
+python scripts/run_phase3_modeling.py
+python scripts/run_tournament_simulation.py --n-sim 50000 --n-sens 20000 --seed 42
+python scripts/run_phase5_backtesting.py
 ```
 
-*(On Windows systems with multiple Python installations, use the Python environment containing `pandas`, `pyarrow`, and `pytest`.)*
+### 4. Run All Tests
+```bash
+# Backend + Phases 0-5 Python regression suite
+pytest -v
 
-## Project Rules
+# Frontend unit/component tests & production build
+cd frontend
+npm test
+npm run build
+```
 
-See [AGENTS.md](AGENTS.md) for permanent rules governing raw data preservation, leakage prevention, chronological validation, open-source constraints, testing, and Git safety.
+---
+
+## Known Limitations
+- Historical archives end on **`2026-05-31`**.
+- The selected Phase 3 `elo_baseline` model has **modest predictive signal** (`2026` holdout AUC `0.521`, `2010–2026` walk-forward AUC `0.526`).
+- IPL 2027 official schedule, confirmed squads, retentions/auctions, and injuries are not yet available.
+- Simulated league-stage NRR is an approximate empirical proxy (never official NRR).
+
+See [AGENTS.md](AGENTS.md) for permanent engineering, anti-leakage, testing, and autonomous Git rules.

@@ -1,0 +1,41 @@
+{
+  "phase": 6,
+  "status": "PASS",
+  "backend": {
+    "framework": "FastAPI 0.137.2",
+    "api_prefix": "/api/v1",
+    "endpoints_count": 20,
+    "tests_passed": 6,
+    "tests_total": 6
+  },
+  "frontend": {
+    "framework": "React 18 + TypeScript + Vite 5 + Tailwind CSS 3 + Recharts",
+    "pages": [
+      "OverviewPage",
+      "TeamAnalyticsPage",
+      "MatchPredictorPage",
+      "SimulatorPage",
+      "ScenarioAnalysisPage",
+      "HistoricalBacktestPage",
+      "ModelInsightsPage"
+    ],
+    "vitest_passed": 4,
+    "vitest_total": 4,
+    "production_build_status": "PASS",
+    "bundle_js_bytes": 586360,
+    "bundle_css_bytes": 15200
+  },
+  "regression_pytest": {
+    "passed": 62,
+    "total": 62,
+    "phase_breakdown": {
+      "phase0": 11,
+      "phase1": 15,
+      "phase2": 10,
+      "phase3": 7,
+      "phase4": 8,
+      "phase5": 5,
+      "phase6_backend": 6
+    }
+  }
+}
