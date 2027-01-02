@@ -3,32 +3,38 @@
 @tailwind utilities;
 
 :root {
-  --bg-app: #F3F5F7;
-  --bg-sidebar: #FFFFFF;
-  --bg-card: #FFFFFF;
-  --text-primary: #17212F;
-  --text-secondary: #64748B;
-  --text-muted: #94A3B8;
-  --accent: #0F766E;
-  --accent-hover: #115E59;
-  --accent-soft: #EAF2F0;
-  --border-color: #E3E8EF;
-  --divider-color: #E8EDF2;
-  --input-bg: #FFFFFF;
-  --success: #15803D;
-  --warning: #B45309;
-  --error: #B91C1C;
-  --info: #2563EB;
+  /* Multi-colour pastel light theme tokens */
+  --bg-canvas: linear-gradient(135deg, #E8F1FF 0%, #F3EDFF 26%, #E5F8F2 54%, #FFF1E6 78%, #FCEBF4 100%);
+  --bg-sidebar: linear-gradient(180deg, #ECF2FF 0%, #F4EEFF 48%, #E6F8F3 100%);
+  --text-primary: #1E293B;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --accent-blue: #3B82F6;
+  --accent-purple: #8B5CF6;
+  --accent-teal: #0D9488;
+  --accent-coral: #E17055;
+  --accent-mint: #10B981;
+  --accent-amber: #D97706;
+  --border-soft: rgba(148, 163, 184, 0.28);
+  --shadow-soft: 0 4px 18px rgba(30, 41, 59, 0.05);
 }
 
 @layer base {
   html {
     color-scheme: light;
-    background-color: var(--bg-app);
+    background-color: #E8F1FF;
+    font-family: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
 
   body {
-    background-color: var(--bg-app);
+    background:
+      radial-gradient(ellipse 65% 55% at 8% 12%, rgba(219, 234, 254, 0.92), transparent 65%),
+      radial-gradient(ellipse 60% 50% at 88% 8%, rgba(237, 233, 254, 0.90), transparent 62%),
+      radial-gradient(ellipse 55% 55% at 75% 88%, rgba(209, 250, 229, 0.85), transparent 65%),
+      radial-gradient(ellipse 50% 50% at 18% 85%, rgba(255, 237, 213, 0.85), transparent 62%),
+      radial-gradient(ellipse 45% 45% at 52% 48%, rgba(252, 231, 243, 0.65), transparent 60%),
+      linear-gradient(135deg, #EAF2FF 0%, #F4EEFF 33%, #E6F8F3 66%, #FFF1E8 100%);
+    background-attachment: fixed;
     color: var(--text-primary);
     min-height: 100vh;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
@@ -36,7 +42,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--accent);
+    outline: 2px solid #0D9488;
     outline-offset: 2px;
   }
 
@@ -47,48 +53,103 @@
   input,
   select,
   textarea {
-    background-color: var(--input-bg);
+    background-color: rgba(255, 255, 255, 0.86);
     color: var(--text-primary);
-    border-color: var(--border-color);
+    border-color: #CBD5E1;
   }
 
   code {
-    color: var(--accent);
-    background-color: var(--accent-soft);
-    border-radius: 4px;
-    padding: 0.08rem 0.3rem;
+    color: #0F766E;
+    background-color: rgba(204, 251, 241, 0.65);
+    border-radius: 5px;
+    padding: 0.08rem 0.32rem;
     font-size: 0.85em;
   }
 }
 
+/* Base elevated pastel panel (default soft cyan-lavender tint — never plain white) */
 .panel {
-  @apply rounded-xl border border-[#E3E8EF] bg-white p-5;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.82) 0%, rgba(240, 246, 255, 0.78) 100%);
+  border: 1px solid rgba(191, 219, 254, 0.65);
+  box-shadow: var(--shadow-soft);
+  @apply rounded-2xl p-5;
 }
 
 .panel-subtle {
-  @apply rounded-lg border border-[#E8EDF2] bg-[#F8FAFC] p-4;
+  background: linear-gradient(145deg, rgba(248, 250, 252, 0.82) 0%, rgba(243, 232, 255, 0.45) 100%);
+  border: 1px solid rgba(203, 213, 225, 0.55);
+  @apply rounded-xl p-4;
+}
+
+/* Distinct harmonious pastel card variants */
+.pastel-blue {
+  background: linear-gradient(145deg, #EFF6FF 0%, #DBEAFE 100%);
+  border: 1px solid #BFDBFE;
+  box-shadow: var(--shadow-soft);
+}
+
+.pastel-lavender {
+  background: linear-gradient(145deg, #F5F3FF 0%, #EDE9FE 100%);
+  border: 1px solid #DDD6FE;
+  box-shadow: var(--shadow-soft);
+}
+
+.pastel-mint {
+  background: linear-gradient(145deg, #ECFDF5 0%, #D1FAE5 100%);
+  border: 1px solid #A7F3D0;
+  box-shadow: var(--shadow-soft);
+}
+
+.pastel-peach {
+  background: linear-gradient(145deg, #FFF7ED 0%, #FFEDD5 100%);
+  border: 1px solid #FED7AA;
+  box-shadow: var(--shadow-soft);
+}
+
+.pastel-pink {
+  background: linear-gradient(145deg, #FDF2F8 0%, #FCE7F3 100%);
+  border: 1px solid #FBCFE8;
+  box-shadow: var(--shadow-soft);
+}
+
+.pastel-cyan {
+  background: linear-gradient(145deg, #ECFEFF 0%, #CFFAFE 100%);
+  border: 1px solid #A5F3FC;
+  box-shadow: var(--shadow-soft);
+}
+
+.sidebar-pastel {
+  background: var(--bg-sidebar);
+  border-color: rgba(196, 181, 253, 0.45);
+}
+
+.nav-item-active {
+  background: linear-gradient(90deg, #DBEAFE 0%, #EDE9FE 55%, #CCFBF1 100%);
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  color: #1E293B;
 }
 
 .kpi-label {
-  @apply text-[11px] font-semibold uppercase tracking-wider text-[#64748B];
+  @apply text-[11px] font-semibold uppercase tracking-wider text-[#475569];
 }
 
 .kpi-value {
-  @apply mt-1 text-2xl font-semibold tracking-tight text-[#17212F] tabular-nums;
+  @apply mt-1 text-2xl font-bold tracking-tight text-[#1E293B] tabular-nums;
 }
 
 .data-table {
-  @apply w-full text-left text-xs tabular-nums text-[#17212F];
+  @apply w-full text-left text-xs tabular-nums text-[#1E293B];
 }
 
 .data-table thead {
-  @apply border-b border-[#E3E8EF] text-[11px] font-semibold uppercase tracking-wide text-[#64748B] bg-[#F8FAFC];
+  background: linear-gradient(90deg, rgba(219, 234, 254, 0.55) 0%, rgba(237, 233, 254, 0.55) 100%);
+  @apply border-b border-slate-300/60 text-[11px] font-semibold uppercase tracking-wide text-[#475569];
 }
 
 .data-table tbody {
-  @apply divide-y divide-[#E8EDF2];
+  @apply divide-y divide-slate-200/70;
 }
 
 .data-table tbody tr {
-  @apply transition-colors hover:bg-[#F8FAFC];
+  @apply transition-colors hover:bg-white/60;
 }

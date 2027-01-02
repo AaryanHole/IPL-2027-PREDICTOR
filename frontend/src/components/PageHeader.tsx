@@ -15,7 +15,7 @@ export function PageHeader({
   actions?: ReactNode;
 }) {
   return (
-    <header className="mb-6 flex flex-col gap-3 border-b border-[#E3E8EF] pb-4 sm:flex-row sm:items-end sm:justify-between">
+    <header className="mb-6 flex flex-col gap-3 border-b border-indigo-200/50 pb-4 sm:flex-row sm:items-end sm:justify-between">
       <div>
         <div className="flex flex-wrap items-center gap-2 text-[11px] font-medium text-[#64748B]">
           <span>{group}</span>

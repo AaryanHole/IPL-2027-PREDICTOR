@@ -38,47 +38,47 @@ export default function OverviewPage() {
       </div>
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        <div className="panel">
+        <div className="rounded-2xl p-5 pastel-blue">
           <div className="flex items-center justify-between">
             <span className="kpi-label">Top Baseline Contender</span>
-            <Trophy className="h-4 w-4 text-[#B45309]" />
+            <Trophy className="h-4 w-4 text-[#2563EB]" />
           </div>
           <div className="kpi-value">{topTeam.team}</div>
-          <p className="mt-1 text-xs text-[#64748B]">{(topTeam.champ_prob * 100).toFixed(2)}% simulated title share</p>
+          <p className="mt-1 text-xs text-[#475569]">{(topTeam.champ_prob * 100).toFixed(2)}% simulated title share</p>
         </div>
 
-        <div className="panel">
+        <div className="rounded-2xl p-5 pastel-lavender">
           <div className="flex items-center justify-between">
             <span className="kpi-label">Historical Coverage</span>
-            <Calendar className="h-4 w-4 text-[#0F766E]" />
+            <Calendar className="h-4 w-4 text-[#7C3AED]" />
           </div>
           <div className="kpi-value">{data.historical_matches.toLocaleString()}</div>
-          <p className="mt-1 text-xs text-[#64748B]">{data.seasons_covered} seasons ({data.date_range.min.slice(0, 4)}–{data.date_range.max.slice(0, 4)})</p>
+          <p className="mt-1 text-xs text-[#475569]">{data.seasons_covered} seasons ({data.date_range.min.slice(0, 4)}–{data.date_range.max.slice(0, 4)})</p>
         </div>
 
-        <div className="panel">
+        <div className="rounded-2xl p-5 pastel-mint">
           <div className="flex items-center justify-between">
             <span className="kpi-label inline-flex items-center">
               2026 Holdout Log Loss <MetricInfoTooltip metricKey="log_loss" />
             </span>
-            <ShieldCheck className="h-4 w-4 text-[#15803D]" />
+            <ShieldCheck className="h-4 w-4 text-[#0D9488]" />
           </div>
           <div className="kpi-value">{data.selected_model_holdout_2026.log_loss.toFixed(4)}</div>
-          <p className="mt-1 text-xs text-[#64748B]">Brier {data.selected_model_holdout_2026.brier_score.toFixed(4)} · Coin flip 0.6931</p>
+          <p className="mt-1 text-xs text-[#475569]">Brier {data.selected_model_holdout_2026.brier_score.toFixed(4)} · Coin flip 0.6931</p>
         </div>
 
-        <div className="panel">
+        <div className="rounded-2xl p-5 pastel-peach">
           <div className="flex items-center justify-between">
             <span className="kpi-label">Latest Simulation Runs</span>
-            <BarChart3 className="h-4 w-4 text-[#2563EB]" />
+            <BarChart3 className="h-4 w-4 text-[#D97706]" />
           </div>
           <div className="kpi-value">{data.latest_simulation.n_simulations.toLocaleString()}</div>
-          <p className="mt-1 text-xs text-[#64748B]">Illustrative 70-match schedule · seed {data.latest_simulation.seed}</p>
+          <p className="mt-1 text-xs text-[#475569]">Illustrative 70-match schedule · seed {data.latest_simulation.seed}</p>
         </div>
       </div>
 
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
-        <div className="panel">
+        <div className="rounded-2xl p-5 pastel-cyan">
           <h2 className="text-base font-semibold text-[#17212F]">Championship Probability Leaderboard (%)</h2>
           <p className="mb-4 text-xs text-[#64748B]">Scenario A — Historical Elo Baseline (α = 0.25 inter-season regression)</p>
           <div className="h-80">
@@ -105,8 +105,8 @@ export default function OverviewPage() {
           />
         </div>
 
-        <div className="panel">
-          <h2 className="text-base font-semibold text-[#17212F]">Playoff & Final Appearance Probabilities (%)</h2>
+        <div className="rounded-2xl p-5 pastel-pink">
+          <h2 className="text-base font-semibold text-[#1E293B]">Playoff & Final Appearance Probabilities (%)</h2>
           <p className="mb-4 text-xs text-[#64748B]">Simulated top-4 qualification and final appearances (n = {data.latest_simulation.n_simulations.toLocaleString()})</p>
           <div className="h-80">
             <ResponsiveContainer width="100%" height="100%">

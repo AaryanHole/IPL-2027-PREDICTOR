@@ -238,15 +238,18 @@ export default function App() {
   };
 
   const navBody = (isMobile: boolean) => (
-    <div className="flex h-full flex-col bg-white">
-      <div className="flex items-center justify-between border-b border-[#E3E8EF] px-4 py-4">
+    <div className="flex h-full flex-col sidebar-pastel">
+      <div className="flex items-center justify-between border-b border-indigo-200/50 px-4 py-4">
         <div className="flex items-center gap-2.5 overflow-hidden">
-          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-[#B8DCD7] bg-[#EAF2F0] text-[#0F766E]">
+          <div
+            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-indigo-200/70 text-[#0F766E]"
+            style={{ background: "linear-gradient(135deg, #DBEAFE 0%, #EDE9FE 55%, #CCFBF1 100%)" }}
+          >
             <Trophy className="h-4 w-4" aria-hidden="true" />
           </div>
           {(!collapsed || isMobile) && (
             <div className="truncate">
-              <h1 className="text-sm font-semibold tracking-tight text-[#17212F]">IPL 2027 Predictor</h1>
+              <h1 className="text-sm font-semibold tracking-tight text-[#1E293B]">IPL 2027 Predictor</h1>
               <p className="text-[11px] text-[#64748B]">Cricket Analytics Platform</p>
             </div>
           )}
@@ -256,7 +259,7 @@ export default function App() {
             type="button"
             onClick={() => setMobileOpen(false)}
             aria-label="Close navigation"
-            className="rounded-lg p-1.5 text-[#64748B] hover:bg-[#F3F5F7] hover:text-[#17212F]"
+            className="rounded-lg p-1.5 text-[#64748B] hover:bg-white/60 hover:text-[#1E293B]"
           >
             <X className="h-4 w-4" />
           </button>
@@ -265,7 +268,7 @@ export default function App() {
             type="button"
             onClick={() => setCollapsed((v) => !v)}
             aria-label={collapsed ? "Expand sidebar" : "Collapse sidebar"}
-            className="rounded-lg p-1 text-[#64748B] hover:bg-[#F3F5F7] hover:text-[#17212F]"
+            className="rounded-lg p-1 text-[#64748B] hover:bg-white/60 hover:text-[#1E293B]"
           >
             {collapsed ? <PanelLeftOpen className="h-4 w-4" /> : <PanelLeftClose className="h-4 w-4" />}
           </button>
@@ -276,7 +279,7 @@ export default function App() {
         {NAV_GROUPS.map((group) => (
           <div key={group.title}>
             {(!collapsed || isMobile) && (
-              <div className="mb-1.5 px-2.5 text-[10px] font-semibold uppercase tracking-wider text-[#94A3B8]">
+              <div className="mb-1.5 px-2.5 text-[10px] font-semibold uppercase tracking-wider text-[#64748B]">
                 {group.title}
               </div>
             )}
@@ -290,10 +293,10 @@ export default function App() {
                     onClick={() => handleSelect(key)}
                     title={collapsed && !isMobile ? label : undefined}
                     aria-current={active ? "page" : undefined}
-                    className={`flex w-full items-center gap-2.5 rounded-lg px-2.5 py-2 text-xs font-medium transition-colors ${
+                    className={`flex w-full items-center gap-2.5 rounded-xl px-2.5 py-2 text-xs font-medium transition-colors ${
                       active
-                        ? "bg-[#EAF2F0] text-[#0F766E] border border-[#C6E2DC]"
-                        : "text-[#475569] hover:bg-[#F3F5F7] hover:text-[#17212F] border border-transparent"
+                        ? "nav-item-active font-semibold"
+                        : "text-[#475569] hover:bg-white/55 hover:text-[#1E293B] border border-transparent"
                     } ${collapsed && !isMobile ? "justify-center" : ""}`}
                   >
                     <Icon
@@ -309,16 +312,16 @@ export default function App() {
         ))}
       </nav>
 
-      <div className="border-t border-[#E3E8EF] p-2.5">
+      <div className="border-t border-indigo-200/50 p-2.5">
         <button
           type="button"
           onClick={() => setGlossaryOpen(true)}
           aria-label="Open metrics glossary"
-          className={`flex w-full items-center gap-2 rounded-lg border border-[#E3E8EF] bg-[#F8FAFC] px-2.5 py-2 text-xs font-medium text-[#17212F] hover:bg-[#EAF2F0] hover:text-[#0F766E] hover:border-[#C6E2DC] ${
+          className={`flex w-full items-center gap-2 rounded-xl border border-indigo-200/60 bg-white/65 px-2.5 py-2 text-xs font-medium text-[#1E293B] hover:bg-white ${
             collapsed && !isMobile ? "justify-center" : ""
           }`}
         >
-          <BookOpen className="h-4 w-4 shrink-0 text-[#0F766E]" aria-hidden="true" />
+          <BookOpen className="h-4 w-4 shrink-0 text-[#7C3AED]" aria-hidden="true" />
           {(!collapsed || isMobile) && <span>Metrics Glossary</span>}
         </button>
       </div>
@@ -326,18 +329,18 @@ export default function App() {
   );
 
   return (
-    <div className="min-h-screen flex flex-col lg:flex-row bg-[#F3F5F7] text-[#17212F]">
+    <div className="min-h-screen flex flex-col lg:flex-row text-[#1E293B]">
       {/* Mobile top bar */}
-      <div className="flex items-center justify-between border-b border-[#E3E8EF] bg-white px-4 py-3 lg:hidden">
+      <div className="flex items-center justify-between border-b border-indigo-200/50 sidebar-pastel px-4 py-3 lg:hidden">
         <div className="flex items-center gap-2">
           <Trophy className="h-4 w-4 text-[#0F766E]" aria-hidden="true" />
-          <span className="text-sm font-semibold text-[#17212F]">IPL 2027 Predictor</span>
+          <span className="text-sm font-semibold text-[#1E293B]">IPL 2027 Predictor</span>
         </div>
         <button
           type="button"
           onClick={() => setMobileOpen(true)}
           aria-label="Open navigation menu"
-          className="rounded-lg border border-[#E3E8EF] p-1.5 text-[#475569] hover:bg-[#F3F5F7]"
+          className="rounded-lg border border-indigo-200/60 bg-white/60 p-1.5 text-[#475569] hover:bg-white"
         >
           <Menu className="h-4 w-4" />
         </button>
@@ -346,8 +349,8 @@ export default function App() {
       {/* Mobile slide-over drawer */}
       {mobileOpen && (
         <div className="fixed inset-0 z-50 flex lg:hidden">
-          <div className="fixed inset-0 bg-[#17212F]/35" onClick={() => setMobileOpen(false)} aria-hidden="true" />
-          <aside className="relative z-10 h-full w-64 border-r border-[#E3E8EF] bg-white shadow-xl">
+          <div className="fixed inset-0 bg-[#1E293B]/30" onClick={() => setMobileOpen(false)} aria-hidden="true" />
+          <aside className="relative z-10 h-full w-64 border-r border-indigo-200/50 sidebar-pastel shadow-xl">
             {navBody(true)}
           </aside>
         </div>
@@ -355,7 +358,7 @@ export default function App() {
 
       {/* Desktop collapsible sidebar */}
       <aside
-        className={`hidden lg:flex lg:flex-col shrink-0 border-r border-[#E3E8EF] bg-white transition-all duration-150 ${
+        className={`hidden lg:flex lg:flex-col shrink-0 border-r border-indigo-200/50 sidebar-pastel transition-all duration-150 ${
           collapsed ? "lg:w-16" : "lg:w-64"
         }`}
       >

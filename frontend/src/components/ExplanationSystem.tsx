@@ -130,7 +130,7 @@ export function ChartExplanation({ text, source }: { text: string; source?: stri
 export function MethodologyPanel({ title = "Methodology & how to read these numbers", children, defaultOpen = false }: { title?: string; children: ReactNode; defaultOpen?: boolean }) {
   const [open, setOpen] = useState(defaultOpen);
   return (
-    <section className="rounded-xl border border-[#E3E8EF] bg-white">
+    <section className="rounded-2xl border border-violet-200/70 bg-gradient-to-r from-[#F5F3FF]/85 via-[#EFF6FF]/85 to-[#ECFDF5]/85">
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}

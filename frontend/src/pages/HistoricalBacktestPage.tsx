@@ -45,27 +45,27 @@ export default function HistoricalBacktestPage() {
   return (
     <div className="space-y-6">
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        <div className="panel">
+        <div className="rounded-2xl p-5 pastel-blue">
           <div className="kpi-label">Points-Table Validation</div>
           <div className="kpi-value">{pt.exact_top4_seasons}/{pt.total_seasons}</div>
-          <div className="text-xs text-[#64748B]">{pt.total_playoff_team_matches}/{pt.total_possible_playoff_slots} playoff teams matched</div>
+          <div className="text-xs text-[#475569]">{pt.total_playoff_team_matches}/{pt.total_possible_playoff_slots} playoff teams matched</div>
         </div>
-        <div className="panel">
+        <div className="rounded-2xl p-5 pastel-lavender">
           <div className="kpi-label">Walk-Forward AUC</div>
           <div className="kpi-value">{wf.roc_auc.toFixed(4)}</div>
-          <div className="text-xs text-[#64748B]">n = {wf.n_matches} decisive matches (2010–2026)</div>
+          <div className="text-xs text-[#475569]">n = {wf.n_matches} decisive matches (2010–2026)</div>
         </div>
-        <div className="panel">
+        <div className="rounded-2xl p-5 pastel-mint">
           <div className="kpi-label inline-flex items-center">
             Walk-Forward Log Loss <MetricInfoTooltip metricKey="log_loss" />
           </div>
           <div className="kpi-value">{wf.log_loss.toFixed(5)}</div>
-          <div className="text-xs text-[#64748B]">Brier {wf.brier_score.toFixed(5)} · Acc {(wf.accuracy * 100).toFixed(2)}%</div>
+          <div className="text-xs text-[#475569]">Brier {wf.brier_score.toFixed(5)} · Acc {(wf.accuracy * 100).toFixed(2)}%</div>
         </div>
-        <div className="panel">
+        <div className="rounded-2xl p-5 pastel-peach">
           <div className="kpi-label">Top-3 Champion Coverage</div>
           <div className="kpi-value">{(bc.phase4_monte_carlo.top3_coverage * 100).toFixed(1)}%</div>
-          <div className="text-xs text-[#64748B]">Top-1: {(bc.phase4_monte_carlo.top1_hit_rate * 100).toFixed(1)}% (3/17 seasons)</div>
+          <div className="text-xs text-[#475569]">Top-1: {(bc.phase4_monte_carlo.top1_hit_rate * 100).toFixed(1)}% (3/17 seasons)</div>
         </div>
       </div>
 

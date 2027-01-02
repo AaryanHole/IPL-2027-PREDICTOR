@@ -155,7 +155,7 @@ export default function StrategyCentrePage() {
 
       {tab === "batting" && battingData && (
         <div className="space-y-4">
-          <div className="rounded-xl border border-[#E3E8EF] bg-white p-4">
+          <div className="rounded-2xl pastel-blue p-4">
             <h3 className="text-sm font-semibold text-[#17212F] mb-3">
               {team} Phase Batting Profile (Raw vs Empirical Bayes Shrunk SR)
             </h3>
@@ -185,9 +185,9 @@ export default function StrategyCentrePage() {
           <LimitationNotice>
             Cricsheet delivery logs do not include ball trajectory, swing/seam, pitch wear, or fielding positions.
           </LimitationNotice>
-          <div className="rounded-xl border border-[#E3E8EF] bg-white overflow-x-auto">
+          <div className="rounded-2xl pastel-lavender overflow-x-auto">
             <table className="w-full text-xs text-left">
-              <thead className="border-b border-[#E3E8EF] text-[#64748B]">
+              <thead className="border-b border-slate-300/60 bg-white/45 text-[#475569]">
                 <tr>
                   <th className="p-3">Batter</th>
                   <th className="p-3">Pos Group</th>
@@ -224,7 +224,7 @@ export default function StrategyCentrePage() {
 
       {tab === "bowling" && bowlingData && (
         <div className="space-y-4">
-          <div className="rounded-xl border border-[#E3E8EF] bg-white p-4">
+          <div className="rounded-2xl pastel-mint p-4">
             <h3 className="text-sm font-semibold text-[#17212F] mb-3">
               {team} Phase Bowling Profile (Economy & Dot %) · Max 4 Overs/Bowler Rule
             </h3>
@@ -253,9 +253,9 @@ export default function StrategyCentrePage() {
           <LimitationNotice>
             Cricsheet delivery logs do not include ball trajectory, swing/seam, pitch wear, or fielding positions.
           </LimitationNotice>
-          <div className="rounded-xl border border-[#E3E8EF] bg-white overflow-x-auto">
+          <div className="rounded-2xl pastel-peach overflow-x-auto">
             <table className="w-full text-xs text-left">
-              <thead className="border-b border-[#E3E8EF] text-[#64748B]">
+              <thead className="border-b border-slate-300/60 bg-white/45 text-[#475569]">
                 <tr>
                   <th className="p-3">Bowler</th>
                   <th className="p-3">Best Phase</th>
@@ -298,9 +298,9 @@ export default function StrategyCentrePage() {
               className="rounded-xl border border-[#CBD5E1] bg-white px-3 py-2 text-xs text-[#17212F]"
             />
           </div>
-          <div className="rounded-xl border border-[#E3E8EF] bg-white overflow-x-auto">
+          <div className="rounded-2xl pastel-cyan overflow-x-auto">
             <table className="w-full text-xs text-left">
-              <thead className="border-b border-[#E3E8EF] text-[#64748B]">
+              <thead className="border-b border-slate-300/60 bg-white/45 text-[#475569]">
                 <tr>
                   <th className="p-3">Batter</th>
                   <th className="p-3">Bowler</th>
@@ -330,9 +330,9 @@ export default function StrategyCentrePage() {
       )}
 
       {tab === "partnerships" && (
-        <div className="rounded-xl border border-[#E3E8EF] bg-white overflow-x-auto">
+        <div className="rounded-2xl pastel-pink overflow-x-auto">
           <table className="w-full text-xs text-left">
-            <thead className="border-b border-[#E3E8EF] text-[#64748B]">
+            <thead className="border-b border-slate-300/60 bg-white/45 text-[#475569]">
               <tr>
                 <th className="p-3">Pair ({team})</th>
                 <th className="p-3">Matches</th>
@@ -362,7 +362,7 @@ export default function StrategyCentrePage() {
 
       {tab === "simulator" && (
         <div className="space-y-4">
-          <div className="rounded-xl border border-[#E3E8EF] bg-white p-5 space-y-4">
+          <div className="rounded-2xl pastel-blue p-5 space-y-4">
             <h3 className="text-sm font-bold text-[#17212F]">Tactical What-If Monte Carlo Simulator (Next 2 Overs)</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
               <label className="space-y-1">
@@ -444,9 +444,9 @@ export default function StrategyCentrePage() {
           </div>
 
           {decisions?.candidates && (
-            <div className="rounded-xl border border-[#E3E8EF] bg-white overflow-x-auto">
+            <div className="rounded-2xl pastel-lavender overflow-x-auto">
               <table className="w-full text-xs text-left">
-                <thead className="border-b border-[#E3E8EF] text-[#64748B]">
+                <thead className="border-b border-slate-300/60 bg-white/45 text-[#475569]">
                   <tr>
                     <th className="p-3">Candidate Decision</th>
                     <th className="p-3">Category</th>

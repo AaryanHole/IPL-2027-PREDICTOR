@@ -243,7 +243,7 @@ export default function MatchIntelligencePage() {
       )}
 
       {/* Optional Free Live Provider Status (Phase 11) */}
-      <div className="rounded-xl border border-[#E3E8EF] bg-white p-4 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+      <div className="rounded-2xl pastel-blue p-4 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
         <div className="space-y-1">
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <span className="font-semibold text-[#17212F]">Live Feed Providers (Free-Only Policy)</span>
@@ -272,7 +272,7 @@ export default function MatchIntelligencePage() {
       </div>
 
       {/* Match selector & playback controls */}
-      <div className="rounded-xl border border-[#E3E8EF] bg-white p-4 space-y-4">
+      <div className="rounded-2xl pastel-lavender p-4 space-y-4">
         <div className="flex flex-col lg:flex-row lg:items-center gap-3">
           <label className="text-xs font-semibold uppercase tracking-wide text-[#64748B] shrink-0">
             Historical Match
@@ -372,7 +372,7 @@ export default function MatchIntelligencePage() {
       {/* Live-style Scorecard */}
       {replay && currentStep && (
         <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-          <div className="md:col-span-2 rounded-xl border border-[#E3E8EF] bg-white p-5">
+          <div className="md:col-span-2 rounded-2xl pastel-mint p-5">
             <div className="flex items-center justify-between text-xs text-[#64748B] mb-1">
               <span>
                 {replay.match_state.venue} · {replay.match_state.date}
@@ -433,7 +433,7 @@ export default function MatchIntelligencePage() {
             </div>
           </div>
 
-          <div className="rounded-xl border border-[#E3E8EF] bg-white p-4 flex flex-col justify-center">
+          <div className="rounded-2xl pastel-peach p-4 flex flex-col justify-center">
             <div className="text-xs uppercase tracking-wide text-[#64748B]">On Strike</div>
             <div className="text-lg font-bold text-[#17212F] mt-1 truncate">{currentStep.batter}</div>
             <div className="text-sm text-[#0F766E] font-medium mt-0.5">
@@ -441,7 +441,7 @@ export default function MatchIntelligencePage() {
             </div>
           </div>
 
-          <div className="rounded-xl border border-[#E3E8EF] bg-white p-4 flex flex-col justify-center">
+          <div className="rounded-2xl pastel-cyan p-4 flex flex-col justify-center">
             <div className="text-xs uppercase tracking-wide text-[#64748B]">Bowler ({currentStep.bowling_team})</div>
             <div className="text-lg font-bold text-[#17212F] mt-1 truncate">{currentStep.bowler}</div>
             <div className="text-sm text-[#2563EB] font-medium mt-0.5">
@@ -454,7 +454,7 @@ export default function MatchIntelligencePage() {
       {/* Charts: Win Probability + Momentum */}
       {replay && (
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-          <div className="rounded-xl border border-[#E3E8EF] bg-white p-4">
+          <div className="rounded-2xl pastel-pink p-4">
             <h3 className="text-sm font-semibold text-[#17212F] mb-3">
               Dynamic Win Probability ({replay.match_state.team1} %)
             </h3>
@@ -474,7 +474,7 @@ export default function MatchIntelligencePage() {
             </div>
           </div>
 
-          <div className="rounded-xl border border-[#E3E8EF] bg-white p-4">
+          <div className="rounded-2xl pastel-blue p-4">
             <h3 className="text-sm font-semibold text-[#17212F] mb-3">
               Rolling Momentum (Last 12 Balls, Recent Window)
             </h3>
@@ -530,9 +530,9 @@ export default function MatchIntelligencePage() {
       </div>
 
       {activeTab === "timeline" && replay && (
-        <div className="rounded-xl border border-[#E3E8EF] bg-white overflow-x-auto">
+        <div className="rounded-2xl pastel-lavender overflow-x-auto">
           <table className="w-full text-xs text-left">
-            <thead className="border-b border-[#E3E8EF] text-[#64748B]">
+            <thead className="border-b border-slate-300/60 bg-white/45 text-[#475569]">
               <tr>
                 <th className="p-3">Inn / Over</th>
                 <th className="p-3">Event</th>
@@ -566,7 +566,7 @@ export default function MatchIntelligencePage() {
       {activeTab === "scorecard" && replay && (
         <div className="space-y-4">
           {Object.entries(replay.analytics).map(([innKey, data]) => (
-            <div key={innKey} className="rounded-xl border border-[#E3E8EF] bg-white p-4 space-y-4">
+            <div key={innKey} className="rounded-2xl pastel-mint p-4 space-y-4">
               <h4 className="text-sm font-bold text-[#17212F]">
                 Innings {innKey}: {data.batting.batting_team} (Pressure: {data.pressure.pressure_index}/100 ·{" "}
                 {data.pressure.pressure_level})
@@ -574,7 +574,7 @@ export default function MatchIntelligencePage() {
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
                 <div className="overflow-x-auto">
                   <table className="w-full text-xs text-left">
-                    <thead className="border-b border-[#E3E8EF] text-[#64748B]">
+                    <thead className="border-b border-slate-300/60 bg-white/45 text-[#475569]">
                       <tr>
                         <th className="py-2 pr-2">Batter</th>
                         <th className="py-2 px-2">R</th>
@@ -600,7 +600,7 @@ export default function MatchIntelligencePage() {
                 </div>
                 <div className="overflow-x-auto">
                   <table className="w-full text-xs text-left">
-                    <thead className="border-b border-[#E3E8EF] text-[#64748B]">
+                    <thead className="border-b border-slate-300/60 bg-white/45 text-[#475569]">
                       <tr>
                         <th className="py-2 pr-2">Bowler</th>
                         <th className="py-2 px-2">O</th>
@@ -631,7 +631,7 @@ export default function MatchIntelligencePage() {
       {activeTab === "partnerships" && replay && (
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
           {Object.entries(replay.analytics).map(([innKey, data]) => (
-            <div key={innKey} className="rounded-xl border border-[#E3E8EF] bg-white p-4 space-y-2">
+            <div key={innKey} className="rounded-2xl pastel-peach p-4 space-y-2">
               <h4 className="text-sm font-bold text-[#17212F]">
                 Innings {innKey} · {data.partnerships.batting_team} ({data.partnerships.count} stands)
               </h4>
@@ -651,7 +651,7 @@ export default function MatchIntelligencePage() {
       )}
 
       {activeTab === "scenario" && (
-        <div className="rounded-xl border border-[#E3E8EF] bg-white p-5 space-y-4">
+        <div className="rounded-2xl pastel-cyan p-5 space-y-4">
           <div className="flex items-center gap-2 text-sm font-bold text-[#17212F]">
             <Zap className="h-4 w-4 text-[#B45309]" />
             In-Match What-If State Estimator
@@ -722,12 +722,12 @@ export default function MatchIntelligencePage() {
       )}
 
       {activeTab === "metrics" && metrics?.model_evaluation && (
-        <div className="rounded-xl border border-[#E3E8EF] bg-white p-4 overflow-x-auto space-y-3">
+        <div className="rounded-2xl pastel-pink p-4 overflow-x-auto space-y-3">
           <div className="text-sm font-bold text-[#17212F]">
             Chronological In-Match Model Validation (Selected: {metrics.model_evaluation.selected_model})
           </div>
           <table className="w-full text-xs text-left">
-            <thead className="border-b border-[#E3E8EF] text-[#64748B]">
+            <thead className="border-b border-slate-300/60 bg-white/45 text-[#475569]">
               <tr>
                 <th className="p-2">Model</th>
                 <th className="p-2">Val 2022–25 LL</th>
