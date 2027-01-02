@@ -64,21 +64,21 @@ export default function SquadsPage() {
   return (
     <div className="space-y-6">
       <div className="panel">
-        <h2 className="text-lg font-semibold text-white">IPL 2027 Squad Strength Leaderboard</h2>
-        <p className="mb-4 text-xs text-slate-400">
+        <h2 className="text-lg font-semibold text-[#17212F]">IPL 2027 Squad Strength Leaderboard</h2>
+        <p className="mb-4 text-xs text-[#64748B]">
           Verified post-retention (Nov 18, 2026) &amp; post-auction (Dec 16, 2026) snapshots. Uses diminishing-returns top-K weighting (not naive sums). Partial rosters are flagged.
         </p>
         <div className="h-72">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={lbData}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-              <XAxis dataKey="team" stroke="#cbd5e1" />
-              <YAxis domain={[40, 65]} stroke="#94a3b8" />
-              <Tooltip contentStyle={{ background: "#0f172a", border: "1px solid #334155", borderRadius: 12 }} />
+              <CartesianGrid strokeDasharray="3 3" stroke="#E8EDF2" />
+              <XAxis dataKey="team" stroke="#475569" />
+              <YAxis domain={[40, 65]} stroke="#64748B" />
+              <Tooltip contentStyle={{ background: "#FFFFFF", border: "1px solid #E3E8EF", color: "#17212F", boxShadow: "0 4px 12px rgba(23,33,47,0.08)", borderRadius: 12 }} />
               <Legend wrapperStyle={{ fontSize: 12 }} />
-              <Bar dataKey="Overall" fill="#38bdf8" radius={[4, 4, 0, 0]} />
-              <Bar dataKey="Batting" fill="#10b981" radius={[4, 4, 0, 0]} />
-              <Bar dataKey="Bowling" fill="#f59e0b" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="Overall" fill="#0F766E" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="Batting" fill="#0F766E" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="Bowling" fill="#D97706" radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -87,13 +87,13 @@ export default function SquadsPage() {
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
         <div className="panel space-y-3">
           <div className="flex items-center justify-between gap-2">
-            <h3 className="text-sm font-semibold text-white">Squad Comparison</h3>
+            <h3 className="text-sm font-semibold text-[#17212F]">Squad Comparison</h3>
             <div className="flex items-center gap-2">
-              <select value={cmpTeam1} onChange={(e) => setCmpTeam1(e.target.value)} className="rounded-lg border border-slate-700 bg-navy-800 px-2.5 py-1 text-xs text-white">
+              <select value={cmpTeam1} onChange={(e) => setCmpTeam1(e.target.value)} className="rounded-lg border border-[#CBD5E1] bg-[#F8FAFC] px-2.5 py-1 text-xs text-[#17212F]">
                 {teams.map((t) => <option key={t.team_id} value={t.team_id}>{t.team_id}</option>)}
               </select>
               <span className="text-xs text-slate-500">vs</span>
-              <select value={cmpTeam2} onChange={(e) => setCmpTeam2(e.target.value)} className="rounded-lg border border-slate-700 bg-navy-800 px-2.5 py-1 text-xs text-white">
+              <select value={cmpTeam2} onChange={(e) => setCmpTeam2(e.target.value)} className="rounded-lg border border-[#CBD5E1] bg-[#F8FAFC] px-2.5 py-1 text-xs text-[#17212F]">
                 {teams.map((t) => <option key={t.team_id} value={t.team_id}>{t.team_id}</option>)}
               </select>
             </div>
@@ -101,12 +101,12 @@ export default function SquadsPage() {
           <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={cmpMetrics} layout="vertical" margin={{ left: 16 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                <XAxis type="number" domain={[40, 68]} stroke="#94a3b8" />
-                <YAxis type="category" dataKey="metric" stroke="#cbd5e1" width={135} tick={{ fontSize: 11 }} />
-                <Tooltip contentStyle={{ background: "#0f172a", border: "1px solid #334155", borderRadius: 12 }} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#E8EDF2" />
+                <XAxis type="number" domain={[40, 68]} stroke="#64748B" />
+                <YAxis type="category" dataKey="metric" stroke="#475569" width={135} tick={{ fontSize: 11 }} />
+                <Tooltip contentStyle={{ background: "#FFFFFF", border: "1px solid #E3E8EF", color: "#17212F", boxShadow: "0 4px 12px rgba(23,33,47,0.08)", borderRadius: 12 }} />
                 <Legend wrapperStyle={{ fontSize: 12 }} />
-                <Bar dataKey="team1" name={cmpTeam1} fill="#38bdf8" />
+                <Bar dataKey="team1" name={cmpTeam1} fill="#0F766E" />
                 <Bar dataKey="team2" name={cmpTeam2} fill="#a855f7" />
               </BarChart>
             </ResponsiveContainer>
@@ -115,17 +115,17 @@ export default function SquadsPage() {
 
         <div className="panel space-y-3">
           <div className="flex items-center justify-between gap-2">
-            <h3 className="text-sm font-semibold text-white">Verified Squad Roster</h3>
-            <select value={selected} onChange={(e) => setSelected(e.target.value)} className="rounded-lg border border-slate-700 bg-navy-800 px-2.5 py-1 text-xs text-white">
+            <h3 className="text-sm font-semibold text-[#17212F]">Verified Squad Roster</h3>
+            <select value={selected} onChange={(e) => setSelected(e.target.value)} className="rounded-lg border border-[#CBD5E1] bg-[#F8FAFC] px-2.5 py-1 text-xs text-[#17212F]">
               {teams.map((t) => <option key={t.team_id} value={t.team_id}>{t.team_id} ({t.strength.composition.squad_size_verified})</option>)}
             </select>
           </div>
-          <div className="text-xs text-slate-400">
+          <div className="text-xs text-[#64748B]">
             Retained: {active.strength.composition.retained_count} · Traded: {active.strength.composition.traded_count} · Auction: {active.strength.composition.auction_count} · Overseas: {active.strength.composition.overseas_count} · Hist. Coverage: {active.strength.composition.historical_coverage_pct}%
           </div>
           <div className="max-h-64 overflow-y-auto">
             <table className="w-full text-xs">
-              <thead className="sticky top-0 bg-navy-900 text-slate-400 border-b border-slate-800">
+              <thead className="sticky top-0 bg-white text-[#64748B] border-b border-[#E3E8EF]">
                 <tr>
                   <th className="py-1.5 text-left">Player</th>
                   <th className="py-1.5 text-left">Role</th>
@@ -133,15 +133,15 @@ export default function SquadsPage() {
                   <th className="py-1.5 text-right">Rating</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-800/50">
+              <tbody className="divide-y divide-[#E8EDF2]">
                 {active.players.map((p) => (
                   <tr key={p.player_id}>
-                    <td className="py-1.5 font-medium text-white">
-                      {p.player_name} {p.is_overseas && <span className="ml-1 rounded bg-sky-500/20 px-1 text-[10px] text-sky-300">OS</span>}
+                    <td className="py-1.5 font-medium text-[#17212F]">
+                      {p.player_name} {p.is_overseas && <span className="ml-1 rounded bg-[#EAF2F0] px-1 text-[10px] text-[#0F766E]">OS</span>}
                     </td>
-                    <td className="py-1.5 text-slate-400">{p.role.replace("_", " ")}</td>
-                    <td className="py-1.5 capitalize text-slate-400">{p.acquisition_type}</td>
-                    <td className="py-1.5 text-right font-semibold text-emerald-400">{p.overall_rating !== null ? p.overall_rating.toFixed(1) : "—"}</td>
+                    <td className="py-1.5 text-[#64748B]">{p.role.replace("_", " ")}</td>
+                    <td className="py-1.5 capitalize text-[#64748B]">{p.acquisition_type}</td>
+                    <td className="py-1.5 text-right font-semibold text-[#15803D]">{p.overall_rating !== null ? p.overall_rating.toFixed(1) : "—"}</td>
                   </tr>
                 ))}
               </tbody>

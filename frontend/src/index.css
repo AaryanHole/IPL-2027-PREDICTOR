@@ -2,58 +2,93 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --bg-app: #F3F5F7;
+  --bg-sidebar: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --text-primary: #17212F;
+  --text-secondary: #64748B;
+  --text-muted: #94A3B8;
+  --accent: #0F766E;
+  --accent-hover: #115E59;
+  --accent-soft: #EAF2F0;
+  --border-color: #E3E8EF;
+  --divider-color: #E8EDF2;
+  --input-bg: #FFFFFF;
+  --success: #15803D;
+  --warning: #B45309;
+  --error: #B91C1C;
+  --info: #2563EB;
+}
+
 @layer base {
   html {
-    color-scheme: dark;
-    background-color: #090e1a;
+    color-scheme: light;
+    background-color: var(--bg-app);
   }
 
   body {
-    background-color: #090e1a;
-    color: #e2e8f0;
+    background-color: var(--bg-app);
+    color: var(--text-primary);
     min-height: 100vh;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
     -webkit-font-smoothing: antialiased;
   }
 
   :focus-visible {
-    outline: 2px solid #38bdf8;
+    outline: 2px solid var(--accent);
     outline-offset: 2px;
   }
 
   table {
     font-variant-numeric: tabular-nums;
   }
+
+  input,
+  select,
+  textarea {
+    background-color: var(--input-bg);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+  }
+
+  code {
+    color: var(--accent);
+    background-color: var(--accent-soft);
+    border-radius: 4px;
+    padding: 0.08rem 0.3rem;
+    font-size: 0.85em;
+  }
 }
 
 .panel {
-  @apply rounded-xl border border-slate-800 bg-[#0e1526] p-5;
+  @apply rounded-xl border border-[#E3E8EF] bg-white p-5;
 }
 
 .panel-subtle {
-  @apply rounded-lg border border-slate-800/80 bg-[#0b1120] p-4;
+  @apply rounded-lg border border-[#E8EDF2] bg-[#F8FAFC] p-4;
 }
 
 .kpi-label {
-  @apply text-[11px] font-semibold uppercase tracking-wider text-slate-400;
+  @apply text-[11px] font-semibold uppercase tracking-wider text-[#64748B];
 }
 
 .kpi-value {
-  @apply mt-1 text-2xl font-semibold tracking-tight text-slate-50 tabular-nums;
+  @apply mt-1 text-2xl font-semibold tracking-tight text-[#17212F] tabular-nums;
 }
 
 .data-table {
-  @apply w-full text-left text-xs tabular-nums;
+  @apply w-full text-left text-xs tabular-nums text-[#17212F];
 }
 
 .data-table thead {
-  @apply border-b border-slate-800 text-[11px] font-semibold uppercase tracking-wide text-slate-400;
+  @apply border-b border-[#E3E8EF] text-[11px] font-semibold uppercase tracking-wide text-[#64748B] bg-[#F8FAFC];
 }
 
 .data-table tbody {
-  @apply divide-y divide-slate-800/70;
+  @apply divide-y divide-[#E8EDF2];
 }
 
 .data-table tbody tr {
-  @apply transition-colors hover:bg-slate-800/35;
+  @apply transition-colors hover:bg-[#F8FAFC];
 }

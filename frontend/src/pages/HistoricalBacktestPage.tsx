@@ -48,39 +48,39 @@ export default function HistoricalBacktestPage() {
         <div className="panel">
           <div className="kpi-label">Points-Table Validation</div>
           <div className="kpi-value">{pt.exact_top4_seasons}/{pt.total_seasons}</div>
-          <div className="text-xs text-slate-400">{pt.total_playoff_team_matches}/{pt.total_possible_playoff_slots} playoff teams matched</div>
+          <div className="text-xs text-[#64748B]">{pt.total_playoff_team_matches}/{pt.total_possible_playoff_slots} playoff teams matched</div>
         </div>
         <div className="panel">
           <div className="kpi-label">Walk-Forward AUC</div>
           <div className="kpi-value">{wf.roc_auc.toFixed(4)}</div>
-          <div className="text-xs text-slate-400">n = {wf.n_matches} decisive matches (2010–2026)</div>
+          <div className="text-xs text-[#64748B]">n = {wf.n_matches} decisive matches (2010–2026)</div>
         </div>
         <div className="panel">
           <div className="kpi-label inline-flex items-center">
             Walk-Forward Log Loss <MetricInfoTooltip metricKey="log_loss" />
           </div>
           <div className="kpi-value">{wf.log_loss.toFixed(5)}</div>
-          <div className="text-xs text-slate-400">Brier {wf.brier_score.toFixed(5)} · Acc {(wf.accuracy * 100).toFixed(2)}%</div>
+          <div className="text-xs text-[#64748B]">Brier {wf.brier_score.toFixed(5)} · Acc {(wf.accuracy * 100).toFixed(2)}%</div>
         </div>
         <div className="panel">
           <div className="kpi-label">Top-3 Champion Coverage</div>
           <div className="kpi-value">{(bc.phase4_monte_carlo.top3_coverage * 100).toFixed(1)}%</div>
-          <div className="text-xs text-slate-400">Top-1: {(bc.phase4_monte_carlo.top1_hit_rate * 100).toFixed(1)}% (3/17 seasons)</div>
+          <div className="text-xs text-[#64748B]">Top-1: {(bc.phase4_monte_carlo.top1_hit_rate * 100).toFixed(1)}% (3/17 seasons)</div>
         </div>
       </div>
 
       <div className="panel">
-        <h2 className="text-base font-semibold text-white mb-1">Pre-Season P(Actual Champion) vs Equal Baseline (2010–2026)</h2>
-        <p className="text-xs text-slate-400 mb-4">Includes unsuccessful mega-auction / regime-shift seasons (2022–2025) transparently.</p>
+        <h2 className="text-base font-semibold text-[#17212F] mb-1">Pre-Season P(Actual Champion) vs Equal Baseline (2010–2026)</h2>
+        <p className="text-xs text-[#64748B] mb-4">Includes unsuccessful mega-auction / regime-shift seasons (2022–2025) transparently.</p>
         <div className="h-72">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={chartData}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-              <XAxis dataKey="season" stroke="#cbd5e1" />
-              <YAxis stroke="#94a3b8" tickFormatter={(v) => `${v}%`} />
-              <Tooltip contentStyle={{ background: "#0f172a", border: "1px solid #334155", borderRadius: 12 }} />
-              <ReferenceLine y={10} stroke="#ef4444" strokeDasharray="4 4" />
-              <Bar dataKey="champProb" name="MC P(Actual Champ) %" fill="#38bdf8" radius={[4, 4, 0, 0]} />
+              <CartesianGrid strokeDasharray="3 3" stroke="#E8EDF2" />
+              <XAxis dataKey="season" stroke="#475569" />
+              <YAxis stroke="#64748B" tickFormatter={(v) => `${v}%`} />
+              <Tooltip contentStyle={{ background: "#FFFFFF", border: "1px solid #E3E8EF", color: "#17212F", boxShadow: "0 4px 12px rgba(23,33,47,0.08)", borderRadius: 12 }} />
+              <ReferenceLine y={10} stroke="#DC6B4A" strokeDasharray="4 4" />
+              <Bar dataKey="champProb" name="MC P(Actual Champ) %" fill="#0F766E" radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -91,9 +91,9 @@ export default function HistoricalBacktestPage() {
       </div>
 
       <div className="panel overflow-x-auto">
-        <h3 className="text-sm font-semibold text-white mb-3">Baseline Comparison (17 Seasons, Identical Schedules)</h3>
+        <h3 className="text-sm font-semibold text-[#17212F] mb-3">Baseline Comparison (17 Seasons, Identical Schedules)</h3>
         <table className="w-full text-sm">
-          <thead className="text-xs uppercase text-slate-400 border-b border-slate-800">
+          <thead className="text-xs uppercase text-[#64748B] border-b border-[#E3E8EF]">
             <tr>
               <th className="py-2 text-left">Method</th>
               <th className="py-2 text-right">Mean P(Champ)</th>
@@ -104,16 +104,16 @@ export default function HistoricalBacktestPage() {
               <th className="py-2 text-right">PO Overlap (/4)</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-slate-800/60">
+          <tbody className="divide-y divide-[#E8EDF2]">
             {Object.entries(bc).map(([name, m]) => (
               <tr key={name}>
-                <td className="py-2 font-medium text-white">{name}</td>
-                <td className="py-2 text-right text-sky-400">{(m.mean_champ_prob * 100).toFixed(2)}%</td>
-                <td className="py-2 text-right text-slate-300">{m.mean_champ_rank.toFixed(2)}</td>
-                <td className="py-2 text-right text-slate-300">{(m.top1_hit_rate * 100).toFixed(1)}%</td>
-                <td className="py-2 text-right text-emerald-400">{(m.top3_coverage * 100).toFixed(1)}%</td>
-                <td className="py-2 text-right text-slate-300">{m.mean_log_score.toFixed(4)}</td>
-                <td className="py-2 text-right text-amber-400">{m.mean_playoff_overlap_out_of_4.toFixed(2)}</td>
+                <td className="py-2 font-medium text-[#17212F]">{name}</td>
+                <td className="py-2 text-right text-[#0F766E]">{(m.mean_champ_prob * 100).toFixed(2)}%</td>
+                <td className="py-2 text-right text-[#475569]">{m.mean_champ_rank.toFixed(2)}</td>
+                <td className="py-2 text-right text-[#475569]">{(m.top1_hit_rate * 100).toFixed(1)}%</td>
+                <td className="py-2 text-right text-[#15803D]">{(m.top3_coverage * 100).toFixed(1)}%</td>
+                <td className="py-2 text-right text-[#475569]">{m.mean_log_score.toFixed(4)}</td>
+                <td className="py-2 text-right text-[#B45309]">{m.mean_playoff_overlap_out_of_4.toFixed(2)}</td>
               </tr>
             ))}
           </tbody>

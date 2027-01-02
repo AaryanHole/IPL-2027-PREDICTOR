@@ -106,18 +106,18 @@ export default function StrategyCentrePage() {
     <div className="space-y-6">
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
         <div>
-          <h2 className="text-2xl font-bold tracking-tight text-white flex items-center gap-2">
-            <Compass className="h-6 w-6 text-sky-400" />
+          <h2 className="text-2xl font-bold tracking-tight text-[#17212F] flex items-center gap-2">
+            <Compass className="h-6 w-6 text-[#0F766E]" />
             Strategy Centre
           </h2>
-          <p className="text-sm text-slate-400 mt-0.5">
+          <p className="text-sm text-[#64748B] mt-0.5">
             Shrinkage-backed batting/bowling phase strategy, batter-bowler matchups, partnerships, and tactical what-if Monte Carlo.
           </p>
         </div>
         <select
           value={team}
           onChange={(e) => setTeam(e.target.value)}
-          className="rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-white"
+          className="rounded-xl border border-[#CBD5E1] bg-white px-3 py-2 text-sm text-[#17212F]"
         >
           {TEAMS.map((t) => (
             <option key={t} value={t}>
@@ -143,8 +143,8 @@ export default function StrategyCentrePage() {
             onClick={() => setTab(key)}
             className={`flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold transition-colors ${
               tab === key
-                ? "bg-sky-500/20 text-sky-300 border border-sky-500/40"
-                : "bg-slate-900/70 text-slate-400 border border-slate-800 hover:text-slate-100"
+                ? "bg-[#EAF2F0] text-[#0F766E] border border-[#B8DCD7]"
+                : "bg-[#F8FAFC] text-[#64748B] border border-[#E3E8EF] hover:text-[#17212F]"
             }`}
           >
             <Icon className="h-3.5 w-3.5" />
@@ -155,19 +155,19 @@ export default function StrategyCentrePage() {
 
       {tab === "batting" && battingData && (
         <div className="space-y-4">
-          <div className="rounded-2xl border border-slate-800/80 bg-navy-900/70 p-4">
-            <h3 className="text-sm font-semibold text-white mb-3">
+          <div className="rounded-xl border border-[#E3E8EF] bg-white p-4">
+            <h3 className="text-sm font-semibold text-[#17212F] mb-3">
               {team} Phase Batting Profile (Raw vs Empirical Bayes Shrunk SR)
             </h3>
             <div className="h-56">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={batChart}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                  <XAxis dataKey="phase" tick={{ fill: "#94a3b8", fontSize: 11 }} />
-                  <YAxis tick={{ fill: "#94a3b8", fontSize: 11 }} />
-                  <Tooltip contentStyle={{ background: "#0f172a", border: "1px solid #334155" }} />
-                  <Bar dataKey="sr" name="Raw SR" fill="#38bdf8" />
-                  <Bar dataKey="shrunk_sr" name="Shrunk SR" fill="#8b5cf6" />
+                  <CartesianGrid strokeDasharray="3 3" stroke="#E8EDF2" />
+                  <XAxis dataKey="phase" tick={{ fill: "#64748B", fontSize: 11 }} />
+                  <YAxis tick={{ fill: "#64748B", fontSize: 11 }} />
+                  <Tooltip contentStyle={{ background: "#FFFFFF", border: "1px solid #E3E8EF", color: "#17212F", boxShadow: "0 4px 12px rgba(23,33,47,0.08)" }} />
+                  <Bar dataKey="sr" name="Raw SR" fill="#0F766E" />
+                  <Bar dataKey="shrunk_sr" name="Shrunk SR" fill="#2563EB" />
                 </BarChart>
               </ResponsiveContainer>
             </div>
@@ -185,9 +185,9 @@ export default function StrategyCentrePage() {
           <LimitationNotice>
             Cricsheet delivery logs do not include ball trajectory, swing/seam, pitch wear, or fielding positions.
           </LimitationNotice>
-          <div className="rounded-2xl border border-slate-800/80 bg-navy-900/70 overflow-x-auto">
+          <div className="rounded-xl border border-[#E3E8EF] bg-white overflow-x-auto">
             <table className="w-full text-xs text-left">
-              <thead className="border-b border-slate-800 text-slate-400">
+              <thead className="border-b border-[#E3E8EF] text-[#64748B]">
                 <tr>
                   <th className="p-3">Batter</th>
                   <th className="p-3">Pos Group</th>
@@ -200,17 +200,17 @@ export default function StrategyCentrePage() {
                   <th className="p-3">Confidence</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-800/60">
+              <tbody className="divide-y divide-[#E8EDF2]">
                 {(battingData.batting_order_profiles ?? []).map((r: any) => (
                   <tr key={`${r.player_id}-${r.position_group}`}>
-                    <td className="p-3 font-medium text-white">{r.player_name}</td>
-                    <td className="p-3 text-slate-400">{r.position_group}</td>
-                    <td className="p-3 text-sky-300">{r.tactical_role}</td>
+                    <td className="p-3 font-medium text-[#17212F]">{r.player_name}</td>
+                    <td className="p-3 text-[#64748B]">{r.position_group}</td>
+                    <td className="p-3 text-[#0F766E]">{r.tactical_role}</td>
                     <td className="p-3">
                       <SampleSizeIndicator count={r.balls} unit="balls" minReliable={120} />
                     </td>
-                    <td className="p-3 text-slate-300">{r.raw_strike_rate}</td>
-                    <td className="p-3 font-semibold text-violet-300">{r.shrunk_strike_rate}</td>
+                    <td className="p-3 text-[#475569]">{r.raw_strike_rate}</td>
+                    <td className="p-3 font-semibold text-[#2563EB]">{r.shrunk_strike_rate}</td>
                     <td className="p-3">
                       <ConfidenceIndicator level={r.confidence} />
                     </td>
@@ -224,18 +224,18 @@ export default function StrategyCentrePage() {
 
       {tab === "bowling" && bowlingData && (
         <div className="space-y-4">
-          <div className="rounded-2xl border border-slate-800/80 bg-navy-900/70 p-4">
-            <h3 className="text-sm font-semibold text-white mb-3">
+          <div className="rounded-xl border border-[#E3E8EF] bg-white p-4">
+            <h3 className="text-sm font-semibold text-[#17212F] mb-3">
               {team} Phase Bowling Profile (Economy & Dot %) · Max 4 Overs/Bowler Rule
             </h3>
             <div className="h-56">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={bowlChart}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                  <XAxis dataKey="phase" tick={{ fill: "#94a3b8", fontSize: 11 }} />
-                  <YAxis tick={{ fill: "#94a3b8", fontSize: 11 }} />
-                  <Tooltip contentStyle={{ background: "#0f172a", border: "1px solid #334155" }} />
-                  <Bar dataKey="economy" name="Economy" fill="#f59e0b" />
+                  <CartesianGrid strokeDasharray="3 3" stroke="#E8EDF2" />
+                  <XAxis dataKey="phase" tick={{ fill: "#64748B", fontSize: 11 }} />
+                  <YAxis tick={{ fill: "#64748B", fontSize: 11 }} />
+                  <Tooltip contentStyle={{ background: "#FFFFFF", border: "1px solid #E3E8EF", color: "#17212F", boxShadow: "0 4px 12px rgba(23,33,47,0.08)" }} />
+                  <Bar dataKey="economy" name="Economy" fill="#D97706" />
                 </BarChart>
               </ResponsiveContainer>
             </div>
@@ -253,9 +253,9 @@ export default function StrategyCentrePage() {
           <LimitationNotice>
             Cricsheet delivery logs do not include ball trajectory, swing/seam, pitch wear, or fielding positions.
           </LimitationNotice>
-          <div className="rounded-2xl border border-slate-800/80 bg-navy-900/70 overflow-x-auto">
+          <div className="rounded-xl border border-[#E3E8EF] bg-white overflow-x-auto">
             <table className="w-full text-xs text-left">
-              <thead className="border-b border-slate-800 text-slate-400">
+              <thead className="border-b border-[#E3E8EF] text-[#64748B]">
                 <tr>
                   <th className="p-3">Bowler</th>
                   <th className="p-3">Best Phase</th>
@@ -265,15 +265,15 @@ export default function StrategyCentrePage() {
                   <th className="p-3">Best Shrunk Econ</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-800/60">
+              <tbody className="divide-y divide-[#E8EDF2]">
                 {(bowlingData.bowler_roles ?? []).map((r: any) => (
                   <tr key={r.player_id}>
-                    <td className="p-3 font-medium text-white">{r.player_name}</td>
-                    <td className="p-3 text-slate-300">{r.best_phase}</td>
-                    <td className="p-3 text-emerald-300">{r.tactical_role}</td>
-                    <td className="p-3 text-slate-300">{r.total_balls}</td>
-                    <td className="p-3 text-white font-semibold">{r.total_wickets}</td>
-                    <td className="p-3 text-amber-300">{r.best_shrunk_economy}</td>
+                    <td className="p-3 font-medium text-[#17212F]">{r.player_name}</td>
+                    <td className="p-3 text-[#475569]">{r.best_phase}</td>
+                    <td className="p-3 text-[#15803D]">{r.tactical_role}</td>
+                    <td className="p-3 text-[#475569]">{r.total_balls}</td>
+                    <td className="p-3 text-[#17212F] font-semibold">{r.total_wickets}</td>
+                    <td className="p-3 text-[#B45309]">{r.best_shrunk_economy}</td>
                   </tr>
                 ))}
               </tbody>
@@ -289,18 +289,18 @@ export default function StrategyCentrePage() {
               placeholder="Filter batter..."
               value={batterQ}
               onChange={(e) => setBatterQ(e.target.value)}
-              className="rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-xs text-white"
+              className="rounded-xl border border-[#CBD5E1] bg-white px-3 py-2 text-xs text-[#17212F]"
             />
             <input
               placeholder="Filter bowler..."
               value={bowlerQ}
               onChange={(e) => setBowlerQ(e.target.value)}
-              className="rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-xs text-white"
+              className="rounded-xl border border-[#CBD5E1] bg-white px-3 py-2 text-xs text-[#17212F]"
             />
           </div>
-          <div className="rounded-2xl border border-slate-800/80 bg-navy-900/70 overflow-x-auto">
+          <div className="rounded-xl border border-[#E3E8EF] bg-white overflow-x-auto">
             <table className="w-full text-xs text-left">
-              <thead className="border-b border-slate-800 text-slate-400">
+              <thead className="border-b border-[#E3E8EF] text-[#64748B]">
                 <tr>
                   <th className="p-3">Batter</th>
                   <th className="p-3">Bowler</th>
@@ -311,16 +311,16 @@ export default function StrategyCentrePage() {
                   <th className="p-3">Confidence</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-800/60">
+              <tbody className="divide-y divide-[#E8EDF2]">
                 {matchups.map((m) => (
                   <tr key={`${m.batter_id}-${m.bowler_id}`}>
-                    <td className="p-3 text-white font-medium">{m.batter}</td>
-                    <td className="p-3 text-slate-300">{m.bowler}</td>
-                    <td className="p-3 text-slate-300">{m.balls}</td>
-                    <td className="p-3 text-slate-300">{m.runs}</td>
-                    <td className="p-3 text-rose-300 font-semibold">{m.dismissals}</td>
-                    <td className="p-3 text-sky-300">{m.shrunk_strike_rate}</td>
-                    <td className="p-3 text-amber-300">{m.confidence}</td>
+                    <td className="p-3 text-[#17212F] font-medium">{m.batter}</td>
+                    <td className="p-3 text-[#475569]">{m.bowler}</td>
+                    <td className="p-3 text-[#475569]">{m.balls}</td>
+                    <td className="p-3 text-[#475569]">{m.runs}</td>
+                    <td className="p-3 text-[#B91C1C] font-semibold">{m.dismissals}</td>
+                    <td className="p-3 text-[#0F766E]">{m.shrunk_strike_rate}</td>
+                    <td className="p-3 text-[#B45309]">{m.confidence}</td>
                   </tr>
                 ))}
               </tbody>
@@ -330,9 +330,9 @@ export default function StrategyCentrePage() {
       )}
 
       {tab === "partnerships" && (
-        <div className="rounded-2xl border border-slate-800/80 bg-navy-900/70 overflow-x-auto">
+        <div className="rounded-xl border border-[#E3E8EF] bg-white overflow-x-auto">
           <table className="w-full text-xs text-left">
-            <thead className="border-b border-slate-800 text-slate-400">
+            <thead className="border-b border-[#E3E8EF] text-[#64748B]">
               <tr>
                 <th className="p-3">Pair ({team})</th>
                 <th className="p-3">Matches</th>
@@ -342,17 +342,17 @@ export default function StrategyCentrePage() {
                 <th className="p-3">Win % (When Batting)</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-800/60">
+            <tbody className="divide-y divide-[#E8EDF2]">
               {partnerships.map((p) => (
                 <tr key={`${p.batter1}-${p.batter2}`}>
-                  <td className="p-3 text-white font-medium">
+                  <td className="p-3 text-[#17212F] font-medium">
                     {p.batter1} & {p.batter2}
                   </td>
-                  <td className="p-3 text-slate-300">{p.matches}</td>
-                  <td className="p-3 text-sky-300 font-semibold">{p.runs}</td>
-                  <td className="p-3 text-slate-400">{p.balls}</td>
-                  <td className="p-3 text-emerald-300">{p.run_rate}</td>
-                  <td className="p-3 text-violet-300">{p.match_win_rate_when_batting}%</td>
+                  <td className="p-3 text-[#475569]">{p.matches}</td>
+                  <td className="p-3 text-[#0F766E] font-semibold">{p.runs}</td>
+                  <td className="p-3 text-[#64748B]">{p.balls}</td>
+                  <td className="p-3 text-[#15803D]">{p.run_rate}</td>
+                  <td className="p-3 text-[#2563EB]">{p.match_win_rate_when_batting}%</td>
                 </tr>
               ))}
             </tbody>
@@ -362,29 +362,29 @@ export default function StrategyCentrePage() {
 
       {tab === "simulator" && (
         <div className="space-y-4">
-          <div className="rounded-2xl border border-slate-800/80 bg-navy-900/70 p-5 space-y-4">
-            <h3 className="text-sm font-bold text-white">Tactical What-If Monte Carlo Simulator (Next 2 Overs)</h3>
+          <div className="rounded-xl border border-[#E3E8EF] bg-white p-5 space-y-4">
+            <h3 className="text-sm font-bold text-[#17212F]">Tactical What-If Monte Carlo Simulator (Next 2 Overs)</h3>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs">
               <label className="space-y-1">
-                <span className="text-slate-400">Baseline Mean Runs (2 ov)</span>
+                <span className="text-[#64748B]">Baseline Mean Runs (2 ov)</span>
                 <input
                   type="number"
                   value={simCfg.baseline_mean_runs}
                   onChange={(e) => setSimCfg({ ...simCfg, baseline_mean_runs: Number(e.target.value) })}
-                  className="w-full rounded-lg border border-slate-700 bg-slate-900 px-2.5 py-1.5 text-white"
+                  className="w-full rounded-lg border border-[#CBD5E1] bg-white px-2.5 py-1.5 text-[#17212F]"
                 />
               </label>
               <label className="space-y-1">
-                <span className="text-slate-400">Alt Mean Runs (2 ov)</span>
+                <span className="text-[#64748B]">Alt Mean Runs (2 ov)</span>
                 <input
                   type="number"
                   value={simCfg.alt_mean_runs}
                   onChange={(e) => setSimCfg({ ...simCfg, alt_mean_runs: Number(e.target.value) })}
-                  className="w-full rounded-lg border border-slate-700 bg-slate-900 px-2.5 py-1.5 text-white"
+                  className="w-full rounded-lg border border-[#CBD5E1] bg-white px-2.5 py-1.5 text-[#17212F]"
                 />
               </label>
               <label className="space-y-1">
-                <span className="text-slate-400">Alt Wicket Prob (2 ov)</span>
+                <span className="text-[#64748B]">Alt Wicket Prob (2 ov)</span>
                 <input
                   type="number"
                   step="0.05"
@@ -392,11 +392,11 @@ export default function StrategyCentrePage() {
                   max="1"
                   value={simCfg.alt_wicket_prob}
                   onChange={(e) => setSimCfg({ ...simCfg, alt_wicket_prob: Number(e.target.value) })}
-                  className="w-full rounded-lg border border-slate-700 bg-slate-900 px-2.5 py-1.5 text-white"
+                  className="w-full rounded-lg border border-[#CBD5E1] bg-white px-2.5 py-1.5 text-[#17212F]"
                 />
               </label>
               <label className="space-y-1">
-                <span className="text-slate-400">Simulations</span>
+                <span className="text-[#64748B]">Simulations</span>
                 <input
                   type="number"
                   step="500"
@@ -404,37 +404,37 @@ export default function StrategyCentrePage() {
                   max="20000"
                   value={simCfg.n_sim}
                   onChange={(e) => setSimCfg({ ...simCfg, n_sim: Number(e.target.value) })}
-                  className="w-full rounded-lg border border-slate-700 bg-slate-900 px-2.5 py-1.5 text-white"
+                  className="w-full rounded-lg border border-[#CBD5E1] bg-white px-2.5 py-1.5 text-[#17212F]"
                 />
               </label>
             </div>
             <button
               type="button"
               onClick={runSimulation}
-              className="rounded-xl bg-sky-500/20 border border-sky-500/40 px-4 py-2 text-xs font-semibold text-sky-300 hover:bg-sky-500/30"
+              className="rounded-xl bg-[#EAF2F0] border border-[#B8DCD7] px-4 py-2 text-xs font-semibold text-[#0F766E] hover:bg-[#D6EAE6]"
             >
               Run Tactical Simulation
             </button>
             {simResult && (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
-                <div className="rounded-xl border border-slate-800 bg-slate-900/80 p-3">
-                  <div className="font-semibold text-white">Baseline Strategy</div>
-                  <div className="text-lg font-bold text-slate-200 mt-1">
+                <div className="rounded-xl border border-[#E3E8EF] bg-[#F8FAFC] p-3">
+                  <div className="font-semibold text-[#17212F]">Baseline Strategy</div>
+                  <div className="text-lg font-bold text-[#17212F] mt-1">
                     {(simResult.baseline_strategy.mean_win_prob * 100).toFixed(1)}%
                   </div>
-                  <div className="text-slate-400">
+                  <div className="text-[#64748B]">
                     95% sampling CI: [{(simResult.baseline_strategy.sampling_ci_95[0] * 100).toFixed(1)}%,{" "}
                     {(simResult.baseline_strategy.sampling_ci_95[1] * 100).toFixed(1)}%]
                   </div>
                 </div>
-                <div className="rounded-xl border border-sky-500/30 bg-sky-500/10 p-3">
-                  <div className="font-semibold text-sky-200">
+                <div className="rounded-xl border border-[#C6E2DC] bg-[#EAF2F0] p-3">
+                  <div className="font-semibold text-[#115E59]">
                     Alternative Strategy (Δ {(simResult.expected_delta_win_prob * 100).toFixed(2)} pp)
                   </div>
-                  <div className="text-lg font-bold text-sky-300 mt-1">
+                  <div className="text-lg font-bold text-[#0F766E] mt-1">
                     {(simResult.alternative_strategy.mean_win_prob * 100).toFixed(1)}%
                   </div>
-                  <div className="text-slate-300">
+                  <div className="text-[#475569]">
                     95% sampling CI: [{(simResult.alternative_strategy.sampling_ci_95[0] * 100).toFixed(1)}%,{" "}
                     {(simResult.alternative_strategy.sampling_ci_95[1] * 100).toFixed(1)}%]
                   </div>
@@ -444,9 +444,9 @@ export default function StrategyCentrePage() {
           </div>
 
           {decisions?.candidates && (
-            <div className="rounded-2xl border border-slate-800/80 bg-navy-900/70 overflow-x-auto">
+            <div className="rounded-xl border border-[#E3E8EF] bg-white overflow-x-auto">
               <table className="w-full text-xs text-left">
-                <thead className="border-b border-slate-800 text-slate-400">
+                <thead className="border-b border-[#E3E8EF] text-[#64748B]">
                   <tr>
                     <th className="p-3">Candidate Decision</th>
                     <th className="p-3">Category</th>
@@ -455,16 +455,16 @@ export default function StrategyCentrePage() {
                     <th className="p-3">Confidence</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-slate-800/60">
+                <tbody className="divide-y divide-[#E8EDF2]">
                   {decisions.candidates.map((c: any) => (
                     <tr key={c.candidate}>
-                      <td className="p-3 text-white font-medium">{c.candidate}</td>
-                      <td className="p-3 text-slate-400">{c.category}</td>
-                      <td className="p-3 text-slate-300">{c.assumed_next_2_overs}</td>
-                      <td className={`p-3 font-semibold ${c.delta_win_prob >= 0 ? "text-emerald-300" : "text-rose-300"}`}>
+                      <td className="p-3 text-[#17212F] font-medium">{c.candidate}</td>
+                      <td className="p-3 text-[#64748B]">{c.category}</td>
+                      <td className="p-3 text-[#475569]">{c.assumed_next_2_overs}</td>
+                      <td className={`p-3 font-semibold ${c.delta_win_prob >= 0 ? "text-[#15803D]" : "text-[#B91C1C]"}`}>
                         {(c.delta_win_prob * 100).toFixed(2)} pp
                       </td>
-                      <td className="p-3 text-amber-300">{c.confidence}</td>
+                      <td className="p-3 text-[#B45309]">{c.confidence}</td>
                     </tr>
                   ))}
                 </tbody>

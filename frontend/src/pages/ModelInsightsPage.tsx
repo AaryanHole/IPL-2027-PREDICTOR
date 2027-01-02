@@ -33,20 +33,20 @@ export default function ModelInsightsPage() {
   return (
     <div className="space-y-6">
       <div className="panel">
-        <h2 className="text-lg font-semibold text-white">Model Comparison — Expanding-Window CV vs Locked 2026 Holdout</h2>
-        <p className="mb-4 text-xs text-slate-400">
-          Selected model: <code className="text-sky-400">{String(perf.selected_model)}</code> (chosen strictly by lowest 2022–2025 OOF Log Loss, zero peeking at 2026).
+        <h2 className="text-lg font-semibold text-[#17212F]">Model Comparison — Expanding-Window CV vs Locked 2026 Holdout</h2>
+        <p className="mb-4 text-xs text-[#64748B]">
+          Selected model: <code className="text-[#0F766E]">{String(perf.selected_model)}</code> (chosen strictly by lowest 2022–2025 OOF Log Loss, zero peeking at 2026).
         </p>
         <div className="h-72">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={chartData}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-              <XAxis dataKey="model" stroke="#cbd5e1" />
-              <YAxis domain={[0.68, 0.72]} stroke="#94a3b8" />
-              <Tooltip contentStyle={{ background: "#0f172a", border: "1px solid #334155", borderRadius: 12 }} />
+              <CartesianGrid strokeDasharray="3 3" stroke="#E8EDF2" />
+              <XAxis dataKey="model" stroke="#475569" />
+              <YAxis domain={[0.68, 0.72]} stroke="#64748B" />
+              <Tooltip contentStyle={{ background: "#FFFFFF", border: "1px solid #E3E8EF", color: "#17212F", boxShadow: "0 4px 12px rgba(23,33,47,0.08)", borderRadius: 12 }} />
               <Legend wrapperStyle={{ fontSize: 12 }} />
-              <Bar dataKey="OOF 2022–25 LogLoss" fill="#38bdf8" radius={[4, 4, 0, 0]} />
-              <Bar dataKey="Holdout 2026 LogLoss" fill="#f59e0b" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="OOF 2022–25 LogLoss" fill="#0F766E" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="Holdout 2026 LogLoss" fill="#D97706" radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -57,9 +57,9 @@ export default function ModelInsightsPage() {
       </div>
 
       <div className="panel overflow-x-auto">
-        <h3 className="text-sm font-semibold text-white mb-3">Verified Phase 3 Metrics Table</h3>
+        <h3 className="text-sm font-semibold text-[#17212F] mb-3">Verified Phase 3 Metrics Table</h3>
         <table className="w-full text-sm">
-          <thead className="text-xs uppercase text-slate-400 border-b border-slate-800">
+          <thead className="text-xs uppercase text-[#64748B] border-b border-[#E3E8EF]">
             <tr>
               <th className="py-2 text-left">Model</th>
               <th className="py-2 text-right">
@@ -78,16 +78,16 @@ export default function ModelInsightsPage() {
               <th className="py-2 text-right">2026 Acc</th>
             </tr>
           </thead>
-          <tbody className="divide-y divide-slate-800/60">
+          <tbody className="divide-y divide-[#E8EDF2]">
             {Object.keys(cv).map((name) => (
               <tr key={name}>
-                <td className="py-2 font-medium text-white">{name}</td>
-                <td className="py-2 text-right text-slate-300">{cv[name].aggregate_oof_2022_2025.log_loss.toFixed(5)}</td>
-                <td className="py-2 text-right text-slate-300">{cv[name].aggregate_oof_2022_2025.brier_score.toFixed(5)}</td>
-                <td className="py-2 text-right text-slate-400">{cv[name].aggregate_oof_2022_2025.roc_auc.toFixed(4)}</td>
-                <td className="py-2 text-right font-semibold text-amber-400">{hold[name].uncalibrated.log_loss.toFixed(5)}</td>
-                <td className="py-2 text-right text-sky-400">{hold[name].uncalibrated.roc_auc.toFixed(4)}</td>
-                <td className="py-2 text-right text-slate-300">{(hold[name].uncalibrated.accuracy * 100).toFixed(1)}%</td>
+                <td className="py-2 font-medium text-[#17212F]">{name}</td>
+                <td className="py-2 text-right text-[#475569]">{cv[name].aggregate_oof_2022_2025.log_loss.toFixed(5)}</td>
+                <td className="py-2 text-right text-[#475569]">{cv[name].aggregate_oof_2022_2025.brier_score.toFixed(5)}</td>
+                <td className="py-2 text-right text-[#64748B]">{cv[name].aggregate_oof_2022_2025.roc_auc.toFixed(4)}</td>
+                <td className="py-2 text-right font-semibold text-[#B45309]">{hold[name].uncalibrated.log_loss.toFixed(5)}</td>
+                <td className="py-2 text-right text-[#0F766E]">{hold[name].uncalibrated.roc_auc.toFixed(4)}</td>
+                <td className="py-2 text-right text-[#475569]">{(hold[name].uncalibrated.accuracy * 100).toFixed(1)}%</td>
               </tr>
             ))}
           </tbody>
@@ -95,9 +95,9 @@ export default function ModelInsightsPage() {
       </div>
 
       <div className="panel space-y-2">
-        <h3 className="text-sm font-semibold text-white">Scientific Honesty & Limitations</h3>
-        <p className="text-xs text-sky-300">{lims.predictive_signal_note}</p>
-        <ul className="list-disc pl-5 space-y-1 text-xs text-slate-400">
+        <h3 className="text-sm font-semibold text-[#17212F]">Scientific Honesty & Limitations</h3>
+        <p className="text-xs text-[#0F766E]">{lims.predictive_signal_note}</p>
+        <ul className="list-disc pl-5 space-y-1 text-xs text-[#64748B]">
           {lims.limitations.map((l) => <li key={l}>{l}</li>)}
         </ul>
       </div>

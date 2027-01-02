@@ -57,21 +57,21 @@ export default function PlayersPage() {
       <div className="panel space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h2 className="text-lg font-semibold text-white">Player Intelligence Engine</h2>
-            <p className="text-xs text-slate-400">Shrinkage-adjusted historical IPL ratings (2008–2026). Showing {players.length} of {total} players.</p>
+            <h2 className="text-lg font-semibold text-[#17212F]">Player Intelligence Engine</h2>
+            <p className="text-xs text-[#64748B]">Shrinkage-adjusted historical IPL ratings (2008–2026). Showing {players.length} of {total} players.</p>
           </div>
           <div className="flex flex-wrap gap-2">
             <input
               placeholder="Search player..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              className="rounded-xl border border-slate-700 bg-navy-800 px-3 py-1.5 text-xs text-white"
+              className="rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] px-3 py-1.5 text-xs text-[#17212F]"
             />
-            <select value={teamFilter} onChange={(e) => setTeamFilter(e.target.value)} className="rounded-xl border border-slate-700 bg-navy-800 px-2.5 py-1.5 text-xs text-white">
+            <select value={teamFilter} onChange={(e) => setTeamFilter(e.target.value)} className="rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] px-2.5 py-1.5 text-xs text-[#17212F]">
               <option value="">All 2027 Teams</option>
               {["CSK", "DC", "GT", "KKR", "LSG", "MI", "PBKS", "RCB", "RR", "SRH"].map((t) => <option key={t} value={t}>{t}</option>)}
             </select>
-            <select value={roleFilter} onChange={(e) => setRoleFilter(e.target.value)} className="rounded-xl border border-slate-700 bg-navy-800 px-2.5 py-1.5 text-xs text-white">
+            <select value={roleFilter} onChange={(e) => setRoleFilter(e.target.value)} className="rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] px-2.5 py-1.5 text-xs text-[#17212F]">
               <option value="">All Roles</option>
               <option value="batter">Batter</option>
               <option value="bowler">Bowler</option>
@@ -86,7 +86,7 @@ export default function PlayersPage() {
         ) : (
           <div className="max-h-96 overflow-y-auto">
             <table className="w-full text-xs">
-              <thead className="sticky top-0 bg-navy-900 text-slate-400 border-b border-slate-800">
+              <thead className="sticky top-0 bg-white text-[#64748B] border-b border-[#E3E8EF]">
                 <tr>
                   <th className="py-2 text-left">Player</th>
                   <th className="py-2 text-left">2027 Team</th>
@@ -98,17 +98,17 @@ export default function PlayersPage() {
                   <th className="py-2 text-right">SR / Econ</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-800/50">
+              <tbody className="divide-y divide-[#E8EDF2]">
                 {players.map((p) => (
-                  <tr key={p.player_id} className="hover:bg-slate-800/40">
-                    <td className="py-2 font-medium text-white">{p.display_name || p.player_name}</td>
-                    <td className="py-2 text-sky-400">{p.team_2027 || "—"}</td>
-                    <td className="py-2 text-slate-400">{p.role.replace("_", " ")}</td>
-                    <td className="py-2 text-right text-slate-300">{p.ipl_matches_prior}</td>
-                    <td className="py-2 text-right font-semibold text-emerald-400">{p.overall_rating?.toFixed(1) ?? "—"}</td>
-                    <td className="py-2 text-right text-slate-300">{p.batting_rating?.toFixed(1) ?? "—"}</td>
-                    <td className="py-2 text-right text-slate-300">{p.bowling_rating?.toFixed(1) ?? "—"}</td>
-                    <td className="py-2 text-right text-slate-400">
+                  <tr key={p.player_id} className="hover:bg-[#F3F5F7]">
+                    <td className="py-2 font-medium text-[#17212F]">{p.display_name || p.player_name}</td>
+                    <td className="py-2 text-[#0F766E]">{p.team_2027 || "—"}</td>
+                    <td className="py-2 text-[#64748B]">{p.role.replace("_", " ")}</td>
+                    <td className="py-2 text-right text-[#475569]">{p.ipl_matches_prior}</td>
+                    <td className="py-2 text-right font-semibold text-[#15803D]">{p.overall_rating?.toFixed(1) ?? "—"}</td>
+                    <td className="py-2 text-right text-[#475569]">{p.batting_rating?.toFixed(1) ?? "—"}</td>
+                    <td className="py-2 text-right text-[#475569]">{p.bowling_rating?.toFixed(1) ?? "—"}</td>
+                    <td className="py-2 text-right text-[#64748B]">
                       {p.bat_sr ? `${p.bat_sr.toFixed(1)}` : "—"} / {p.bowl_econ ? `${p.bowl_econ.toFixed(2)}` : "—"}
                     </td>
                   </tr>
@@ -122,23 +122,23 @@ export default function PlayersPage() {
       {cmp && (
         <div className="panel space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="text-sm font-semibold text-white">Head-to-Head Player Comparison</h3>
+            <h3 className="text-sm font-semibold text-[#17212F]">Head-to-Head Player Comparison</h3>
             <div className="flex items-center gap-2 text-xs">
-              <select value={p1} onChange={(e) => setP1(e.target.value)} className="rounded-lg border border-slate-700 bg-navy-800 px-2.5 py-1 text-white">
+              <select value={p1} onChange={(e) => setP1(e.target.value)} className="rounded-lg border border-[#CBD5E1] bg-[#F8FAFC] px-2.5 py-1 text-[#17212F]">
                 {players.slice(0, 40).map((p) => <option key={p.player_id} value={p.player_id}>{p.display_name || p.player_name}</option>)}
               </select>
               <span className="text-slate-500">vs</span>
-              <select value={p2} onChange={(e) => setP2(e.target.value)} className="rounded-lg border border-slate-700 bg-navy-800 px-2.5 py-1 text-white">
+              <select value={p2} onChange={(e) => setP2(e.target.value)} className="rounded-lg border border-[#CBD5E1] bg-[#F8FAFC] px-2.5 py-1 text-[#17212F]">
                 {players.slice(0, 40).map((p) => <option key={p.player_id} value={p.player_id}>{p.display_name || p.player_name}</option>)}
               </select>
             </div>
           </div>
           <div className="grid grid-cols-1 gap-4 md:grid-cols-2 text-xs">
             {[cmp.player1, cmp.player2].map((pl) => (
-              <div key={pl.player_id} className="rounded-xl border border-slate-800 bg-navy-950/60 p-4 space-y-1">
-                <div className="text-base font-bold text-white">{pl.player_name}</div>
-                <div className="text-slate-400">Role: {pl.role.replace("_", " ")} · Matches: {pl.ipl_matches_prior}</div>
-                <div>Overall Rating: <strong className="text-sky-400">{pl.overall_rating?.toFixed(1) ?? "—"}</strong></div>
+              <div key={pl.player_id} className="rounded-xl border border-[#E3E8EF] bg-[#F8FAFC] p-4 space-y-1">
+                <div className="text-base font-bold text-[#17212F]">{pl.player_name}</div>
+                <div className="text-[#64748B]">Role: {pl.role.replace("_", " ")} · Matches: {pl.ipl_matches_prior}</div>
+                <div>Overall Rating: <strong className="text-[#0F766E]">{pl.overall_rating?.toFixed(1) ?? "—"}</strong></div>
                 <div>Batting Rating: {pl.batting_rating?.toFixed(1) ?? "—"} (SR: {pl.bat_sr?.toFixed(1) ?? "—"})</div>
                 <div>Bowling Rating: {pl.bowling_rating?.toFixed(1) ?? "—"} (Econ: {pl.bowl_econ?.toFixed(2) ?? "—"})</div>
               </div>

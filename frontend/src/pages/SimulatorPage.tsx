@@ -58,8 +58,8 @@ export default function SimulatorPage() {
     <div className="space-y-6">
       <div className="panel space-y-4">
         <div>
-          <h2 className="text-lg font-semibold text-white">Interactive Monte Carlo Simulator</h2>
-          <p className="text-xs text-slate-400">Runs asynchronously on the FastAPI backend using the verified Phase 4 vectorized NumPy engine (illustrative 70-match schedule).</p>
+          <h2 className="text-lg font-semibold text-[#17212F]">Interactive Monte Carlo Simulator</h2>
+          <p className="text-xs text-[#64748B]">Runs asynchronously on the FastAPI backend using the verified Phase 4 vectorized NumPy engine (illustrative 70-match schedule).</p>
         </div>
 
         <div className="grid grid-cols-1 gap-4 md:grid-cols-4 items-end">
@@ -69,7 +69,7 @@ export default function SimulatorPage() {
               id="sim-scenario"
               value={scenario}
               onChange={(e) => setScenario(e.target.value)}
-              className="w-full rounded-xl border border-slate-700 bg-navy-800 px-3 py-2 text-sm text-white"
+              className="w-full rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] px-3 py-2 text-sm text-[#17212F]"
             >
               {SCENARIOS.map((s) => <option key={s.id} value={s.id}>{s.label}</option>)}
             </select>
@@ -80,7 +80,7 @@ export default function SimulatorPage() {
               id="sim-count"
               value={nSim}
               onChange={(e) => setNSim(parseInt(e.target.value, 10))}
-              className="w-full rounded-xl border border-slate-700 bg-navy-800 px-3 py-2 text-sm text-white"
+              className="w-full rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] px-3 py-2 text-sm text-[#17212F]"
             >
               <option value={5000}>5,000</option>
               <option value={10000}>10,000</option>
@@ -95,7 +95,7 @@ export default function SimulatorPage() {
               type="number"
               value={seed}
               onChange={(e) => setSeed(parseInt(e.target.value || "0", 10))}
-              className="w-full rounded-xl border border-slate-700 bg-navy-800 px-3 py-2 text-sm text-white"
+              className="w-full rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] px-3 py-2 text-sm text-[#17212F]"
             />
           </div>
           <button
@@ -110,9 +110,9 @@ export default function SimulatorPage() {
         </div>
 
         {job && (
-          <div className="text-xs text-slate-400">
-            Job <code className="text-sky-400">{job.job_id}</code> · Status:{" "}
-            <strong className={job.status === "completed" ? "text-emerald-400" : "text-amber-400"}>{job.status}</strong>
+          <div className="text-xs text-[#64748B]">
+            Job <code className="text-[#0F766E]">{job.job_id}</code> · Status:{" "}
+            <strong className={job.status === "completed" ? "text-[#15803D]" : "text-[#B45309]"}>{job.status}</strong>
           </div>
         )}
       </div>
@@ -123,22 +123,22 @@ export default function SimulatorPage() {
       {results && (
         <div className="panel space-y-5">
           <div className="flex flex-wrap justify-between gap-2">
-            <h3 className="text-base font-semibold text-white">Simulation Results ({results.n_simulations.toLocaleString()} runs)</h3>
-            <span className="text-xs text-slate-400">Σ P(Champion) = {results.champ_prob_sum.toFixed(4)}</span>
+            <h3 className="text-base font-semibold text-[#17212F]">Simulation Results ({results.n_simulations.toLocaleString()} runs)</h3>
+            <span className="text-xs text-[#64748B]">Σ P(Champion) = {results.champ_prob_sum.toFixed(4)}</span>
           </div>
           <div className="h-72">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={results.team_results.map((r) => ({ team: r.team, champPct: +(r.champ_prob * 100).toFixed(2) }))}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                <XAxis dataKey="team" stroke="#cbd5e1" />
-                <YAxis stroke="#94a3b8" tickFormatter={(v) => `${v}%`} />
-                <Tooltip contentStyle={{ background: "#0f172a", border: "1px solid #334155", borderRadius: 12 }} />
-                <Bar dataKey="champPct" name="Champ %" fill="#38bdf8" radius={[4, 4, 0, 0]} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#E8EDF2" />
+                <XAxis dataKey="team" stroke="#475569" />
+                <YAxis stroke="#64748B" tickFormatter={(v) => `${v}%`} />
+                <Tooltip contentStyle={{ background: "#FFFFFF", border: "1px solid #E3E8EF", color: "#17212F", boxShadow: "0 4px 12px rgba(23,33,47,0.08)", borderRadius: 12 }} />
+                <Bar dataKey="champPct" name="Champ %" fill="#0F766E" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
           <table className="w-full text-sm">
-            <thead className="text-xs uppercase text-slate-400 border-b border-slate-800">
+            <thead className="text-xs uppercase text-[#64748B] border-b border-[#E3E8EF]">
               <tr>
                 <th className="py-2 text-left">Team</th>
                 <th className="py-2 text-right">Champ %</th>
@@ -148,15 +148,15 @@ export default function SimulatorPage() {
                 <th className="py-2 text-right">Avg Pos</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-800/60">
+            <tbody className="divide-y divide-[#E8EDF2]">
               {results.team_results.map((r) => (
                 <tr key={r.team}>
-                  <td className="py-2 font-semibold text-white">{r.team}</td>
-                  <td className="py-2 text-right text-sky-400">{(r.champ_prob * 100).toFixed(2)}%</td>
-                  <td className="py-2 text-right text-emerald-400">{(r.playoff_prob * 100).toFixed(1)}%</td>
-                  <td className="py-2 text-right text-amber-400">{(r.final_prob * 100).toFixed(1)}%</td>
-                  <td className="py-2 text-right text-slate-300">{r.avg_points.toFixed(2)}</td>
-                  <td className="py-2 text-right text-slate-400">{r.avg_position.toFixed(2)}</td>
+                  <td className="py-2 font-semibold text-[#17212F]">{r.team}</td>
+                  <td className="py-2 text-right text-[#0F766E]">{(r.champ_prob * 100).toFixed(2)}%</td>
+                  <td className="py-2 text-right text-[#15803D]">{(r.playoff_prob * 100).toFixed(1)}%</td>
+                  <td className="py-2 text-right text-[#B45309]">{(r.final_prob * 100).toFixed(1)}%</td>
+                  <td className="py-2 text-right text-[#475569]">{r.avg_points.toFixed(2)}</td>
+                  <td className="py-2 text-right text-[#64748B]">{r.avg_position.toFixed(2)}</td>
                 </tr>
               ))}
             </tbody>

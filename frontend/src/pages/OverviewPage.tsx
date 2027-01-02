@@ -29,8 +29,8 @@ export default function OverviewPage() {
 
   return (
     <div className="space-y-6">
-      <div className="rounded-2xl border border-amber-500/30 bg-amber-950/20 px-4 py-3 text-sm text-amber-200 flex items-start gap-2.5">
-        <AlertCircle className="h-4 w-4 shrink-0 mt-0.5 text-amber-400" />
+      <div className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-[#78350F] flex items-start gap-2.5">
+        <AlertCircle className="h-4 w-4 shrink-0 mt-0.5 text-[#B45309]" />
         <span>
           <strong>Academic Baseline Disclaimer:</strong> {data.disclaimer} Selected model (<code>{data.selected_model}</code>) has modest predictive signal (2026 holdout AUC{" "}
           <strong>{data.selected_model_holdout_2026.roc_auc.toFixed(3)}</strong>).
@@ -41,19 +41,19 @@ export default function OverviewPage() {
         <div className="panel">
           <div className="flex items-center justify-between">
             <span className="kpi-label">Top Baseline Contender</span>
-            <Trophy className="h-4 w-4 text-amber-400" />
+            <Trophy className="h-4 w-4 text-[#B45309]" />
           </div>
           <div className="kpi-value">{topTeam.team}</div>
-          <p className="mt-1 text-xs text-slate-400">{(topTeam.champ_prob * 100).toFixed(2)}% simulated title share</p>
+          <p className="mt-1 text-xs text-[#64748B]">{(topTeam.champ_prob * 100).toFixed(2)}% simulated title share</p>
         </div>
 
         <div className="panel">
           <div className="flex items-center justify-between">
             <span className="kpi-label">Historical Coverage</span>
-            <Calendar className="h-4 w-4 text-sky-400" />
+            <Calendar className="h-4 w-4 text-[#0F766E]" />
           </div>
           <div className="kpi-value">{data.historical_matches.toLocaleString()}</div>
-          <p className="mt-1 text-xs text-slate-400">{data.seasons_covered} seasons ({data.date_range.min.slice(0, 4)}–{data.date_range.max.slice(0, 4)})</p>
+          <p className="mt-1 text-xs text-[#64748B]">{data.seasons_covered} seasons ({data.date_range.min.slice(0, 4)}–{data.date_range.max.slice(0, 4)})</p>
         </div>
 
         <div className="panel">
@@ -61,39 +61,39 @@ export default function OverviewPage() {
             <span className="kpi-label inline-flex items-center">
               2026 Holdout Log Loss <MetricInfoTooltip metricKey="log_loss" />
             </span>
-            <ShieldCheck className="h-4 w-4 text-emerald-400" />
+            <ShieldCheck className="h-4 w-4 text-[#15803D]" />
           </div>
           <div className="kpi-value">{data.selected_model_holdout_2026.log_loss.toFixed(4)}</div>
-          <p className="mt-1 text-xs text-slate-400">Brier {data.selected_model_holdout_2026.brier_score.toFixed(4)} · Coin flip 0.6931</p>
+          <p className="mt-1 text-xs text-[#64748B]">Brier {data.selected_model_holdout_2026.brier_score.toFixed(4)} · Coin flip 0.6931</p>
         </div>
 
         <div className="panel">
           <div className="flex items-center justify-between">
             <span className="kpi-label">Latest Simulation Runs</span>
-            <BarChart3 className="h-4 w-4 text-violet-400" />
+            <BarChart3 className="h-4 w-4 text-[#2563EB]" />
           </div>
           <div className="kpi-value">{data.latest_simulation.n_simulations.toLocaleString()}</div>
-          <p className="mt-1 text-xs text-slate-400">Illustrative 70-match schedule · seed {data.latest_simulation.seed}</p>
+          <p className="mt-1 text-xs text-[#64748B]">Illustrative 70-match schedule · seed {data.latest_simulation.seed}</p>
         </div>
       </div>
 
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
         <div className="panel">
-          <h2 className="text-base font-semibold text-white">Championship Probability Leaderboard (%)</h2>
-          <p className="mb-4 text-xs text-slate-400">Scenario A — Historical Elo Baseline (α = 0.25 inter-season regression)</p>
+          <h2 className="text-base font-semibold text-[#17212F]">Championship Probability Leaderboard (%)</h2>
+          <p className="mb-4 text-xs text-[#64748B]">Scenario A — Historical Elo Baseline (α = 0.25 inter-season regression)</p>
           <div className="h-80">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={champChart} layout="vertical" margin={{ left: 8, right: 20 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                <XAxis type="number" stroke="#94a3b8" tickFormatter={(v) => `${v}%`} />
-                <YAxis type="category" dataKey="team" stroke="#cbd5e1" width={52} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#E8EDF2" />
+                <XAxis type="number" stroke="#64748B" tickFormatter={(v) => `${v}%`} />
+                <YAxis type="category" dataKey="team" stroke="#475569" width={52} />
                 <Tooltip
-                  contentStyle={{ background: "#0f172a", border: "1px solid #334155", borderRadius: 12 }}
+                  contentStyle={{ background: "#FFFFFF", border: "1px solid #E3E8EF", color: "#17212F", boxShadow: "0 4px 12px rgba(23,33,47,0.08)", borderRadius: 12 }}
                   formatter={(value: number) => [`${value}%`, "Title Prob"]}
                 />
                 <Bar dataKey="champPct" radius={[0, 6, 6, 0]}>
                   {champChart.map((entry, idx) => (
-                    <Cell key={entry.team} fill={idx === 0 ? "#38bdf8" : idx < 3 ? "#6366f1" : "#334155"} />
+                    <Cell key={entry.team} fill={idx === 0 ? "#0F766E" : idx < 3 ? "#2563EB" : "#94A3B8"} />
                   ))}
                 </Bar>
               </BarChart>
@@ -106,17 +106,17 @@ export default function OverviewPage() {
         </div>
 
         <div className="panel">
-          <h2 className="text-base font-semibold text-white">Playoff & Final Appearance Probabilities (%)</h2>
-          <p className="mb-4 text-xs text-slate-400">Simulated top-4 qualification and final appearances (n = {data.latest_simulation.n_simulations.toLocaleString()})</p>
+          <h2 className="text-base font-semibold text-[#17212F]">Playoff & Final Appearance Probabilities (%)</h2>
+          <p className="mb-4 text-xs text-[#64748B]">Simulated top-4 qualification and final appearances (n = {data.latest_simulation.n_simulations.toLocaleString()})</p>
           <div className="h-80">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={champChart} margin={{ bottom: 8 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                <XAxis dataKey="team" stroke="#cbd5e1" />
-                <YAxis stroke="#94a3b8" tickFormatter={(v) => `${v}%`} />
-                <Tooltip contentStyle={{ background: "#0f172a", border: "1px solid #334155", borderRadius: 12 }} />
-                <Bar dataKey="playoffPct" name="Playoff %" fill="#10b981" radius={[4, 4, 0, 0]} />
-                <Bar dataKey="finalPct" name="Final %" fill="#f59e0b" radius={[4, 4, 0, 0]} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#E8EDF2" />
+                <XAxis dataKey="team" stroke="#475569" />
+                <YAxis stroke="#64748B" tickFormatter={(v) => `${v}%`} />
+                <Tooltip contentStyle={{ background: "#FFFFFF", border: "1px solid #E3E8EF", color: "#17212F", boxShadow: "0 4px 12px rgba(23,33,47,0.08)", borderRadius: 12 }} />
+                <Bar dataKey="playoffPct" name="Playoff %" fill="#0F766E" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="finalPct" name="Final %" fill="#D97706" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -132,10 +132,10 @@ export default function OverviewPage() {
       </MethodologyPanel>
 
       <div className="panel">
-        <h2 className="text-base font-semibold text-white mb-3">Simulated Standings Summary (Scenario A)</h2>
+        <h2 className="text-base font-semibold text-[#17212F] mb-3">Simulated Standings Summary (Scenario A)</h2>
         <div className="overflow-x-auto">
           <table className="w-full text-sm text-left">
-            <thead className="text-xs uppercase text-slate-400 border-b border-slate-800">
+            <thead className="text-xs uppercase text-[#64748B] border-b border-[#E3E8EF]">
               <tr>
                 <th className="py-2 pr-4">Team</th>
                 <th className="py-2 px-3 text-right">Regressed Elo</th>
@@ -146,18 +146,18 @@ export default function OverviewPage() {
                 <th className="py-2 pl-3 text-right">Avg Pts</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-slate-800/60">
+            <tbody className="divide-y divide-[#E8EDF2]">
               {results.map((r) => (
-                <tr key={r.team} className="hover:bg-slate-800/40">
-                  <td className="py-2.5 pr-4 font-semibold text-white">{r.team}</td>
-                  <td className="py-2.5 px-3 text-right text-slate-300">{r.elo_input.toFixed(1)}</td>
-                  <td className="py-2.5 px-3 text-right font-semibold text-sky-400">{(r.champ_prob * 100).toFixed(2)}%</td>
-                  <td className="py-2.5 px-3 text-right text-xs text-slate-400">
+                <tr key={r.team} className="hover:bg-[#F3F5F7]">
+                  <td className="py-2.5 pr-4 font-semibold text-[#17212F]">{r.team}</td>
+                  <td className="py-2.5 px-3 text-right text-[#475569]">{r.elo_input.toFixed(1)}</td>
+                  <td className="py-2.5 px-3 text-right font-semibold text-[#0F766E]">{(r.champ_prob * 100).toFixed(2)}%</td>
+                  <td className="py-2.5 px-3 text-right text-xs text-[#64748B]">
                     [{(r.champ_ci95_low * 100).toFixed(2)}–{(r.champ_ci95_high * 100).toFixed(2)}%]
                   </td>
-                  <td className="py-2.5 px-3 text-right text-emerald-400">{(r.playoff_prob * 100).toFixed(1)}%</td>
-                  <td className="py-2.5 px-3 text-right text-amber-400">{(r.final_prob * 100).toFixed(1)}%</td>
-                  <td className="py-2.5 pl-3 text-right text-slate-300">{r.avg_points.toFixed(2)}</td>
+                  <td className="py-2.5 px-3 text-right text-[#15803D]">{(r.playoff_prob * 100).toFixed(1)}%</td>
+                  <td className="py-2.5 px-3 text-right text-[#B45309]">{(r.final_prob * 100).toFixed(1)}%</td>
+                  <td className="py-2.5 pl-3 text-right text-[#475569]">{r.avg_points.toFixed(2)}</td>
                 </tr>
               ))}
             </tbody>
@@ -166,8 +166,8 @@ export default function OverviewPage() {
       </div>
 
       <div className="panel">
-        <h3 className="text-sm font-semibold text-slate-200 mb-2">Known Modeling Limitations</h3>
-        <ul className="list-disc pl-5 space-y-1 text-xs text-slate-400">
+        <h3 className="text-sm font-semibold text-[#17212F] mb-2">Known Modeling Limitations</h3>
+        <ul className="list-disc pl-5 space-y-1 text-xs text-[#64748B]">
           {data.limitations.map((lim) => (
             <li key={lim}>{lim}</li>
           ))}

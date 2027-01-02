@@ -15,16 +15,16 @@ export function PageHeader({
   actions?: ReactNode;
 }) {
   return (
-    <header className="mb-6 flex flex-col gap-3 border-b border-slate-800/80 pb-4 sm:flex-row sm:items-end sm:justify-between">
+    <header className="mb-6 flex flex-col gap-3 border-b border-[#E3E8EF] pb-4 sm:flex-row sm:items-end sm:justify-between">
       <div>
-        <div className="flex items-center gap-2 text-[11px] font-medium text-slate-400">
+        <div className="flex flex-wrap items-center gap-2 text-[11px] font-medium text-[#64748B]">
           <span>{group}</span>
-          <span aria-hidden="true">/</span>
-          <span className="text-slate-200">{title}</span>
+          <span aria-hidden="true" className="text-[#94A3B8]">/</span>
+          <span className="text-[#17212F]">{title}</span>
           {sourceMode && <DataSourceLabel mode={sourceMode} />}
         </div>
-        <h2 className="mt-1 text-xl font-semibold tracking-tight text-white">{title}</h2>
-        <p className="mt-0.5 text-xs text-slate-400">{description}</p>
+        <h2 className="mt-1 text-xl font-semibold tracking-tight text-[#17212F]">{title}</h2>
+        <p className="mt-0.5 text-xs text-[#64748B]">{description}</p>
       </div>
       {actions && <div className="flex items-center gap-2">{actions}</div>}
     </header>

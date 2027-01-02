@@ -28,23 +28,23 @@ export default function ScenarioAnalysisPage() {
   return (
     <div className="space-y-6">
       <div className="panel">
-        <h2 className="text-lg font-semibold text-white">Scenario & Sensitivity Analysis (A–F)</h2>
-        <p className="mb-4 text-xs text-slate-400">
+        <h2 className="text-lg font-semibold text-[#17212F]">Scenario & Sensitivity Analysis (A–F)</h2>
+        <p className="mb-4 text-xs text-[#64748B]">
           Compares Phase 4 championship probabilities across model, noise, variance, and regression assumptions. Spread reflects real-world model uncertainty, not sampling error.
         </p>
         <div className="h-96">
           <ResponsiveContainer width="100%" height="100%">
             <BarChart data={chartData}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-              <XAxis dataKey="team" stroke="#cbd5e1" />
-              <YAxis stroke="#94a3b8" tickFormatter={(v) => `${v}%`} />
-              <Tooltip contentStyle={{ background: "#0f172a", border: "1px solid #334155", borderRadius: 12 }} />
+              <CartesianGrid strokeDasharray="3 3" stroke="#E8EDF2" />
+              <XAxis dataKey="team" stroke="#475569" />
+              <YAxis stroke="#64748B" tickFormatter={(v) => `${v}%`} />
+              <Tooltip contentStyle={{ background: "#FFFFFF", border: "1px solid #E3E8EF", color: "#17212F", boxShadow: "0 4px 12px rgba(23,33,47,0.08)", borderRadius: 12 }} />
               <Legend wrapperStyle={{ fontSize: 12 }} />
-              <Bar dataKey="A: Base" fill="#38bdf8" />
-              <Bar dataKey="B: Noise=50" fill="#6366f1" />
-              <Bar dataKey="C: Var=0.6" fill="#10b981" />
+              <Bar dataKey="A: Base" fill="#0F766E" />
+              <Bar dataKey="B: Noise=50" fill="#2563EB" />
+              <Bar dataKey="C: Var=0.6" fill="#0F766E" />
               <Bar dataKey="D: Neutral" fill="#64748b" />
-              <Bar dataKey="E: NoReg" fill="#f59e0b" />
+              <Bar dataKey="E: NoReg" fill="#D97706" />
               <Bar dataKey="F: StdLog" fill="#ef4444" />
             </BarChart>
           </ResponsiveContainer>
@@ -54,8 +54,8 @@ export default function ScenarioAnalysisPage() {
       <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
         {Object.entries(data.scenarios).map(([sid, sc]) => (
           <div key={sid} className="panel">
-            <h3 className="text-sm font-semibold text-sky-400">{sc.label}</h3>
-            <p className="mt-1 text-xs text-slate-400">{sc.description}</p>
+            <h3 className="text-sm font-semibold text-[#0F766E]">{sc.label}</h3>
+            <p className="mt-1 text-xs text-[#64748B]">{sc.description}</p>
             <p className="mt-2 text-[11px] text-slate-500">Simulations: {sc.n_simulations.toLocaleString()}</p>
           </div>
         ))}
