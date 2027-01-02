@@ -121,6 +121,28 @@ export const METRIC_EXPLANATIONS: Record<string, MetricDefinition> = {
     sampleNote: "Displays Monte Carlo sampling range separately from execution risk.",
     limitation: "Hypothetical scenarios are exploratory estimates, not guaranteed causal outcomes.",
   },
+  roc_auc: {
+    key: "roc_auc",
+    label: "Ranking Accuracy (ROC-AUC)",
+    technicalTerm: "Area Under the ROC Curve",
+    measures: "How often a model assigns a higher win probability to the actual winner than to the actual loser.",
+    calculation: "0.50 means random coin-flip ranking; 1.00 means perfect ranking across all pairs of wins and losses.",
+    interpretation: "Higher is better. In T20 cricket, pre-match AUC ~0.52–0.56 is modest; live in-match AUC ~0.80 is strong.",
+    betterDirection: "higher",
+    sampleNote: "Always evaluated on future held-out seasons to avoid overfitting.",
+    limitation: "Does not measure probability calibration — always read alongside Log Loss and Brier Score.",
+  },
+  monte_carlo: {
+    key: "monte_carlo",
+    label: "Repeated Tournament Simulation",
+    technicalTerm: "Monte Carlo Simulation",
+    measures: "Estimates championship, final, and playoff chances by playing out thousands of possible random seasons.",
+    calculation: "Each run simulates every league match using team probabilities, computes standings, and resolves the 4-team playoffs.",
+    interpretation: "A 14% title chance means the team lifted the trophy in roughly 7,000 out of 50,000 simulated seasons.",
+    betterDirection: "context",
+    sampleNote: "Uses fixed random seeds (e.g., seed 42) so every run is 100% reproducible.",
+    limitation: "Outputs depend heavily on the accuracy of underlying match probabilities and schedule assumptions.",
+  },
 };
 
 export const METRIC_LIST: MetricDefinition[] = Object.values(METRIC_EXPLANATIONS);

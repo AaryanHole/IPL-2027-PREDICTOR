@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
 import {
-  Activity,
   ChevronLeft,
   ChevronRight,
   Pause,
@@ -218,22 +217,14 @@ export default function MatchIntelligencePage() {
   };
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
-        <div>
-          <h2 className="text-2xl font-bold tracking-tight text-[#17212F] flex items-center gap-2">
-            <Activity className="h-6 w-6 text-[#0F766E]" />
-            Match Intelligence & Replay
-          </h2>
-          <p className="text-sm text-[#64748B] mt-0.5">
-            Ball-by-ball state reconstruction, dynamic win probability, partnerships, and momentum analytics.
-          </p>
-        </div>
-        <div className="flex items-center gap-2">
-          <span className="rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-xs font-medium text-[#B45309]">
-            HISTORICAL REPLAY · CRICSHEET (NOT LIVE)
-          </span>
-        </div>
+    <div className="space-y-5">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <span className="text-xs text-[#475569]">
+          Sequential ball-by-ball reconstruction from canonical Cricsheet archives (no external live API active).
+        </span>
+        <span className="rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-xs font-semibold text-[#B45309]">
+          HISTORICAL REPLAY · CRICSHEET (NOT LIVE)
+        </span>
       </div>
 
       {error && (

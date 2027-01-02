@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Compass, Flame, Handshake, ShieldCheck, Target, Zap } from "lucide-react";
+import { Flame, Handshake, ShieldCheck, Target, Zap } from "lucide-react";
 import {
   Bar,
   BarChart,
@@ -103,54 +103,48 @@ export default function StrategyCentrePage() {
     : [];
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
-        <div>
-          <h2 className="text-2xl font-bold tracking-tight text-[#17212F] flex items-center gap-2">
-            <Compass className="h-6 w-6 text-[#0F766E]" />
-            Strategy Centre
-          </h2>
-          <p className="text-sm text-[#64748B] mt-0.5">
-            Shrinkage-backed batting/bowling phase strategy, batter-bowler matchups, partnerships, and tactical what-if Monte Carlo.
-          </p>
-        </div>
-        <select
-          value={team}
-          onChange={(e) => setTeam(e.target.value)}
-          className="rounded-xl border border-[#CBD5E1] bg-white px-3 py-2 text-sm text-[#17212F]"
-        >
-          {TEAMS.map((t) => (
-            <option key={t} value={t}>
-              Franchise: {t}
-            </option>
+    <div className="space-y-5">
+      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div className="flex flex-wrap gap-2">
+          {(
+            [
+              ["batting", "Batting Strategy", Flame],
+              ["bowling", "Bowling Strategy", ShieldCheck],
+              ["matchups", "Player Matchups", Target],
+              ["partnerships", "Partnerships", Handshake],
+              ["simulator", "Tactical Simulator", Zap],
+            ] as [Tab, string, typeof Flame][]
+          ).map(([key, label, Icon]) => (
+            <button
+              key={key}
+              type="button"
+              onClick={() => setTab(key)}
+              className={`flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold transition-colors ${
+                tab === key
+                  ? "bg-[#EAF2F0] text-[#0F766E] border border-[#B8DCD7]"
+                  : "bg-white/70 text-[#475569] border border-slate-300/60 hover:bg-white hover:text-[#17212F]"
+              }`}
+            >
+              <Icon className="h-3.5 w-3.5" aria-hidden="true" />
+              {label}
+            </button>
           ))}
-        </select>
-      </div>
-
-      <div className="flex flex-wrap gap-2">
-        {(
-          [
-            ["batting", "Batting Strategy", Flame],
-            ["bowling", "Bowling Strategy", ShieldCheck],
-            ["matchups", "Player Matchups", Target],
-            ["partnerships", "Partnerships", Handshake],
-            ["simulator", "Tactical Simulator", Zap],
-          ] as [Tab, string, typeof Flame][]
-        ).map(([key, label, Icon]) => (
-          <button
-            key={key}
-            type="button"
-            onClick={() => setTab(key)}
-            className={`flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold transition-colors ${
-              tab === key
-                ? "bg-[#EAF2F0] text-[#0F766E] border border-[#B8DCD7]"
-                : "bg-[#F8FAFC] text-[#64748B] border border-[#E3E8EF] hover:text-[#17212F]"
-            }`}
+        </div>
+        <label className="flex items-center gap-2 text-xs text-[#475569] shrink-0">
+          <span className="font-medium">Franchise:</span>
+          <select
+            aria-label="Select franchise"
+            value={team}
+            onChange={(e) => setTeam(e.target.value)}
+            className="rounded-xl border border-[#CBD5E1] bg-white px-3 py-1.5 text-xs font-semibold text-[#17212F]"
           >
-            <Icon className="h-3.5 w-3.5" />
-            {label}
-          </button>
-        ))}
+            {TEAMS.map((t) => (
+              <option key={t} value={t}>
+                {t}
+              </option>
+            ))}
+          </select>
+        </label>
       </div>
 
       {tab === "batting" && battingData && (

@@ -1,0 +1,17 @@
+{
+  "phase": 17,
+  "theme_preserved": "multi_colour_pastel_light_phase_16",
+  "pytest_results": "91 passed, 1 warning (44.61s)",
+  "vitest_results": "7 passed across 2 files (13.62s)",
+  "vite_build": "exit 0, 2193 modules, entry 181.62 kB (57.50 kB gzip)",
+  "glossary_terms_total": 12,
+  "duplicate_headings_removed": ["StrategyCentrePage", "MatchIntelligencePage"],
+  "responsive_viewports_passed": ["1440x900", "1280x900", "1024x768", "768x1024", "390x844"],
+  "browser_errors": {
+    "console_errors": 0,
+    "page_alerts": 0,
+    "http_errors": 0
+  },
+  "final_screenshot": "final_step_179.png",
+  "backend_api_contracts_changed": false
+}

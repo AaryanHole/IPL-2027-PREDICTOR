@@ -51,9 +51,11 @@ export default function HistoricalBacktestPage() {
           <div className="text-xs text-[#475569]">{pt.total_playoff_team_matches}/{pt.total_possible_playoff_slots} playoff teams matched</div>
         </div>
         <div className="rounded-2xl p-5 pastel-lavender">
-          <div className="kpi-label">Walk-Forward AUC</div>
+          <div className="kpi-label inline-flex items-center">
+            Walk-Forward AUC <MetricInfoTooltip metricKey="roc_auc" />
+          </div>
           <div className="kpi-value">{wf.roc_auc.toFixed(4)}</div>
-          <div className="text-xs text-[#475569]">n = {wf.n_matches} decisive matches (2010–2026)</div>
+          <div className="text-xs text-[#475569]">Higher is better · n = {wf.n_matches} matches</div>
         </div>
         <div className="rounded-2xl p-5 pastel-mint">
           <div className="kpi-label inline-flex items-center">

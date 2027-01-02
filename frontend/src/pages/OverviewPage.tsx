@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { AlertCircle, BarChart3, Calendar, ShieldCheck, Trophy } from "lucide-react";
-import { Bar, BarChart, CartesianGrid, Cell, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { Bar, BarChart, CartesianGrid, Cell, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { api } from "../api/client";
 import type { OverviewResponse } from "../types/api";
 import { ErrorView, LoadingView } from "../components/StateViews";
@@ -64,12 +64,14 @@ export default function OverviewPage() {
             <ShieldCheck className="h-4 w-4 text-[#0D9488]" />
           </div>
           <div className="kpi-value">{data.selected_model_holdout_2026.log_loss.toFixed(4)}</div>
-          <p className="mt-1 text-xs text-[#475569]">Brier {data.selected_model_holdout_2026.brier_score.toFixed(4)} · Coin flip 0.6931</p>
+          <p className="mt-1 text-xs text-[#475569]">Lower is better · Coin flip 0.6931</p>
         </div>
 
         <div className="rounded-2xl p-5 pastel-peach">
           <div className="flex items-center justify-between">
-            <span className="kpi-label">Latest Simulation Runs</span>
+            <span className="kpi-label inline-flex items-center">
+              Latest Simulation Runs <MetricInfoTooltip metricKey="monte_carlo" />
+            </span>
             <BarChart3 className="h-4 w-4 text-[#D97706]" />
           </div>
           <div className="kpi-value">{data.latest_simulation.n_simulations.toLocaleString()}</div>
@@ -115,11 +117,16 @@ export default function OverviewPage() {
                 <XAxis dataKey="team" stroke="#475569" />
                 <YAxis stroke="#64748B" tickFormatter={(v) => `${v}%`} />
                 <Tooltip contentStyle={{ background: "#FFFFFF", border: "1px solid #E3E8EF", color: "#17212F", boxShadow: "0 4px 12px rgba(23,33,47,0.08)", borderRadius: 12 }} />
+                <Legend wrapperStyle={{ fontSize: 11, color: "#475569" }} />
                 <Bar dataKey="playoffPct" name="Playoff %" fill="#0F766E" radius={[4, 4, 0, 0]} />
                 <Bar dataKey="finalPct" name="Final %" fill="#D97706" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
+          <ChartExplanation
+            text="Green bars show top-4 playoff qualification odds; amber bars show final appearance odds across 50,000 simulated tournaments."
+            source="Phase 4 Monte Carlo Engine"
+          />
         </div>
       </div>
 
