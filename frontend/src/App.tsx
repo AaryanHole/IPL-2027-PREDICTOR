@@ -15,6 +15,7 @@ import {
   Microscope,
   PanelLeftClose,
   PanelLeftOpen,
+  Scale,
   Shield,
   ShieldAlert,
   Sparkles,
@@ -46,6 +47,7 @@ const ModelInsightsPage = lazy(() => import("./pages/ModelInsightsPage"));
 const ModelRobustnessPage = lazy(() => import("./pages/ModelRobustnessPage"));
 const DriftIntelligencePage = lazy(() => import("./pages/DriftIntelligencePage"));
 const ExplainabilityPage = lazy(() => import("./pages/ExplainabilityPage"));
+const CalibrationIntelligencePage = lazy(() => import("./pages/CalibrationIntelligencePage"));
 const DataFreshnessPage = lazy(() => import("./pages/DataFreshnessPage"));
 
 type PageKey =
@@ -65,6 +67,7 @@ type PageKey =
   | "robustness"
   | "drift"
   | "explainability"
+  | "calibration"
   | "data";
 
 interface NavItem {
@@ -212,6 +215,13 @@ const NAV_GROUPS: NavGroup[] = [
         sourceMode: "HISTORICAL DATA",
       },
       {
+        key: "calibration",
+        label: "Calibration",
+        description: "Walk-forward probability calibration, reliability diagrams, and governance audit.",
+        icon: Scale,
+        sourceMode: "HISTORICAL DATA",
+      },
+      {
         key: "data",
         label: "Data & Sources",
         description: "Local canonical artifact SHA-256 hashes, squad verification, and source monitoring.",
@@ -255,6 +265,7 @@ export default function App() {
       case "robustness": return <ModelRobustnessPage />;
       case "drift": return <DriftIntelligencePage />;
       case "explainability": return <ExplainabilityPage />;
+      case "calibration": return <CalibrationIntelligencePage />;
       case "data": return <DataFreshnessPage />;
     }
   };

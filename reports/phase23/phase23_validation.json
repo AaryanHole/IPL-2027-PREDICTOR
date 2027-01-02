@@ -1,0 +1,1071 @@
+{
+  "phase": 23,
+  "generated_at": "2027-01-02T13:39:47Z",
+  "seed": 42,
+  "baseline_model": "phase18_damped_elo",
+  "extended_oof_total": 766,
+  "oof_n_matches": 288,
+  "holdout_n_matches": 72,
+  "calibration_train_counts": {
+    "2022": 406,
+    "2023": 480,
+    "2024": 553,
+    "2025": 624,
+    "2026": 694
+  },
+  "learned_temperatures": {
+    "2022": 2.8952,
+    "2023": 5.1336,
+    "2024": 4.894,
+    "2025": 7.9949,
+    "2026": 13.3668
+  },
+  "method_comparison": [
+    {
+      "method": "uncalibrated_baseline",
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.6984,
+        "brier_score": 0.25261,
+        "roc_auc": 0.47003,
+        "accuracy": 0.47222,
+        "ece": 0.00274,
+        "mean_abs_edge": 0.02074,
+        "ece_quantile": 0.0407,
+        "mce_quantile": 0.08783,
+        "calibration_intercept": 0.01832,
+        "calibration_slope": -1.47409,
+        "reliability": 1e-05,
+        "resolution": 0.0,
+        "uncertainty": 0.24999
+      },
+      "locked_holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.69131,
+        "brier_score": 0.24908,
+        "roc_auc": 0.52099,
+        "accuracy": 0.5,
+        "ece": 0.12275,
+        "mean_abs_edge": 0.01714,
+        "ece_quantile": 0.12275,
+        "mce_quantile": 0.15023,
+        "calibration_intercept": -0.50372,
+        "calibration_slope": 0.90151,
+        "reliability": 0.01507,
+        "resolution": 0.0,
+        "uncertainty": 0.23438
+      }
+    },
+    {
+      "method": "platt_scaling",
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.69593,
+        "brier_score": 0.25139,
+        "roc_auc": 0.45845,
+        "accuracy": 0.49653,
+        "ece": 0.02647,
+        "mean_abs_edge": 0.02299,
+        "ece_quantile": 0.06487,
+        "mce_quantile": 0.17645,
+        "calibration_intercept": -0.3693,
+        "calibration_slope": -4.16736,
+        "reliability": 0.0007,
+        "resolution": 0.0,
+        "uncertainty": 0.24999
+      },
+      "locked_holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.68494,
+        "brier_score": 0.2459,
+        "roc_auc": 0.52099,
+        "accuracy": 0.625,
+        "ece": 0.10757,
+        "mean_abs_edge": 0.01743,
+        "ece_quantile": 0.10757,
+        "mce_quantile": 0.14755,
+        "calibration_intercept": -0.50827,
+        "calibration_slope": 0.03707,
+        "reliability": 0.01157,
+        "resolution": 0.0,
+        "uncertainty": 0.23438
+      },
+      "paired_vs_baseline": {
+        "n_matches": 288,
+        "n_boot": 2000,
+        "seed": 42,
+        "delta_log_loss_b_minus_a": -0.00247,
+        "delta_log_loss_ci95": [
+          -0.00993,
+          0.00471
+        ],
+        "delta_brier_b_minus_a": -0.00122,
+        "delta_brier_ci95": [
+          -0.00495,
+          0.00236
+        ],
+        "statistically_significant_95": false,
+        "interpretation": "95% CI includes 0.0 \u2014 difference is NOT statistically distinguishable from chance."
+      },
+      "paired_vs_baseline_holdout_2026": {
+        "n_matches": 72,
+        "n_boot": 2000,
+        "seed": 42,
+        "delta_log_loss_b_minus_a": -0.00637,
+        "delta_log_loss_ci95": [
+          -0.01758,
+          0.00511
+        ],
+        "delta_brier_b_minus_a": -0.00318,
+        "delta_brier_ci95": [
+          -0.00879,
+          0.00255
+        ],
+        "statistically_significant_95": false,
+        "interpretation": "95% CI includes 0.0 \u2014 difference is NOT statistically distinguishable from chance."
+      }
+    },
+    {
+      "method": "temperature_scaling",
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.69426,
+        "brier_score": 0.25056,
+        "roc_auc": 0.47036,
+        "accuracy": 0.47222,
+        "ece": 0.00328,
+        "mean_abs_edge": 0.00464,
+        "ece_quantile": 0.03466,
+        "mce_quantile": 0.07776,
+        "calibration_intercept": 0.01842,
+        "calibration_slope": -5.74571,
+        "reliability": 1e-05,
+        "resolution": 0.0,
+        "uncertainty": 0.24999
+      },
+      "locked_holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.69295,
+        "brier_score": 0.2499,
+        "roc_auc": 0.52099,
+        "accuracy": 0.5,
+        "ece": 0.12483,
+        "mean_abs_edge": 0.00128,
+        "ece_quantile": 0.12483,
+        "mce_quantile": 0.16445,
+        "calibration_intercept": -0.51032,
+        "calibration_slope": 0.80884,
+        "reliability": 0.01558,
+        "resolution": 0.0,
+        "uncertainty": 0.23438
+      },
+      "paired_vs_baseline": {
+        "n_matches": 288,
+        "n_boot": 2000,
+        "seed": 42,
+        "delta_log_loss_b_minus_a": -0.00413,
+        "delta_log_loss_ci95": [
+          -0.00881,
+          0.00039
+        ],
+        "delta_brier_b_minus_a": -0.00205,
+        "delta_brier_ci95": [
+          -0.00438,
+          0.0002
+        ],
+        "statistically_significant_95": false,
+        "interpretation": "95% CI includes 0.0 \u2014 difference is NOT statistically distinguishable from chance."
+      },
+      "paired_vs_baseline_holdout_2026": {
+        "n_matches": 72,
+        "n_boot": 2000,
+        "seed": 42,
+        "delta_log_loss_b_minus_a": 0.00164,
+        "delta_log_loss_ci95": [
+          -0.00741,
+          0.01044
+        ],
+        "delta_brier_b_minus_a": 0.00082,
+        "delta_brier_ci95": [
+          -0.0037,
+          0.00521
+        ],
+        "statistically_significant_95": false,
+        "interpretation": "95% CI includes 0.0 \u2014 difference is NOT statistically distinguishable from chance."
+      }
+    },
+    {
+      "method": "isotonic_regression",
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.6995,
+        "brier_score": 0.25316,
+        "roc_auc": 0.41821,
+        "accuracy": 0.44792,
+        "ece": 0.01888,
+        "mean_abs_edge": 0.01569,
+        "ece_quantile": 0.07472,
+        "mce_quantile": 0.28471,
+        "calibration_intercept": -0.19019,
+        "calibration_slope": -3.32944,
+        "reliability": 0.00036,
+        "resolution": 0.0,
+        "uncertainty": 0.24999
+      },
+      "locked_holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.68638,
+        "brier_score": 0.24662,
+        "roc_auc": 0.53004,
+        "accuracy": 0.625,
+        "ece": 0.11118,
+        "mean_abs_edge": 0.01382,
+        "ece_quantile": 0.11118,
+        "mce_quantile": 0.1558,
+        "calibration_intercept": -0.46331,
+        "calibration_slope": 0.86092,
+        "reliability": 0.01236,
+        "resolution": 0.0,
+        "uncertainty": 0.23438
+      },
+      "paired_vs_baseline": {
+        "n_matches": 288,
+        "n_boot": 2000,
+        "seed": 42,
+        "delta_log_loss_b_minus_a": 0.0011,
+        "delta_log_loss_ci95": [
+          -0.00488,
+          0.007
+        ],
+        "delta_brier_b_minus_a": 0.00055,
+        "delta_brier_ci95": [
+          -0.00244,
+          0.00349
+        ],
+        "statistically_significant_95": false,
+        "interpretation": "95% CI includes 0.0 \u2014 difference is NOT statistically distinguishable from chance."
+      },
+      "paired_vs_baseline_holdout_2026": {
+        "n_matches": 72,
+        "n_boot": 2000,
+        "seed": 42,
+        "delta_log_loss_b_minus_a": -0.00493,
+        "delta_log_loss_ci95": [
+          -0.01336,
+          0.00347
+        ],
+        "delta_brier_b_minus_a": -0.00246,
+        "delta_brier_ci95": [
+          -0.00667,
+          0.00174
+        ],
+        "statistically_significant_95": false,
+        "interpretation": "95% CI includes 0.0 \u2014 difference is NOT statistically distinguishable from chance."
+      }
+    },
+    {
+      "method": "beta_calibration",
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.69579,
+        "brier_score": 0.25132,
+        "roc_auc": 0.46163,
+        "accuracy": 0.49653,
+        "ece": 0.02644,
+        "mean_abs_edge": 0.02297,
+        "ece_quantile": 0.06486,
+        "mce_quantile": 0.15895,
+        "calibration_intercept": -0.36336,
+        "calibration_slope": -4.10291,
+        "reliability": 0.0007,
+        "resolution": 0.0,
+        "uncertainty": 0.24999
+      },
+      "locked_holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.68497,
+        "brier_score": 0.24592,
+        "roc_auc": 0.52099,
+        "accuracy": 0.625,
+        "ece": 0.10761,
+        "mean_abs_edge": 0.01739,
+        "ece_quantile": 0.10761,
+        "mce_quantile": 0.14781,
+        "calibration_intercept": -0.5083,
+        "calibration_slope": 0.03671,
+        "reliability": 0.01158,
+        "resolution": 0.0,
+        "uncertainty": 0.23438
+      },
+      "paired_vs_baseline": {
+        "n_matches": 288,
+        "n_boot": 2000,
+        "seed": 42,
+        "delta_log_loss_b_minus_a": -0.00261,
+        "delta_log_loss_ci95": [
+          -0.01019,
+          0.00467
+        ],
+        "delta_brier_b_minus_a": -0.0013,
+        "delta_brier_ci95": [
+          -0.00508,
+          0.00234
+        ],
+        "statistically_significant_95": false,
+        "interpretation": "95% CI includes 0.0 \u2014 difference is NOT statistically distinguishable from chance."
+      },
+      "paired_vs_baseline_holdout_2026": {
+        "n_matches": 72,
+        "n_boot": 2000,
+        "seed": 42,
+        "delta_log_loss_b_minus_a": -0.00634,
+        "delta_log_loss_ci95": [
+          -0.01759,
+          0.00519
+        ],
+        "delta_brier_b_minus_a": -0.00317,
+        "delta_brier_ci95": [
+          -0.00879,
+          0.00259
+        ],
+        "statistically_significant_95": false,
+        "interpretation": "95% CI includes 0.0 \u2014 difference is NOT statistically distinguishable from chance."
+      }
+    }
+  ],
+  "reliability_bins_2022_2025": {
+    "uncalibrated_baseline": [
+      {
+        "bin": "0.434\u20130.480",
+        "bin_low": 0.4338,
+        "bin_high": 0.4796,
+        "count": 58,
+        "mean_predicted": 0.46453,
+        "observed_rate": 0.5,
+        "abs_gap": 0.03547,
+        "signed_gap": 0.03547,
+        "ci95_low": 0.37538,
+        "ci95_high": 0.62462
+      },
+      {
+        "bin": "0.480\u20130.495",
+        "bin_low": 0.4796,
+        "bin_high": 0.495,
+        "count": 57,
+        "mean_predicted": 0.48672,
+        "observed_rate": 0.52632,
+        "abs_gap": 0.03959,
+        "signed_gap": 0.03959,
+        "ci95_low": 0.39918,
+        "ci95_high": 0.65013
+      },
+      {
+        "bin": "0.495\u20130.508",
+        "bin_low": 0.495,
+        "bin_high": 0.5081,
+        "count": 58,
+        "mean_predicted": 0.50101,
+        "observed_rate": 0.53448,
+        "abs_gap": 0.03347,
+        "signed_gap": 0.03347,
+        "ci95_low": 0.408,
+        "ci95_high": 0.65668
+      },
+      {
+        "bin": "0.508\u20130.523",
+        "bin_low": 0.5081,
+        "bin_high": 0.5229,
+        "count": 57,
+        "mean_predicted": 0.51531,
+        "observed_rate": 0.50877,
+        "abs_gap": 0.00654,
+        "signed_gap": -0.00654,
+        "ci95_low": 0.3826,
+        "ci95_high": 0.63384
+      },
+      {
+        "bin": "0.523\u20130.572",
+        "bin_low": 0.5229,
+        "bin_high": 0.5717,
+        "count": 58,
+        "mean_predicted": 0.53611,
+        "observed_rate": 0.44828,
+        "abs_gap": 0.08783,
+        "signed_gap": -0.08783,
+        "ci95_low": 0.3275,
+        "ci95_high": 0.57548
+      }
+    ],
+    "platt_scaling": [
+      {
+        "bin": "0.450\u20130.469",
+        "bin_low": 0.4501,
+        "bin_high": 0.469,
+        "count": 58,
+        "mean_predicted": 0.46436,
+        "observed_rate": 0.5,
+        "abs_gap": 0.03564,
+        "signed_gap": 0.03564,
+        "ci95_low": 0.37538,
+        "ci95_high": 0.62462
+      },
+      {
+        "bin": "0.469\u20130.475",
+        "bin_low": 0.469,
+        "bin_high": 0.4748,
+        "count": 57,
+        "mean_predicted": 0.47267,
+        "observed_rate": 0.64912,
+        "abs_gap": 0.17645,
+        "signed_gap": 0.17645,
+        "ci95_low": 0.51942,
+        "ci95_high": 0.76
+      },
+      {
+        "bin": "0.475\u20130.481",
+        "bin_low": 0.4748,
+        "bin_high": 0.4811,
+        "count": 58,
+        "mean_predicted": 0.4781,
+        "observed_rate": 0.48276,
+        "abs_gap": 0.00465,
+        "signed_gap": 0.00465,
+        "ci95_low": 0.35928,
+        "ci95_high": 0.60838
+      },
+      {
+        "bin": "0.481\u20130.485",
+        "bin_low": 0.4811,
+        "bin_high": 0.4847,
+        "count": 57,
+        "mean_predicted": 0.48299,
+        "observed_rate": 0.38596,
+        "abs_gap": 0.09702,
+        "signed_gap": -0.09702,
+        "ci95_low": 0.27063,
+        "ci95_high": 0.5157
+      },
+      {
+        "bin": "0.485\u20130.492",
+        "bin_low": 0.4847,
+        "bin_high": 0.4925,
+        "count": 58,
+        "mean_predicted": 0.48694,
+        "observed_rate": 0.5,
+        "abs_gap": 0.01306,
+        "signed_gap": 0.01306,
+        "ci95_low": 0.37538,
+        "ci95_high": 0.62462
+      }
+    ],
+    "temperature_scaling": [
+      {
+        "bin": "0.477\u20130.495",
+        "bin_low": 0.4771,
+        "bin_high": 0.4949,
+        "count": 58,
+        "mean_predicted": 0.49185,
+        "observed_rate": 0.51724,
+        "abs_gap": 0.02539,
+        "signed_gap": 0.02539,
+        "ci95_low": 0.39162,
+        "ci95_high": 0.64072
+      },
+      {
+        "bin": "0.495\u20130.499",
+        "bin_low": 0.4949,
+        "bin_high": 0.499,
+        "count": 57,
+        "mean_predicted": 0.4973,
+        "observed_rate": 0.52632,
+        "abs_gap": 0.02902,
+        "signed_gap": 0.02902,
+        "ci95_low": 0.39918,
+        "ci95_high": 0.65013
+      },
+      {
+        "bin": "0.499\u20130.501",
+        "bin_low": 0.499,
+        "bin_high": 0.5014,
+        "count": 58,
+        "mean_predicted": 0.50015,
+        "observed_rate": 0.5,
+        "abs_gap": 0.00015,
+        "signed_gap": -0.00015,
+        "ci95_low": 0.37538,
+        "ci95_high": 0.62462
+      },
+      {
+        "bin": "0.501\u20130.505",
+        "bin_low": 0.5014,
+        "bin_high": 0.5047,
+        "count": 57,
+        "mean_predicted": 0.50288,
+        "observed_rate": 0.54386,
+        "abs_gap": 0.04098,
+        "signed_gap": 0.04098,
+        "ci95_low": 0.41591,
+        "ci95_high": 0.66627
+      },
+      {
+        "bin": "0.505\u20130.523",
+        "bin_low": 0.5047,
+        "bin_high": 0.5227,
+        "count": 58,
+        "mean_predicted": 0.50879,
+        "observed_rate": 0.43103,
+        "abs_gap": 0.07776,
+        "signed_gap": -0.07776,
+        "ci95_low": 0.31182,
+        "ci95_high": 0.55882
+      }
+    ],
+    "isotonic_regression": [
+      {
+        "bin": "0.420\u20130.460",
+        "bin_low": 0.42,
+        "bin_high": 0.46,
+        "count": 18,
+        "mean_predicted": 0.43751,
+        "observed_rate": 0.72222,
+        "abs_gap": 0.28471,
+        "signed_gap": 0.28471,
+        "ci95_low": 0.49127,
+        "ci95_high": 0.875
+      },
+      {
+        "bin": "0.460\u20130.488",
+        "bin_low": 0.46,
+        "bin_high": 0.4882,
+        "count": 91,
+        "mean_predicted": 0.46893,
+        "observed_rate": 0.56044,
+        "abs_gap": 0.0915,
+        "signed_gap": 0.0915,
+        "ci95_low": 0.45807,
+        "ci95_high": 0.65791
+      },
+      {
+        "bin": "0.488\u20130.500",
+        "bin_low": 0.4882,
+        "bin_high": 0.5,
+        "count": 45,
+        "mean_predicted": 0.48831,
+        "observed_rate": 0.48889,
+        "abs_gap": 0.00058,
+        "signed_gap": 0.00058,
+        "ci95_low": 0.34957,
+        "ci95_high": 0.62996
+      },
+      {
+        "bin": "0.500\u20130.500",
+        "bin_low": 0.5,
+        "bin_high": 0.5,
+        "count": 62,
+        "mean_predicted": 0.5,
+        "observed_rate": 0.48387,
+        "abs_gap": 0.01613,
+        "signed_gap": -0.01613,
+        "ci95_low": 0.3641,
+        "ci95_high": 0.60553
+      },
+      {
+        "bin": "0.500\u20130.506",
+        "bin_low": 0.5,
+        "bin_high": 0.5059,
+        "count": 72,
+        "mean_predicted": 0.50057,
+        "observed_rate": 0.40278,
+        "abs_gap": 0.09779,
+        "signed_gap": -0.09779,
+        "ci95_low": 0.29721,
+        "ci95_high": 0.51819
+      }
+    ],
+    "beta_calibration": [
+      {
+        "bin": "0.453\u20130.469",
+        "bin_low": 0.4528,
+        "bin_high": 0.4692,
+        "count": 58,
+        "mean_predicted": 0.46523,
+        "observed_rate": 0.5,
+        "abs_gap": 0.03477,
+        "signed_gap": 0.03477,
+        "ci95_low": 0.37538,
+        "ci95_high": 0.62462
+      },
+      {
+        "bin": "0.469\u20130.475",
+        "bin_low": 0.4692,
+        "bin_high": 0.4747,
+        "count": 57,
+        "mean_predicted": 0.47263,
+        "observed_rate": 0.63158,
+        "abs_gap": 0.15895,
+        "signed_gap": 0.15895,
+        "ci95_low": 0.50178,
+        "ci95_high": 0.74476
+      },
+      {
+        "bin": "0.475\u20130.481",
+        "bin_low": 0.4747,
+        "bin_high": 0.4812,
+        "count": 58,
+        "mean_predicted": 0.47787,
+        "observed_rate": 0.48276,
+        "abs_gap": 0.00489,
+        "signed_gap": 0.00489,
+        "ci95_low": 0.35928,
+        "ci95_high": 0.60838
+      },
+      {
+        "bin": "0.481\u20130.485",
+        "bin_low": 0.4812,
+        "bin_high": 0.4846,
+        "count": 57,
+        "mean_predicted": 0.48302,
+        "observed_rate": 0.38596,
+        "abs_gap": 0.09705,
+        "signed_gap": -0.09705,
+        "ci95_low": 0.27063,
+        "ci95_high": 0.5157
+      },
+      {
+        "bin": "0.485\u20130.491",
+        "bin_low": 0.4846,
+        "bin_high": 0.4911,
+        "count": 58,
+        "mean_predicted": 0.48643,
+        "observed_rate": 0.51724,
+        "abs_gap": 0.03081,
+        "signed_gap": 0.03081,
+        "ci95_low": 0.39162,
+        "ci95_high": 0.64072
+      }
+    ]
+  },
+  "season_calibration": [
+    {
+      "season": 2022,
+      "is_holdout": false,
+      "mean_predicted": 0.50191,
+      "observed_rate": 0.5,
+      "bias": -0.00191,
+      "n_matches": 74,
+      "log_loss": 0.70289,
+      "brier_score": 0.25485,
+      "roc_auc": 0.42001,
+      "accuracy": 0.45946,
+      "ece": 0.00191,
+      "mean_abs_edge": 0.02144,
+      "ece_quantile": 0.08893,
+      "mce_quantile": 0.20573,
+      "calibration_intercept": 0.02315,
+      "calibration_slope": -3.06854,
+      "reliability": 0.0,
+      "resolution": 0.0,
+      "uncertainty": 0.25
+    },
+    {
+      "season": 2023,
+      "is_holdout": false,
+      "mean_predicted": 0.4983,
+      "observed_rate": 0.54795,
+      "bias": 0.04964,
+      "n_matches": 73,
+      "log_loss": 0.6934,
+      "brier_score": 0.25013,
+      "roc_auc": 0.49167,
+      "accuracy": 0.49315,
+      "ece": 0.04964,
+      "mean_abs_edge": 0.02131,
+      "ece_quantile": 0.15614,
+      "mce_quantile": 0.23149,
+      "calibration_intercept": 0.19603,
+      "calibration_slope": 0.51,
+      "reliability": 0.00246,
+      "resolution": 0.0,
+      "uncertainty": 0.2477
+    },
+    {
+      "season": 2024,
+      "is_holdout": false,
+      "mean_predicted": 0.5012,
+      "observed_rate": 0.49296,
+      "bias": -0.00825,
+      "n_matches": 71,
+      "log_loss": 0.69967,
+      "brier_score": 0.25324,
+      "roc_auc": 0.46746,
+      "accuracy": 0.46479,
+      "ece": 0.00825,
+      "mean_abs_edge": 0.02291,
+      "ece_quantile": 0.09118,
+      "mce_quantile": 0.1386,
+      "calibration_intercept": -0.021,
+      "calibration_slope": -1.52688,
+      "reliability": 7e-05,
+      "resolution": 0.0,
+      "uncertainty": 0.24995
+    },
+    {
+      "season": 2025,
+      "is_holdout": false,
+      "mean_predicted": 0.50155,
+      "observed_rate": 0.47143,
+      "bias": -0.03012,
+      "n_matches": 70,
+      "log_loss": 0.69757,
+      "brier_score": 0.2522,
+      "roc_auc": 0.48976,
+      "accuracy": 0.47143,
+      "ece": 0.03012,
+      "mean_abs_edge": 0.0172,
+      "ece_quantile": 0.05784,
+      "mce_quantile": 0.08428,
+      "calibration_intercept": -0.10513,
+      "calibration_slope": -1.61676,
+      "reliability": 0.00091,
+      "resolution": 0.0,
+      "uncertainty": 0.24918
+    },
+    {
+      "season": 2026,
+      "is_holdout": true,
+      "mean_predicted": 0.49775,
+      "observed_rate": 0.375,
+      "bias": -0.12275,
+      "n_matches": 72,
+      "log_loss": 0.69131,
+      "brier_score": 0.24908,
+      "roc_auc": 0.52099,
+      "accuracy": 0.5,
+      "ece": 0.12275,
+      "mean_abs_edge": 0.01714,
+      "ece_quantile": 0.12275,
+      "mce_quantile": 0.15023,
+      "calibration_intercept": -0.50372,
+      "calibration_slope": 0.90151,
+      "reliability": 0.01507,
+      "resolution": 0.0,
+      "uncertainty": 0.23438
+    }
+  ],
+  "rolling_calibration_2022_2025": [
+    {
+      "match_end_idx": 50,
+      "season_end": 2022,
+      "window_size": 50,
+      "rolling_ece": 0.02384,
+      "rolling_brier": 0.25555,
+      "mean_predicted": 0.50384,
+      "observed_rate": 0.48,
+      "abs_bias": 0.02384
+    },
+    {
+      "match_end_idx": 60,
+      "season_end": 2022,
+      "window_size": 50,
+      "rolling_ece": 0.05761,
+      "rolling_brier": 0.25467,
+      "mean_predicted": 0.50239,
+      "observed_rate": 0.56,
+      "abs_bias": 0.05761
+    },
+    {
+      "match_end_idx": 70,
+      "season_end": 2022,
+      "window_size": 50,
+      "rolling_ece": 0.07646,
+      "rolling_brier": 0.25408,
+      "mean_predicted": 0.50354,
+      "observed_rate": 0.58,
+      "abs_bias": 0.07646
+    },
+    {
+      "match_end_idx": 80,
+      "season_end": 2023,
+      "window_size": 50,
+      "rolling_ece": 0.06017,
+      "rolling_brier": 0.25064,
+      "mean_predicted": 0.49983,
+      "observed_rate": 0.56,
+      "abs_bias": 0.06017
+    },
+    {
+      "match_end_idx": 90,
+      "season_end": 2023,
+      "window_size": 50,
+      "rolling_ece": 5e-05,
+      "rolling_brier": 0.25254,
+      "mean_predicted": 0.49995,
+      "observed_rate": 0.5,
+      "abs_bias": 5e-05
+    },
+    {
+      "match_end_idx": 100,
+      "season_end": 2023,
+      "window_size": 50,
+      "rolling_ece": 0.02232,
+      "rolling_brier": 0.2524,
+      "mean_predicted": 0.49768,
+      "observed_rate": 0.52,
+      "abs_bias": 0.02232
+    },
+    {
+      "match_end_idx": 110,
+      "season_end": 2023,
+      "window_size": 50,
+      "rolling_ece": 0.0411,
+      "rolling_brier": 0.24989,
+      "mean_predicted": 0.4989,
+      "observed_rate": 0.54,
+      "abs_bias": 0.0411
+    },
+    {
+      "match_end_idx": 120,
+      "season_end": 2023,
+      "window_size": 50,
+      "rolling_ece": 0.06339,
+      "rolling_brier": 0.25128,
+      "mean_predicted": 0.49661,
+      "observed_rate": 0.56,
+      "abs_bias": 0.06339
+    },
+    {
+      "match_end_idx": 130,
+      "season_end": 2023,
+      "window_size": 50,
+      "rolling_ece": 0.02036,
+      "rolling_brier": 0.25423,
+      "mean_predicted": 0.49964,
+      "observed_rate": 0.52,
+      "abs_bias": 0.02036
+    },
+    {
+      "match_end_idx": 140,
+      "season_end": 2023,
+      "window_size": 50,
+      "rolling_ece": 0.07979,
+      "rolling_brier": 0.25098,
+      "mean_predicted": 0.50021,
+      "observed_rate": 0.58,
+      "abs_bias": 0.07979
+    },
+    {
+      "match_end_idx": 150,
+      "season_end": 2024,
+      "window_size": 50,
+      "rolling_ece": 0.06092,
+      "rolling_brier": 0.24869,
+      "mean_predicted": 0.49908,
+      "observed_rate": 0.56,
+      "abs_bias": 0.06092
+    },
+    {
+      "match_end_idx": 160,
+      "season_end": 2024,
+      "window_size": 50,
+      "rolling_ece": 0.04375,
+      "rolling_brier": 0.24954,
+      "mean_predicted": 0.49625,
+      "observed_rate": 0.54,
+      "abs_bias": 0.04375
+    },
+    {
+      "match_end_idx": 170,
+      "season_end": 2024,
+      "window_size": 50,
+      "rolling_ece": 0.02026,
+      "rolling_brier": 0.24884,
+      "mean_predicted": 0.49974,
+      "observed_rate": 0.52,
+      "abs_bias": 0.02026
+    },
+    {
+      "match_end_idx": 180,
+      "season_end": 2024,
+      "window_size": 50,
+      "rolling_ece": 0.01921,
+      "rolling_brier": 0.24797,
+      "mean_predicted": 0.50079,
+      "observed_rate": 0.52,
+      "abs_bias": 0.01921
+    },
+    {
+      "match_end_idx": 190,
+      "season_end": 2024,
+      "window_size": 50,
+      "rolling_ece": 0.00058,
+      "rolling_brier": 0.25106,
+      "mean_predicted": 0.49942,
+      "observed_rate": 0.5,
+      "abs_bias": 0.00058
+    },
+    {
+      "match_end_idx": 200,
+      "season_end": 2024,
+      "window_size": 50,
+      "rolling_ece": 0.0218,
+      "rolling_brier": 0.25342,
+      "mean_predicted": 0.5018,
+      "observed_rate": 0.48,
+      "abs_bias": 0.0218
+    },
+    {
+      "match_end_idx": 210,
+      "season_end": 2024,
+      "window_size": 50,
+      "rolling_ece": 0.02449,
+      "rolling_brier": 0.25534,
+      "mean_predicted": 0.50449,
+      "observed_rate": 0.48,
+      "abs_bias": 0.02449
+    },
+    {
+      "match_end_idx": 220,
+      "season_end": 2025,
+      "window_size": 50,
+      "rolling_ece": 0.04232,
+      "rolling_brier": 0.2549,
+      "mean_predicted": 0.50232,
+      "observed_rate": 0.46,
+      "abs_bias": 0.04232
+    },
+    {
+      "match_end_idx": 230,
+      "season_end": 2025,
+      "window_size": 50,
+      "rolling_ece": 0.02024,
+      "rolling_brier": 0.25476,
+      "mean_predicted": 0.50024,
+      "observed_rate": 0.48,
+      "abs_bias": 0.02024
+    },
+    {
+      "match_end_idx": 240,
+      "season_end": 2025,
+      "window_size": 50,
+      "rolling_ece": 0.01718,
+      "rolling_brier": 0.25273,
+      "mean_predicted": 0.50282,
+      "observed_rate": 0.52,
+      "abs_bias": 0.01718
+    },
+    {
+      "match_end_idx": 250,
+      "season_end": 2025,
+      "window_size": 50,
+      "rolling_ece": 0.00041,
+      "rolling_brier": 0.25385,
+      "mean_predicted": 0.50041,
+      "observed_rate": 0.5,
+      "abs_bias": 0.00041
+    },
+    {
+      "match_end_idx": 260,
+      "season_end": 2025,
+      "window_size": 50,
+      "rolling_ece": 0.08119,
+      "rolling_brier": 0.25151,
+      "mean_predicted": 0.50119,
+      "observed_rate": 0.42,
+      "abs_bias": 0.08119
+    },
+    {
+      "match_end_idx": 270,
+      "season_end": 2025,
+      "window_size": 50,
+      "rolling_ece": 0.02419,
+      "rolling_brier": 0.2494,
+      "mean_predicted": 0.50419,
+      "observed_rate": 0.48,
+      "abs_bias": 0.02419
+    },
+    {
+      "match_end_idx": 280,
+      "season_end": 2025,
+      "window_size": 50,
+      "rolling_ece": 0.02417,
+      "rolling_brier": 0.25112,
+      "mean_predicted": 0.50417,
+      "observed_rate": 0.48,
+      "abs_bias": 0.02417
+    }
+  ],
+  "calibration_drift": {
+    "n_matches": 288,
+    "abs_error_drift": {
+      "drift_detected": false,
+      "alert_count": 0,
+      "alert_indices": [],
+      "max_ph_stat": 0.1408,
+      "threshold": 1.5,
+      "delta": 0.005,
+      "min_samples_met": true
+    },
+    "brier_drift": {
+      "drift_detected": false,
+      "alert_count": 0,
+      "alert_indices": [],
+      "max_ph_stat": 0.1445,
+      "threshold": 1.5,
+      "delta": 0.005,
+      "min_samples_met": true
+    },
+    "summary": "No statistically significant calibration drift detected."
+  },
+  "governance": {
+    "decision": "retain_phase18_damped_elo_uncalibrated",
+    "selected_method": "uncalibrated_baseline",
+    "baseline_protected": true,
+    "min_samples_required": 150,
+    "max_ece_regression_allowed": 0.005,
+    "rationale": "No post-hoc calibrator achieved a statistically significant 95% paired bootstrap Log Loss improvement over phase18_damped_elo (OOF LL=0.69840, ECE=0.00274). Retaining the protected uncalibrated baseline prevents overfitting on small T20 samples.",
+    "audit_log": [
+      {
+        "timestamp": "2027-01-02T13:39:47Z",
+        "candidate": "platt_scaling",
+        "decision": "rejected",
+        "delta_log_loss": -0.00247,
+        "ece_delta": 0.02373,
+        "significant_95": false,
+        "reason": "Paired 95% CI does not show statistically significant Log Loss gain (delta=-0.00247, CI=[-0.00993, 0.00471])."
+      },
+      {
+        "timestamp": "2027-01-02T13:39:47Z",
+        "candidate": "temperature_scaling",
+        "decision": "rejected",
+        "delta_log_loss": -0.00413,
+        "ece_delta": 0.00054,
+        "significant_95": false,
+        "reason": "Paired 95% CI does not show statistically significant Log Loss gain (delta=-0.00413, CI=[-0.00881, 0.00039])."
+      },
+      {
+        "timestamp": "2027-01-02T13:39:47Z",
+        "candidate": "isotonic_regression",
+        "decision": "rejected",
+        "delta_log_loss": 0.0011,
+        "ece_delta": 0.01614,
+        "significant_95": false,
+        "reason": "Paired 95% CI does not show statistically significant Log Loss gain (delta=+0.00110, CI=[-0.00488, 0.007])."
+      },
+      {
+        "timestamp": "2027-01-02T13:39:47Z",
+        "candidate": "beta_calibration",
+        "decision": "rejected",
+        "delta_log_loss": -0.00261,
+        "ece_delta": 0.0237,
+        "significant_95": false,
+        "reason": "Paired 95% CI does not show statistically significant Log Loss gain (delta=-0.00261, CI=[-0.01019, 0.00467])."
+      }
+    ]
+  },
+  "limitations": [
+    "Pre-match IPL T20 outcomes carry very high irreducible variance (uncertainty ~ 0.250).",
+    "Post-hoc calibration cannot manufacture discriminative signal that is absent in Elo differentials.",
+    "Locked 2026 holdout (n=72) is evaluation-only and carries wide sampling uncertainty.",
+    "Calibration slopes on narrow probability ranges (|p - 0.5| ~ 0.02) are inherently noisy."
+  ]
+}
