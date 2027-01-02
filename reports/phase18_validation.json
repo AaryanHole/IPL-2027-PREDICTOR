@@ -1,0 +1,492 @@
+{
+  "phase": 18,
+  "dataset_summary": {
+    "total_decisive_matches": 1218,
+    "oof_2022_2025_matches": 288,
+    "locked_holdout_2026_matches": 72
+  },
+  "models": {
+    "elo_baseline": {
+      "feature_set": "elo_only",
+      "n_features": 1,
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.6984,
+        "brier_score": 0.25261,
+        "roc_auc": 0.47003,
+        "accuracy": 0.47222,
+        "ece": 0.00274
+      },
+      "holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.69131,
+        "brier_score": 0.24908,
+        "roc_auc": 0.52099,
+        "accuracy": 0.5,
+        "ece": 0.12275
+      },
+      "holdout_2026_bootstrap_ci": {
+        "log_loss_ci95": [
+          0.68206,
+          0.70088
+        ],
+        "roc_auc_ci95": [
+          0.37977,
+          0.65638
+        ]
+      },
+      "by_season_2022_2025": {
+        "2022": {
+          "n_matches": 74,
+          "log_loss": 0.70289,
+          "brier_score": 0.25485,
+          "roc_auc": 0.42001,
+          "accuracy": 0.45946,
+          "ece": 0.00191
+        },
+        "2023": {
+          "n_matches": 73,
+          "log_loss": 0.6934,
+          "brier_score": 0.25013,
+          "roc_auc": 0.49167,
+          "accuracy": 0.49315,
+          "ece": 0.04964
+        },
+        "2024": {
+          "n_matches": 71,
+          "log_loss": 0.69967,
+          "brier_score": 0.25324,
+          "roc_auc": 0.46746,
+          "accuracy": 0.46479,
+          "ece": 0.00825
+        },
+        "2025": {
+          "n_matches": 70,
+          "log_loss": 0.69757,
+          "brier_score": 0.2522,
+          "roc_auc": 0.48976,
+          "accuracy": 0.47143,
+          "ece": 0.03012
+        }
+      }
+    },
+    "elo_plus_form_logreg": {
+      "feature_set": "elo_plus_form",
+      "n_features": 5,
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.70038,
+        "brier_score": 0.2536,
+        "roc_auc": 0.46598,
+        "accuracy": 0.46181,
+        "ece": 0.00791
+      },
+      "holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.69815,
+        "brier_score": 0.2525,
+        "roc_auc": 0.46749,
+        "accuracy": 0.47222,
+        "ece": 0.12689
+      },
+      "holdout_2026_bootstrap_ci": {
+        "log_loss_ci95": [
+          0.68502,
+          0.70999
+        ],
+        "roc_auc_ci95": [
+          0.34227,
+          0.61638
+        ]
+      },
+      "by_season_2022_2025": {
+        "2022": {
+          "n_matches": 74,
+          "log_loss": 0.7,
+          "brier_score": 0.2534,
+          "roc_auc": 0.47991,
+          "accuracy": 0.48649,
+          "ece": 0.0079
+        },
+        "2023": {
+          "n_matches": 73,
+          "log_loss": 0.68456,
+          "brier_score": 0.24571,
+          "roc_auc": 0.59697,
+          "accuracy": 0.56164,
+          "ece": 0.04656
+        },
+        "2024": {
+          "n_matches": 71,
+          "log_loss": 0.70801,
+          "brier_score": 0.25741,
+          "roc_auc": 0.40635,
+          "accuracy": 0.40845,
+          "ece": 0.00108
+        },
+        "2025": {
+          "n_matches": 70,
+          "log_loss": 0.70954,
+          "brier_score": 0.25818,
+          "roc_auc": 0.34398,
+          "accuracy": 0.38571,
+          "ece": 0.02328
+        }
+      }
+    },
+    "elo_plus_venue_logreg": {
+      "feature_set": "elo_plus_venue",
+      "n_features": 3,
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.70194,
+        "brier_score": 0.25437,
+        "roc_auc": 0.45348,
+        "accuracy": 0.45833,
+        "ece": 0.00436
+      },
+      "holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.69036,
+        "brier_score": 0.24862,
+        "roc_auc": 0.53333,
+        "accuracy": 0.52778,
+        "ece": 0.12663
+      },
+      "holdout_2026_bootstrap_ci": {
+        "log_loss_ci95": [
+          0.67801,
+          0.70269
+        ],
+        "roc_auc_ci95": [
+          0.39495,
+          0.6689
+        ]
+      },
+      "by_season_2022_2025": {
+        "2022": {
+          "n_matches": 74,
+          "log_loss": 0.70752,
+          "brier_score": 0.25715,
+          "roc_auc": 0.42367,
+          "accuracy": 0.43243,
+          "ece": 0.00202
+        },
+        "2023": {
+          "n_matches": 73,
+          "log_loss": 0.70439,
+          "brier_score": 0.2556,
+          "roc_auc": 0.44242,
+          "accuracy": 0.45205,
+          "ece": 0.04871
+        },
+        "2024": {
+          "n_matches": 71,
+          "log_loss": 0.69151,
+          "brier_score": 0.24917,
+          "roc_auc": 0.54365,
+          "accuracy": 0.52113,
+          "ece": 0.00657
+        },
+        "2025": {
+          "n_matches": 70,
+          "log_loss": 0.70407,
+          "brier_score": 0.25544,
+          "roc_auc": 0.42015,
+          "accuracy": 0.42857,
+          "ece": 0.02833
+        }
+      }
+    },
+    "elo_plus_consistency_logreg": {
+      "feature_set": "elo_plus_consistency",
+      "n_features": 4,
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.7072,
+        "brier_score": 0.25696,
+        "roc_auc": 0.45006,
+        "accuracy": 0.47917,
+        "ece": 0.01497
+      },
+      "holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.6959,
+        "brier_score": 0.25138,
+        "roc_auc": 0.45432,
+        "accuracy": 0.45833,
+        "ece": 0.1203
+      },
+      "holdout_2026_bootstrap_ci": {
+        "log_loss_ci95": [
+          0.68279,
+          0.70889
+        ],
+        "roc_auc_ci95": [
+          0.3251,
+          0.59839
+        ]
+      },
+      "by_season_2022_2025": {
+        "2022": {
+          "n_matches": 74,
+          "log_loss": 0.68876,
+          "brier_score": 0.24784,
+          "roc_auc": 0.57122,
+          "accuracy": 0.56757,
+          "ece": 0.05767
+        },
+        "2023": {
+          "n_matches": 73,
+          "log_loss": 0.68982,
+          "brier_score": 0.24834,
+          "roc_auc": 0.53939,
+          "accuracy": 0.56164,
+          "ece": 0.04837
+        },
+        "2024": {
+          "n_matches": 71,
+          "log_loss": 0.7385,
+          "brier_score": 0.27244,
+          "roc_auc": 0.31032,
+          "accuracy": 0.35211,
+          "ece": 0.04229
+        },
+        "2025": {
+          "n_matches": 70,
+          "log_loss": 0.71307,
+          "brier_score": 0.25988,
+          "roc_auc": 0.39148,
+          "accuracy": 0.42857,
+          "ece": 0.05337
+        }
+      }
+    },
+    "phase18_full_logreg": {
+      "feature_set": "phase18_full",
+      "n_features": 12,
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.71777,
+        "brier_score": 0.26209,
+        "roc_auc": 0.43091,
+        "accuracy": 0.43056,
+        "ece": 0.04431
+      },
+      "holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.70005,
+        "brier_score": 0.25345,
+        "roc_auc": 0.43704,
+        "accuracy": 0.41667,
+        "ece": 0.128
+      },
+      "holdout_2026_bootstrap_ci": {
+        "log_loss_ci95": [
+          0.68243,
+          0.71648
+        ],
+        "roc_auc_ci95": [
+          0.2967,
+          0.58274
+        ]
+      },
+      "by_season_2022_2025": {
+        "2022": {
+          "n_matches": 74,
+          "log_loss": 0.70603,
+          "brier_score": 0.25627,
+          "roc_auc": 0.48868,
+          "accuracy": 0.44595,
+          "ece": 0.02608
+        },
+        "2023": {
+          "n_matches": 73,
+          "log_loss": 0.6964,
+          "brier_score": 0.25157,
+          "roc_auc": 0.51212,
+          "accuracy": 0.46575,
+          "ece": 0.07963
+        },
+        "2024": {
+          "n_matches": 71,
+          "log_loss": 0.73606,
+          "brier_score": 0.27111,
+          "roc_auc": 0.37937,
+          "accuracy": 0.39437,
+          "ece": 0.06809
+        },
+        "2025": {
+          "n_matches": 70,
+          "log_loss": 0.73392,
+          "brier_score": 0.27006,
+          "roc_auc": 0.34644,
+          "accuracy": 0.41429,
+          "ece": 0.07296
+        }
+      }
+    },
+    "phase18_hgb": {
+      "feature_set": "phase18_full",
+      "n_features": 12,
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.70328,
+        "brier_score": 0.25499,
+        "roc_auc": 0.48288,
+        "accuracy": 0.50694,
+        "ece": 0.03676
+      },
+      "holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.7087,
+        "brier_score": 0.25776,
+        "roc_auc": 0.40741,
+        "accuracy": 0.38889,
+        "ece": 0.12845
+      },
+      "holdout_2026_bootstrap_ci": {
+        "log_loss_ci95": [
+          0.68984,
+          0.72788
+        ],
+        "roc_auc_ci95": [
+          0.27705,
+          0.5524
+        ]
+      },
+      "by_season_2022_2025": {
+        "2022": {
+          "n_matches": 74,
+          "log_loss": 0.69915,
+          "brier_score": 0.25293,
+          "roc_auc": 0.50913,
+          "accuracy": 0.48649,
+          "ece": 0.05136
+        },
+        "2023": {
+          "n_matches": 73,
+          "log_loss": 0.69033,
+          "brier_score": 0.24856,
+          "roc_auc": 0.54508,
+          "accuracy": 0.57534,
+          "ece": 0.08859
+        },
+        "2024": {
+          "n_matches": 71,
+          "log_loss": 0.72467,
+          "brier_score": 0.2656,
+          "roc_auc": 0.38532,
+          "accuracy": 0.43662,
+          "ece": 0.03971
+        },
+        "2025": {
+          "n_matches": 70,
+          "log_loss": 0.69947,
+          "brier_score": 0.2531,
+          "roc_auc": 0.49509,
+          "accuracy": 0.52857,
+          "ece": 0.02855
+        }
+      }
+    },
+    "constrained_ensemble_50_50": {
+      "feature_set": "blend(elo_baseline, elo_plus_form_logreg)",
+      "n_features": 5,
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.6988,
+        "brier_score": 0.25281,
+        "roc_auc": 0.46352,
+        "accuracy": 0.48264,
+        "ece": 0.00404
+      },
+      "holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.69428,
+        "brier_score": 0.25056,
+        "roc_auc": 0.49465,
+        "accuracy": 0.52778,
+        "ece": 0.12482
+      },
+      "holdout_2026_bootstrap_ci": {
+        "log_loss_ci95": [
+          0.68557,
+          0.70271
+        ],
+        "roc_auc_ci95": [
+          0.36784,
+          0.63672
+        ]
+      }
+    }
+  },
+  "calibration_check_on_elo_baseline": {
+    "uncalibrated_2026": {
+      "n_matches": 72,
+      "log_loss": 0.69131,
+      "brier_score": 0.24908,
+      "roc_auc": 0.52099,
+      "accuracy": 0.5,
+      "ece": 0.12275
+    },
+    "platt_sigmoid_2026": {
+      "n_matches": 72,
+      "log_loss": 0.69514,
+      "brier_score": 0.251,
+      "roc_auc": 0.47901,
+      "accuracy": 0.375,
+      "ece": 0.1287
+    },
+    "isotonic_2026": {
+      "n_matches": 72,
+      "log_loss": 0.69341,
+      "brier_score": 0.25013,
+      "roc_auc": 0.5037,
+      "accuracy": 0.44444,
+      "ece": 0.12467
+    },
+    "platt_coef": -0.2705,
+    "note": "Fitted strictly on 2022-2025 OOF predictions; 2026 holdout untouched during fitting."
+  },
+  "best_by_oof_log_loss": "elo_baseline",
+  "oof_improvement_over_elo_ll": 0.0,
+  "recommendation": "retain_elo_baseline",
+  "feature_sets": {
+    "elo_only": [
+      "elo_diff_pre"
+    ],
+    "elo_plus_form": [
+      "elo_diff_pre",
+      "p18_recency_wr_diff",
+      "p18_form_momentum_diff",
+      "p18_runs_form_diff",
+      "p18_econ_form_diff"
+    ],
+    "elo_plus_venue": [
+      "elo_diff_pre",
+      "p18_venue_shrunk_diff",
+      "p18_h2h_shrunk_diff"
+    ],
+    "elo_plus_consistency": [
+      "elo_diff_pre",
+      "p18_runs_consistency_diff",
+      "p18_wkts_consistency_diff",
+      "p18_death_net_diff"
+    ],
+    "phase18_full": [
+      "elo_diff_pre",
+      "p18_recency_wr_diff",
+      "p18_form_momentum_diff",
+      "p18_runs_consistency_diff",
+      "p18_wkts_consistency_diff",
+      "p18_runs_form_diff",
+      "p18_econ_form_diff",
+      "p18_death_net_diff",
+      "p18_experience_diff",
+      "p18_venue_shrunk_diff",
+      "p18_venue_score_shrunk_diff",
+      "p18_h2h_shrunk_diff"
+    ]
+  }
+}
