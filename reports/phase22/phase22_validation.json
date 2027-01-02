@@ -1,0 +1,405 @@
+{
+  "phase": 22,
+  "seed": 42,
+  "models_audited": [
+    {
+      "name": "phase18_damped_elo",
+      "features": [
+        "elo_diff_pre"
+      ],
+      "explanation_method": "Exact 1-feature logistic curve (no artificial SHAP)"
+    },
+    {
+      "name": "phase10_in_match_logistic_regression",
+      "features": [
+        "innings_is_second",
+        "runs_scored",
+        "wickets_remaining",
+        "balls_remaining",
+        "current_run_rate",
+        "runs_needed",
+        "required_run_rate",
+        "rr_diff",
+        "runs_per_ball_needed",
+        "resources_ratio"
+      ],
+      "explanation_method": "Exact additive log-odds + held-out permutation importance"
+    }
+  ],
+  "global_permutation_importance_2022_2025": [
+    {
+      "feature": "innings_is_second",
+      "mean_log_loss_increase": 0.36929,
+      "std_log_loss_increase": 0.00432,
+      "coefficient": 1.56776
+    },
+    {
+      "feature": "rr_diff",
+      "mean_log_loss_increase": 0.3101,
+      "std_log_loss_increase": 0.00289,
+      "coefficient": 1.61292
+    },
+    {
+      "feature": "runs_scored",
+      "mean_log_loss_increase": 0.2791,
+      "std_log_loss_increase": 0.00238,
+      "coefficient": 1.23526
+    },
+    {
+      "feature": "resources_ratio",
+      "mean_log_loss_increase": 0.12167,
+      "std_log_loss_increase": 0.00213,
+      "coefficient": 0.75756
+    },
+    {
+      "feature": "current_run_rate",
+      "mean_log_loss_increase": 0.09636,
+      "std_log_loss_increase": 0.00262,
+      "coefficient": -0.7177
+    },
+    {
+      "feature": "runs_needed",
+      "mean_log_loss_increase": 0.07978,
+      "std_log_loss_increase": 0.00202,
+      "coefficient": -0.65052
+    },
+    {
+      "feature": "wickets_remaining",
+      "mean_log_loss_increase": 0.04704,
+      "std_log_loss_increase": 0.00055,
+      "coefficient": 0.43827
+    },
+    {
+      "feature": "required_run_rate",
+      "mean_log_loss_increase": 0.03065,
+      "std_log_loss_increase": 0.00083,
+      "coefficient": -0.44258
+    },
+    {
+      "feature": "runs_per_ball_needed",
+      "mean_log_loss_increase": 0.03051,
+      "std_log_loss_increase": 0.00132,
+      "coefficient": -0.4409
+    },
+    {
+      "feature": "balls_remaining",
+      "mean_log_loss_increase": 0.00647,
+      "std_log_loss_increase": 0.00017,
+      "coefficient": 0.12399
+    }
+  ],
+  "attribution_stability": {
+    "2022_2023": [
+      {
+        "feature": "innings_is_second",
+        "mean_log_loss_increase": 0.35029,
+        "std_log_loss_increase": 0.00474,
+        "coefficient": 1.56776
+      },
+      {
+        "feature": "rr_diff",
+        "mean_log_loss_increase": 0.27977,
+        "std_log_loss_increase": 0.00883,
+        "coefficient": 1.61292
+      },
+      {
+        "feature": "runs_scored",
+        "mean_log_loss_increase": 0.27907,
+        "std_log_loss_increase": 0.00383,
+        "coefficient": 1.23526
+      },
+      {
+        "feature": "resources_ratio",
+        "mean_log_loss_increase": 0.11213,
+        "std_log_loss_increase": 0.00258,
+        "coefficient": 0.75756
+      },
+      {
+        "feature": "runs_needed",
+        "mean_log_loss_increase": 0.09933,
+        "std_log_loss_increase": 0.00318,
+        "coefficient": -0.65052
+      }
+    ],
+    "2024_2025": [
+      {
+        "feature": "innings_is_second",
+        "mean_log_loss_increase": 0.39507,
+        "std_log_loss_increase": 0.00412,
+        "coefficient": 1.56776
+      },
+      {
+        "feature": "rr_diff",
+        "mean_log_loss_increase": 0.32098,
+        "std_log_loss_increase": 0.01129,
+        "coefficient": 1.61292
+      },
+      {
+        "feature": "runs_scored",
+        "mean_log_loss_increase": 0.28304,
+        "std_log_loss_increase": 0.00521,
+        "coefficient": 1.23526
+      },
+      {
+        "feature": "resources_ratio",
+        "mean_log_loss_increase": 0.13411,
+        "std_log_loss_increase": 0.00419,
+        "coefficient": 0.75756
+      },
+      {
+        "feature": "current_run_rate",
+        "mean_log_loss_increase": 0.09055,
+        "std_log_loss_increase": 0.00179,
+        "coefficient": -0.7177
+      }
+    ],
+    "2026_holdout": [
+      {
+        "feature": "innings_is_second",
+        "mean_log_loss_increase": 0.57245,
+        "std_log_loss_increase": 0.00562,
+        "coefficient": 1.56776
+      },
+      {
+        "feature": "rr_diff",
+        "mean_log_loss_increase": 0.26035,
+        "std_log_loss_increase": 0.00943,
+        "coefficient": 1.61292
+      },
+      {
+        "feature": "runs_scored",
+        "mean_log_loss_increase": 0.25109,
+        "std_log_loss_increase": 0.00203,
+        "coefficient": 1.23526
+      },
+      {
+        "feature": "resources_ratio",
+        "mean_log_loss_increase": 0.14809,
+        "std_log_loss_increase": 0.00634,
+        "coefficient": 0.75756
+      },
+      {
+        "feature": "current_run_rate",
+        "mean_log_loss_increase": 0.12705,
+        "std_log_loss_increase": 0.00041,
+        "coefficient": -0.7177
+      }
+    ]
+  },
+  "high_correlation_pairs": [
+    {
+      "feature_a": "required_run_rate",
+      "feature_b": "runs_per_ball_needed",
+      "pearson_r": 0.9983
+    },
+    {
+      "feature_a": "balls_remaining",
+      "feature_b": "resources_ratio",
+      "pearson_r": 0.9698
+    },
+    {
+      "feature_a": "runs_scored",
+      "feature_b": "balls_remaining",
+      "pearson_r": -0.9347
+    },
+    {
+      "feature_a": "runs_scored",
+      "feature_b": "resources_ratio",
+      "pearson_r": -0.883
+    },
+    {
+      "feature_a": "wickets_remaining",
+      "feature_b": "resources_ratio",
+      "pearson_r": 0.8317
+    },
+    {
+      "feature_a": "innings_is_second",
+      "feature_b": "runs_needed",
+      "pearson_r": 0.7979
+    },
+    {
+      "feature_a": "innings_is_second",
+      "feature_b": "runs_per_ball_needed",
+      "pearson_r": 0.7973
+    },
+    {
+      "feature_a": "innings_is_second",
+      "feature_b": "required_run_rate",
+      "pearson_r": 0.7956
+    },
+    {
+      "feature_a": "wickets_remaining",
+      "feature_b": "balls_remaining",
+      "pearson_r": 0.7522
+    },
+    {
+      "feature_a": "required_run_rate",
+      "feature_b": "rr_diff",
+      "pearson_r": -0.7448
+    },
+    {
+      "feature_a": "rr_diff",
+      "feature_b": "runs_per_ball_needed",
+      "pearson_r": -0.7415
+    }
+  ],
+  "sample_damped_elo_explanation": {
+    "model": "phase18_damped_elo",
+    "feature_count": 1,
+    "input_feature": "elo_diff_pre",
+    "elo_diff_pre": 65.0,
+    "standardized_diff": 1.1818,
+    "logistic_slope": 0.08,
+    "logit": 0.09455,
+    "predicted_prob_team1": 0.52362,
+    "predicted_prob_team2": 0.47638,
+    "reference_prob": 0.5,
+    "equation": "P(team1) = sigmoid((elo_diff_pre / elo_std) * slope)",
+    "note": "This model uses ONLY one predictive feature (elo_diff_pre). No artificial SHAP decomposition is fabricated for a 1-feature logistic curve."
+  },
+  "sample_in_match_explanation": {
+    "model": "phase10_in_match_logistic_regression",
+    "intercept_logit": -0.24796,
+    "sum_contributions_logit": 0.5833,
+    "reconstructed_logit": 0.33534,
+    "reconstructed_prob": 0.58306,
+    "model_direct_prob": 0.58306,
+    "reconstruction_abs_error": 0.0,
+    "contributions": [
+      {
+        "feature": "innings_is_second",
+        "value": 1.0,
+        "standardized_value": 1.0384,
+        "coefficient": 1.56776,
+        "log_odds_contribution": 1.62801,
+        "direction": "positive"
+      },
+      {
+        "feature": "runs_scored",
+        "value": 120.0,
+        "standardized_value": 0.9042,
+        "coefficient": 1.23526,
+        "log_odds_contribution": 1.11692,
+        "direction": "positive"
+      },
+      {
+        "feature": "resources_ratio",
+        "value": 0.18,
+        "standardized_value": -0.8023,
+        "coefficient": 0.75756,
+        "log_odds_contribution": -0.60781,
+        "direction": "negative"
+      },
+      {
+        "feature": "current_run_rate",
+        "value": 8.5714,
+        "standardized_value": 0.5667,
+        "coefficient": -0.7177,
+        "log_odds_contribution": -0.4067,
+        "direction": "negative"
+      },
+      {
+        "feature": "runs_per_ball_needed",
+        "value": 1.6667,
+        "standardized_value": 0.7882,
+        "coefficient": -0.4409,
+        "log_odds_contribution": -0.34751,
+        "direction": "negative"
+      },
+      {
+        "feature": "required_run_rate",
+        "value": 10.0,
+        "standardized_value": 0.7843,
+        "coefficient": -0.44258,
+        "log_odds_contribution": -0.3471,
+        "direction": "negative"
+      },
+      {
+        "feature": "wickets_remaining",
+        "value": 6.0,
+        "standardized_value": -0.6546,
+        "coefficient": 0.43827,
+        "log_odds_contribution": -0.28688,
+        "direction": "negative"
+      },
+      {
+        "feature": "runs_needed",
+        "value": 60.0,
+        "standardized_value": 0.2863,
+        "coefficient": -0.65052,
+        "log_odds_contribution": -0.18624,
+        "direction": "negative"
+      },
+      {
+        "feature": "rr_diff",
+        "value": -1.4286,
+        "standardized_value": 0.0661,
+        "coefficient": 1.61292,
+        "log_odds_contribution": 0.10665,
+        "direction": "positive"
+      },
+      {
+        "feature": "balls_remaining",
+        "value": 36.0,
+        "standardized_value": -0.6939,
+        "coefficient": 0.12399,
+        "log_odds_contribution": -0.08604,
+        "direction": "negative"
+      }
+    ],
+    "disclaimer": "Additive log-odds contributions explain the statistical model output; they do NOT prove real-world causation."
+  },
+  "sample_sensitivity": {
+    "base_state": {
+      "innings_number": 2,
+      "runs": 120,
+      "wickets_remaining": 6,
+      "balls_remaining": 36,
+      "target": 180
+    },
+    "base_prob": 0.58306,
+    "scenarios": [
+      {
+        "scenario": "Plus 10 runs (same balls & wickets)",
+        "runs": 130,
+        "wickets_remaining": 6,
+        "balls_remaining": 36,
+        "predicted_prob": 0.815,
+        "delta_prob": 0.23194
+      },
+      {
+        "scenario": "Lose 1 wicket (same score & balls)",
+        "runs": 120,
+        "wickets_remaining": 5,
+        "balls_remaining": 36,
+        "predicted_prob": 0.5135,
+        "delta_prob": -0.06956
+      },
+      {
+        "scenario": "Lose 2 wickets (same score & balls)",
+        "runs": 120,
+        "wickets_remaining": 4,
+        "balls_remaining": 36,
+        "predicted_prob": 0.44342,
+        "delta_prob": -0.13964
+      },
+      {
+        "scenario": "Plus 6 balls remaining",
+        "runs": 120,
+        "wickets_remaining": 6,
+        "balls_remaining": 42,
+        "predicted_prob": 0.75036,
+        "delta_prob": 0.1673
+      },
+      {
+        "scenario": "Minus 6 balls remaining",
+        "runs": 120,
+        "wickets_remaining": 6,
+        "balls_remaining": 30,
+        "predicted_prob": 0.33221,
+        "delta_prob": -0.25085
+      }
+    ],
+    "disclaimer": "Hypothetical model-input sensitivity analyses; not causal interventions."
+  }
+}

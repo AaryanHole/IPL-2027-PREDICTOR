@@ -12,6 +12,7 @@ import {
   LayoutDashboard,
   Layers,
   Menu,
+  Microscope,
   PanelLeftClose,
   PanelLeftOpen,
   Shield,
@@ -44,6 +45,7 @@ const HistoricalBacktestPage = lazy(() => import("./pages/HistoricalBacktestPage
 const ModelInsightsPage = lazy(() => import("./pages/ModelInsightsPage"));
 const ModelRobustnessPage = lazy(() => import("./pages/ModelRobustnessPage"));
 const DriftIntelligencePage = lazy(() => import("./pages/DriftIntelligencePage"));
+const ExplainabilityPage = lazy(() => import("./pages/ExplainabilityPage"));
 const DataFreshnessPage = lazy(() => import("./pages/DataFreshnessPage"));
 
 type PageKey =
@@ -62,6 +64,7 @@ type PageKey =
   | "models"
   | "robustness"
   | "drift"
+  | "explainability"
   | "data";
 
 interface NavItem {
@@ -202,6 +205,13 @@ const NAV_GROUPS: NavGroup[] = [
         sourceMode: "HISTORICAL DATA",
       },
       {
+        key: "explainability",
+        label: "Explainability",
+        description: "Exact logistic attributions, held-out permutation importance, and sensitivity explorer.",
+        icon: Microscope,
+        sourceMode: "HISTORICAL DATA",
+      },
+      {
         key: "data",
         label: "Data & Sources",
         description: "Local canonical artifact SHA-256 hashes, squad verification, and source monitoring.",
@@ -244,6 +254,7 @@ export default function App() {
       case "models": return <ModelInsightsPage />;
       case "robustness": return <ModelRobustnessPage />;
       case "drift": return <DriftIntelligencePage />;
+      case "explainability": return <ExplainabilityPage />;
       case "data": return <DataFreshnessPage />;
     }
   };
