@@ -1,0 +1,192 @@
+{
+  "phase": 21,
+  "model_health": "healthy_stable",
+  "feature_drift_psi": {
+    "elo_diff_pre": {
+      "psi_2018_21_vs_2022_25": 0.09897,
+      "psi_2022_25_vs_2026": 0.07593,
+      "severity": "stable"
+    },
+    "diff_win_rate_last5": {
+      "psi_2018_21_vs_2022_25": 0.05155,
+      "psi_2022_25_vs_2026": 0.12567,
+      "severity": "moderate"
+    },
+    "diff_runs_per_inn_last5": {
+      "psi_2018_21_vs_2022_25": 0.04483,
+      "psi_2022_25_vs_2026": 0.16619,
+      "severity": "moderate"
+    },
+    "diff_bowl_econ_last5": {
+      "psi_2018_21_vs_2022_25": 0.02861,
+      "psi_2022_25_vs_2026": 0.2218,
+      "severity": "major"
+    },
+    "venue_avg_inn1_score": {
+      "psi_2018_21_vs_2022_25": 0.4934,
+      "psi_2022_25_vs_2026": 1.72562,
+      "severity": "major"
+    }
+  },
+  "page_hinkley_error_drift": {
+    "drift_detected": false,
+    "alert_count": 0,
+    "alert_indices": [],
+    "max_ph_stat": 0.3788,
+    "threshold": 1.5,
+    "delta": 0.005,
+    "min_samples_met": true
+  },
+  "comparison": {
+    "phase20_damped_elo": {
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.6984,
+        "brier_score": 0.25261,
+        "roc_auc": 0.47003,
+        "accuracy": 0.47222,
+        "ece": 0.00274,
+        "mean_abs_edge": 0.02074
+      },
+      "holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.69131,
+        "brier_score": 0.24908,
+        "roc_auc": 0.52099,
+        "accuracy": 0.5,
+        "ece": 0.12275,
+        "mean_abs_edge": 0.01714
+      }
+    },
+    "adaptive_k_elo": {
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.69732,
+        "brier_score": 0.25206,
+        "roc_auc": 0.49949,
+        "accuracy": 0.51736,
+        "ece": 0.00213,
+        "mean_abs_edge": 0.02616
+      },
+      "holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.69161,
+        "brier_score": 0.24923,
+        "roc_auc": 0.52428,
+        "accuracy": 0.54167,
+        "ece": 0.12094,
+        "mean_abs_edge": 0.02912
+      }
+    },
+    "fixed_k20_raw_elo": {
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.70882,
+        "brier_score": 0.25767,
+        "roc_auc": 0.4707,
+        "accuracy": 0.48264,
+        "ece": 0.0387,
+        "mean_abs_edge": 0.04732
+      },
+      "holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.69269,
+        "brier_score": 0.24975,
+        "roc_auc": 0.51934,
+        "accuracy": 0.5,
+        "ece": 0.13496,
+        "mean_abs_edge": 0.05172
+      }
+    },
+    "fixed_k10_r75_raw_elo": {
+      "oof_2022_2025": {
+        "n_matches": 288,
+        "log_loss": 0.69619,
+        "brier_score": 0.25151,
+        "roc_auc": 0.49867,
+        "accuracy": 0.51736,
+        "ece": 0.002,
+        "mean_abs_edge": 0.01944
+      },
+      "holdout_2026": {
+        "n_matches": 72,
+        "log_loss": 0.69372,
+        "brier_score": 0.25028,
+        "roc_auc": 0.51111,
+        "accuracy": 0.56944,
+        "ece": 0.12304,
+        "mean_abs_edge": 0.02182
+      }
+    }
+  },
+  "paired_adaptive_vs_damped_oof": {
+    "n_matches": 288,
+    "n_boot": 2000,
+    "seed": 42,
+    "delta_log_loss_b_minus_a": -0.00108,
+    "delta_log_loss_ci95": [
+      -0.00403,
+      0.0019
+    ],
+    "delta_brier_b_minus_a": -0.00055,
+    "delta_brier_ci95": [
+      -0.00202,
+      0.00093
+    ],
+    "statistically_significant_95": false,
+    "interpretation": "95% CI includes 0.0 \u2014 difference is NOT statistically distinguishable from chance."
+  },
+  "adaptation_decision": {
+    "timestamp_utc": "2027-01-02T13:25:53.569167+00:00",
+    "action": "retain_baseline",
+    "reason": "Paired 95% CI crosses zero; improvement not statistically significant.",
+    "sample_size": 288,
+    "baseline_log_loss": 0.6984,
+    "candidate_log_loss": 0.69732,
+    "previous_model": "phase18_damped_elo",
+    "active_model": "phase18_damped_elo"
+  },
+  "season_stability_timeline": [
+    {
+      "season": 2022,
+      "n_matches": 74,
+      "damped_p20_ll": 0.70289,
+      "adaptive_k_ll": 0.69527,
+      "fixed_k20_ll": 0.71511,
+      "is_locked_holdout": false
+    },
+    {
+      "season": 2023,
+      "n_matches": 73,
+      "damped_p20_ll": 0.6934,
+      "adaptive_k_ll": 0.6956,
+      "fixed_k20_ll": 0.69621,
+      "is_locked_holdout": false
+    },
+    {
+      "season": 2024,
+      "n_matches": 71,
+      "damped_p20_ll": 0.69967,
+      "adaptive_k_ll": 0.69966,
+      "fixed_k20_ll": 0.71383,
+      "is_locked_holdout": false
+    },
+    {
+      "season": 2025,
+      "n_matches": 70,
+      "damped_p20_ll": 0.69757,
+      "adaptive_k_ll": 0.6989,
+      "fixed_k20_ll": 0.71024,
+      "is_locked_holdout": false
+    },
+    {
+      "season": 2026,
+      "n_matches": 72,
+      "damped_p20_ll": 0.69131,
+      "adaptive_k_ll": 0.69161,
+      "fixed_k20_ll": 0.69269,
+      "is_locked_holdout": true
+    }
+  ],
+  "active_model_after_governance": "phase18_damped_elo"
+}

@@ -18,6 +18,7 @@ import {
   ShieldAlert,
   Sparkles,
   Swords,
+  TrendingUp,
   Trophy,
   Users,
   X,
@@ -42,6 +43,7 @@ const MatchIntelligencePage = lazy(() => import("./pages/MatchIntelligencePage")
 const HistoricalBacktestPage = lazy(() => import("./pages/HistoricalBacktestPage"));
 const ModelInsightsPage = lazy(() => import("./pages/ModelInsightsPage"));
 const ModelRobustnessPage = lazy(() => import("./pages/ModelRobustnessPage"));
+const DriftIntelligencePage = lazy(() => import("./pages/DriftIntelligencePage"));
 const DataFreshnessPage = lazy(() => import("./pages/DataFreshnessPage"));
 
 type PageKey =
@@ -59,6 +61,7 @@ type PageKey =
   | "historical"
   | "models"
   | "robustness"
+  | "drift"
   | "data";
 
 interface NavItem {
@@ -192,6 +195,13 @@ const NAV_GROUPS: NavGroup[] = [
         sourceMode: "HISTORICAL DATA",
       },
       {
+        key: "drift",
+        label: "Drift Intelligence",
+        description: "PSI feature shifts, Page-Hinkley error monitoring, adaptive Elo comparison, and safe rollback.",
+        icon: TrendingUp,
+        sourceMode: "HISTORICAL DATA",
+      },
+      {
         key: "data",
         label: "Data & Sources",
         description: "Local canonical artifact SHA-256 hashes, squad verification, and source monitoring.",
@@ -233,6 +243,7 @@ export default function App() {
       case "historical": return <HistoricalBacktestPage />;
       case "models": return <ModelInsightsPage />;
       case "robustness": return <ModelRobustnessPage />;
+      case "drift": return <DriftIntelligencePage />;
       case "data": return <DataFreshnessPage />;
     }
   };
