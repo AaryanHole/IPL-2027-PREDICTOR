@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { api } from "../api/client";
 import { ErrorView, LoadingView } from "../components/StateViews";
+import { ChartExplanation, MetricInfoTooltip } from "../components/ExplanationSystem";
 
 export default function ModelInsightsPage() {
   const [perf, setPerf] = useState<Record<string, unknown> | null>(null);
@@ -49,6 +50,10 @@ export default function ModelInsightsPage() {
             </BarChart>
           </ResponsiveContainer>
         </div>
+        <ChartExplanation
+          text="Lower Log Loss indicates better probability accuracy. The 2026 holdout season remained strictly locked during model selection to prevent overfitting."
+          source="Phase 3 Chronological Validation"
+        />
       </div>
 
       <div className="panel overflow-x-auto">
@@ -57,9 +62,17 @@ export default function ModelInsightsPage() {
           <thead className="text-xs uppercase text-slate-400 border-b border-slate-800">
             <tr>
               <th className="py-2 text-left">Model</th>
-              <th className="py-2 text-right">OOF LogLoss</th>
-              <th className="py-2 text-right">OOF Brier</th>
-              <th className="py-2 text-right">OOF AUC</th>
+              <th className="py-2 text-right">
+                <span className="inline-flex items-center justify-end">
+                  Validation Log Loss <MetricInfoTooltip metricKey="log_loss" />
+                </span>
+              </th>
+              <th className="py-2 text-right">
+                <span className="inline-flex items-center justify-end">
+                  Validation Brier <MetricInfoTooltip metricKey="brier_score" />
+                </span>
+              </th>
+              <th className="py-2 text-right">Val AUC</th>
               <th className="py-2 text-right">2026 LogLoss</th>
               <th className="py-2 text-right">2026 AUC</th>
               <th className="py-2 text-right">2026 Acc</th>

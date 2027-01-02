@@ -2,7 +2,7 @@
 
 An academic sports analytics and machine learning forecasting system that estimates championship probabilities for **IPL 2027** using historical Indian Premier League ball-by-ball and match-level data (`2008–2026`), chronologically validated ML models, Monte Carlo tournament simulation, historical backtesting, a FastAPI backend, and an interactive React + TypeScript analytics dashboard.
 
-> **Status:** **Phases 0–13 Complete** — End-to-end data pipeline, leak-free features, ML model comparison, Monte Carlo simulation, 17-season historical backtesting, verified IPL 2027 squad intelligence, robustness diagnostics, data monitoring, ball-by-ball match intelligence, optional free live feed adapters, strategy intelligence & tactical simulator, FastAPI API, and professionally redesigned code-split 15-page analytics platform with a plain-English explanation system.
+> **Status:** **Phases 0–14 Complete** — Production-ready IPL 2027 Cricket Analytics & Prediction Platform: canonical data pipeline, leak-free features, ML model comparison, Monte Carlo simulation, 17-season historical backtesting, verified IPL 2027 squad intelligence, robustness diagnostics, data monitoring, ball-by-ball match intelligence, optional free live feed adapters, strategy intelligence & tactical simulator, FastAPI API, and 15-page QA-verified code-split React platform with plain-English explanations.
 >
 > **Academic Disclaimer:** All IPL 2027 championship probabilities are **simulated model estimates** under an illustrative tournament schedule (official 2027 match-by-match fixtures are not yet published as of `2027-01-01`). They are **not** official predictions or guarantees. No betting, wagering, or fabricated injury/fixture data is included.
 

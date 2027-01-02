@@ -4,6 +4,7 @@ import { Bar, BarChart, CartesianGrid, Cell, ResponsiveContainer, Tooltip, XAxis
 import { api } from "../api/client";
 import type { OverviewResponse } from "../types/api";
 import { ErrorView, LoadingView } from "../components/StateViews";
+import { ChartExplanation, MethodologyPanel, MetricInfoTooltip } from "../components/ExplanationSystem";
 
 export default function OverviewPage() {
   const [data, setData] = useState<OverviewResponse | null>(null);
@@ -57,7 +58,9 @@ export default function OverviewPage() {
 
         <div className="panel">
           <div className="flex items-center justify-between">
-            <span className="kpi-label">2026 Holdout Log Loss</span>
+            <span className="kpi-label inline-flex items-center">
+              2026 Holdout Log Loss <MetricInfoTooltip metricKey="log_loss" />
+            </span>
             <ShieldCheck className="h-4 w-4 text-emerald-400" />
           </div>
           <div className="kpi-value">{data.selected_model_holdout_2026.log_loss.toFixed(4)}</div>
@@ -96,6 +99,10 @@ export default function OverviewPage() {
               </BarChart>
             </ResponsiveContainer>
           </div>
+          <ChartExplanation
+            text="Estimated share of simulated tournaments won by each team. Based on 50,000 random seasons using historical Elo strength — not a guarantee."
+            source="Phase 4 Monte Carlo Engine"
+          />
         </div>
 
         <div className="panel">
@@ -115,6 +122,14 @@ export default function OverviewPage() {
           </div>
         </div>
       </div>
+
+      <MethodologyPanel title="How to read these simulated tournament estimates">
+        <p>
+          Each simulated season plays out an illustrative 70-match league stage and 4-match IPL playoff bracket
+          using the validated Phase 3 Elo baseline. A 50/50 coin-flip model scores <strong>0.6931</strong> Log Loss;
+          values close to 0.693 reflect the high unpredictability of pre-match T20 cricket.
+        </p>
+      </MethodologyPanel>
 
       <div className="panel">
         <h2 className="text-base font-semibold text-white mb-3">Simulated Standings Summary (Scenario A)</h2>

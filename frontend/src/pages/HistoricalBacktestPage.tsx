@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Bar, BarChart, CartesianGrid, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { api } from "../api/client";
 import { ErrorView, LoadingView } from "../components/StateViews";
+import { ChartExplanation, MetricInfoTooltip } from "../components/ExplanationSystem";
 
 interface SeasonRow {
   season_year: number;
@@ -55,7 +56,9 @@ export default function HistoricalBacktestPage() {
           <div className="text-xs text-slate-400">n = {wf.n_matches} decisive matches (2010–2026)</div>
         </div>
         <div className="panel">
-          <div className="kpi-label">Walk-Forward Log Loss</div>
+          <div className="kpi-label inline-flex items-center">
+            Walk-Forward Log Loss <MetricInfoTooltip metricKey="log_loss" />
+          </div>
           <div className="kpi-value">{wf.log_loss.toFixed(5)}</div>
           <div className="text-xs text-slate-400">Brier {wf.brier_score.toFixed(5)} · Acc {(wf.accuracy * 100).toFixed(2)}%</div>
         </div>
@@ -81,6 +84,10 @@ export default function HistoricalBacktestPage() {
             </BarChart>
           </ResponsiveContainer>
         </div>
+        <ChartExplanation
+          text="Blue bars show the probability our pre-season model gave the eventual champion before each season started. The dashed red line marks a 10% equal-chance reference."
+          source="Phase 5 Pre-Season Backtest (2010–2026)"
+        />
       </div>
 
       <div className="panel overflow-x-auto">

@@ -1,0 +1,17 @@
+{
+  "phase": 14,
+  "pytest_results": "91 passed, 1 warning (27.59s)",
+  "vitest_results": "7 passed across 2 files (7.08s)",
+  "vite_build": "exit 0, 2193 modules, entry 179.97 kB (56.86 kB gzip)",
+  "browser_e2e": {
+    "pages_checked": 15,
+    "pages_passed": 15,
+    "console_errors": 0,
+    "page_alerts": 0,
+    "http_errors": 0,
+    "final_screenshot": "final_step_123.png"
+  },
+  "backend_api_contracts_changed": false,
+  "critical_issues": 0,
+  "high_issues": 0
+}
