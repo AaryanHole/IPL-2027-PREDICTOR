@@ -1,0 +1,797 @@
+{
+  "phase": 19,
+  "data_quality": {
+    "total_matches": 1243,
+    "canonical_matches_rows": 1243,
+    "decisive_binary_matches": 1218,
+    "dates_chronologically_sorted": true,
+    "duplicate_match_ids": 0,
+    "outcome_counts": {
+      "normal": 1218,
+      "tie": 16,
+      "no_result": 9
+    },
+    "missing_elo_diff": 0,
+    "matches_with_no_t1_venue_history": 88
+  },
+  "elo_sweep_summary": {
+    "configs_tested": 20,
+    "best_hist_2010_2025": {
+      "k_factor": 10.0,
+      "season_regression": 0.25,
+      "scale": 400.0,
+      "hist_2010_2025": {
+        "n": 1032,
+        "log_loss": 0.69245,
+        "brier": 0.24965,
+        "roc_auc": 0.52813,
+        "accuracy": 0.52132
+      },
+      "oof_2022_2025": {
+        "n": 288,
+        "log_loss": 0.70092,
+        "brier": 0.25386,
+        "roc_auc": 0.46265,
+        "accuracy": 0.48611
+      },
+      "holdout_2026": {
+        "n": 72,
+        "log_loss": 0.69068,
+        "brier": 0.24877,
+        "roc_auc": 0.51276,
+        "accuracy": 0.52778
+      }
+    },
+    "best_oof_2022_2025": {
+      "k_factor": 10.0,
+      "season_regression": 0.75,
+      "scale": 400.0,
+      "hist_2010_2025": {
+        "n": 1032,
+        "log_loss": 0.69318,
+        "brier": 0.25002,
+        "roc_auc": 0.51835,
+        "accuracy": 0.51744
+      },
+      "oof_2022_2025": {
+        "n": 288,
+        "log_loss": 0.69619,
+        "brier": 0.25151,
+        "roc_auc": 0.49867,
+        "accuracy": 0.51736
+      },
+      "holdout_2026": {
+        "n": 72,
+        "log_loss": 0.69372,
+        "brier": 0.25028,
+        "roc_auc": 0.51111,
+        "accuracy": 0.56944
+      }
+    },
+    "default_k20_reg025": {
+      "k_factor": 20.0,
+      "season_regression": 0.25,
+      "scale": 400.0,
+      "hist_2010_2025": {
+        "n": 1032,
+        "log_loss": 0.6968,
+        "brier": 0.25176,
+        "roc_auc": 0.52602,
+        "accuracy": 0.51357
+      },
+      "oof_2022_2025": {
+        "n": 288,
+        "log_loss": 0.70882,
+        "brier": 0.25767,
+        "roc_auc": 0.4707,
+        "accuracy": 0.48264
+      },
+      "holdout_2026": {
+        "n": 72,
+        "log_loss": 0.69269,
+        "brier": 0.24975,
+        "roc_auc": 0.51934,
+        "accuracy": 0.5
+      }
+    },
+    "all_configs": [
+      {
+        "k_factor": 10.0,
+        "season_regression": 0.0,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.6952,
+          "brier": 0.25095,
+          "roc_auc": 0.53234,
+          "accuracy": 0.5407
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.71123,
+          "brier": 0.2589,
+          "roc_auc": 0.44601,
+          "accuracy": 0.49306
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69671,
+          "brier": 0.25178,
+          "roc_auc": 0.44856,
+          "accuracy": 0.45833
+        }
+      },
+      {
+        "k_factor": 10.0,
+        "season_regression": 0.25,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.69245,
+          "brier": 0.24965,
+          "roc_auc": 0.52813,
+          "accuracy": 0.52132
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.70092,
+          "brier": 0.25386,
+          "roc_auc": 0.46265,
+          "accuracy": 0.48611
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69068,
+          "brier": 0.24877,
+          "roc_auc": 0.51276,
+          "accuracy": 0.52778
+        }
+      },
+      {
+        "k_factor": 10.0,
+        "season_regression": 0.5,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.69272,
+          "brier": 0.24979,
+          "roc_auc": 0.52281,
+          "accuracy": 0.51453
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.69793,
+          "brier": 0.25238,
+          "roc_auc": 0.48266,
+          "accuracy": 0.50694
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69175,
+          "brier": 0.2493,
+          "roc_auc": 0.51605,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "k_factor": 10.0,
+        "season_regression": 0.75,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.69318,
+          "brier": 0.25002,
+          "roc_auc": 0.51835,
+          "accuracy": 0.51744
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.69619,
+          "brier": 0.25151,
+          "roc_auc": 0.49867,
+          "accuracy": 0.51736
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69372,
+          "brier": 0.25028,
+          "roc_auc": 0.51111,
+          "accuracy": 0.56944
+        }
+      },
+      {
+        "k_factor": 16.0,
+        "season_regression": 0.0,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.69865,
+          "brier": 0.25258,
+          "roc_auc": 0.52997,
+          "accuracy": 0.53004
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.71604,
+          "brier": 0.26122,
+          "roc_auc": 0.4422,
+          "accuracy": 0.47917
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69372,
+          "brier": 0.2503,
+          "roc_auc": 0.48971,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "k_factor": 16.0,
+        "season_regression": 0.25,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.69476,
+          "brier": 0.25078,
+          "roc_auc": 0.5267,
+          "accuracy": 0.52035
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.70564,
+          "brier": 0.25616,
+          "roc_auc": 0.46723,
+          "accuracy": 0.49306
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.6914,
+          "brier": 0.24913,
+          "roc_auc": 0.51687,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "k_factor": 16.0,
+        "season_regression": 0.5,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.69429,
+          "brier": 0.25056,
+          "roc_auc": 0.52212,
+          "accuracy": 0.50872
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.70153,
+          "brier": 0.25413,
+          "roc_auc": 0.48411,
+          "accuracy": 0.5
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69303,
+          "brier": 0.24992,
+          "roc_auc": 0.51605,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "k_factor": 16.0,
+        "season_regression": 0.75,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.69449,
+          "brier": 0.25066,
+          "roc_auc": 0.51826,
+          "accuracy": 0.50969
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.69896,
+          "brier": 0.25286,
+          "roc_auc": 0.49723,
+          "accuracy": 0.51042
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69546,
+          "brier": 0.25112,
+          "roc_auc": 0.5144,
+          "accuracy": 0.55556
+        }
+      },
+      {
+        "k_factor": 20.0,
+        "season_regression": 0.0,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.70128,
+          "brier": 0.2538,
+          "roc_auc": 0.52867,
+          "accuracy": 0.52132
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.71924,
+          "brier": 0.26272,
+          "roc_auc": 0.44234,
+          "accuracy": 0.46181
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69369,
+          "brier": 0.25028,
+          "roc_auc": 0.5037,
+          "accuracy": 0.48611
+        }
+      },
+      {
+        "k_factor": 20.0,
+        "season_regression": 0.25,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.6968,
+          "brier": 0.25176,
+          "roc_auc": 0.52602,
+          "accuracy": 0.51357
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.70882,
+          "brier": 0.25767,
+          "roc_auc": 0.4707,
+          "accuracy": 0.48264
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69269,
+          "brier": 0.24975,
+          "roc_auc": 0.51934,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "k_factor": 20.0,
+        "season_regression": 0.5,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.6958,
+          "brier": 0.25129,
+          "roc_auc": 0.52154,
+          "accuracy": 0.50581
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.70414,
+          "brier": 0.25537,
+          "roc_auc": 0.48387,
+          "accuracy": 0.5
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69447,
+          "brier": 0.2506,
+          "roc_auc": 0.51934,
+          "accuracy": 0.52778
+        }
+      },
+      {
+        "k_factor": 20.0,
+        "season_regression": 0.75,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.69576,
+          "brier": 0.25128,
+          "roc_auc": 0.51779,
+          "accuracy": 0.50872
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.70111,
+          "brier": 0.25388,
+          "roc_auc": 0.49723,
+          "accuracy": 0.51389
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69702,
+          "brier": 0.25186,
+          "roc_auc": 0.51193,
+          "accuracy": 0.55556
+        }
+      },
+      {
+        "k_factor": 24.0,
+        "season_regression": 0.0,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.70412,
+          "brier": 0.2551,
+          "roc_auc": 0.52716,
+          "accuracy": 0.51647
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.7225,
+          "brier": 0.26423,
+          "roc_auc": 0.44451,
+          "accuracy": 0.45833
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69475,
+          "brier": 0.25078,
+          "roc_auc": 0.51193,
+          "accuracy": 0.48611
+        }
+      },
+      {
+        "k_factor": 24.0,
+        "season_regression": 0.25,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.69911,
+          "brier": 0.25285,
+          "roc_auc": 0.52476,
+          "accuracy": 0.50097
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.71203,
+          "brier": 0.25917,
+          "roc_auc": 0.47263,
+          "accuracy": 0.47222
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69447,
+          "brier": 0.2506,
+          "roc_auc": 0.51934,
+          "accuracy": 0.5
+        }
+      },
+      {
+        "k_factor": 24.0,
+        "season_regression": 0.5,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.69761,
+          "brier": 0.25215,
+          "roc_auc": 0.5208,
+          "accuracy": 0.50581
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.70688,
+          "brier": 0.25666,
+          "roc_auc": 0.48411,
+          "accuracy": 0.49653
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69625,
+          "brier": 0.25144,
+          "roc_auc": 0.51852,
+          "accuracy": 0.52778
+        }
+      },
+      {
+        "k_factor": 24.0,
+        "season_regression": 0.75,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.6973,
+          "brier": 0.25201,
+          "roc_auc": 0.51756,
+          "accuracy": 0.51357
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.70348,
+          "brier": 0.255,
+          "roc_auc": 0.49737,
+          "accuracy": 0.52083
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69883,
+          "brier": 0.25271,
+          "roc_auc": 0.51276,
+          "accuracy": 0.55556
+        }
+      },
+      {
+        "k_factor": 32.0,
+        "season_regression": 0.0,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.71021,
+          "brier": 0.2578,
+          "roc_auc": 0.52505,
+          "accuracy": 0.50872
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.72915,
+          "brier": 0.26718,
+          "roc_auc": 0.45083,
+          "accuracy": 0.45139
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69894,
+          "brier": 0.25272,
+          "roc_auc": 0.5144,
+          "accuracy": 0.51389
+        }
+      },
+      {
+        "k_factor": 32.0,
+        "season_regression": 0.25,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.70431,
+          "brier": 0.25524,
+          "roc_auc": 0.52302,
+          "accuracy": 0.51453
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.71857,
+          "brier": 0.26214,
+          "roc_auc": 0.47442,
+          "accuracy": 0.48611
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.69904,
+          "brier": 0.25272,
+          "roc_auc": 0.51852,
+          "accuracy": 0.54167
+        }
+      },
+      {
+        "k_factor": 32.0,
+        "season_regression": 0.5,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.70188,
+          "brier": 0.25415,
+          "roc_auc": 0.52006,
+          "accuracy": 0.50388
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.71271,
+          "brier": 0.25934,
+          "roc_auc": 0.48459,
+          "accuracy": 0.48958
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.70055,
+          "brier": 0.25341,
+          "roc_auc": 0.52181,
+          "accuracy": 0.51389
+        }
+      },
+      {
+        "k_factor": 32.0,
+        "season_regression": 0.75,
+        "scale": 400.0,
+        "hist_2010_2025": {
+          "n": 1032,
+          "log_loss": 0.70106,
+          "brier": 0.25377,
+          "roc_auc": 0.51719,
+          "accuracy": 0.51938
+        },
+        "oof_2022_2025": {
+          "n": 288,
+          "log_loss": 0.70874,
+          "brier": 0.25742,
+          "roc_auc": 0.49559,
+          "accuracy": 0.51389
+        },
+        "holdout_2026": {
+          "n": 72,
+          "log_loss": 0.70303,
+          "brier": 0.25461,
+          "roc_auc": 0.5144,
+          "accuracy": 0.55556
+        }
+      }
+    ]
+  },
+  "brier_decomposition": {
+    "hist_2010_2025": {
+      "brier_score": 0.25176,
+      "reliability": 0.00299,
+      "resolution": 0.00022,
+      "uncertainty": 0.24998,
+      "reconstructed_bs": 0.25276
+    },
+    "oof_2022_2025": {
+      "brier_score": 0.25767,
+      "reliability": 0.01224,
+      "resolution": 0.00546,
+      "uncertainty": 0.24999,
+      "reconstructed_bs": 0.25677
+    },
+    "holdout_2026": {
+      "brier_score": 0.24975,
+      "reliability": 0.01855,
+      "resolution": 0.00482,
+      "uncertainty": 0.23438,
+      "reconstructed_bs": 0.24811
+    }
+  },
+  "season_errors_default_elo": {
+    "2008": {
+      "n": 58,
+      "log_loss": 0.66798,
+      "brier": 0.23753,
+      "roc_auc": 0.68393
+    },
+    "2009": {
+      "n": 56,
+      "log_loss": 0.72208,
+      "brier": 0.26403,
+      "roc_auc": 0.45548
+    },
+    "2010": {
+      "n": 59,
+      "log_loss": 0.71261,
+      "brier": 0.25958,
+      "roc_auc": 0.44056
+    },
+    "2011": {
+      "n": 72,
+      "log_loss": 0.69611,
+      "brier": 0.2513,
+      "roc_auc": 0.554
+    },
+    "2012": {
+      "n": 74,
+      "log_loss": 0.68134,
+      "brier": 0.24414,
+      "roc_auc": 0.5898
+    },
+    "2013": {
+      "n": 74,
+      "log_loss": 0.66834,
+      "brier": 0.23797,
+      "roc_auc": 0.67308
+    },
+    "2014": {
+      "n": 59,
+      "log_loss": 0.65979,
+      "brier": 0.23396,
+      "roc_auc": 0.64401
+    },
+    "2015": {
+      "n": 56,
+      "log_loss": 0.69837,
+      "brier": 0.25236,
+      "roc_auc": 0.54065
+    },
+    "2016": {
+      "n": 60,
+      "log_loss": 0.70263,
+      "brier": 0.25459,
+      "roc_auc": 0.51674
+    },
+    "2017": {
+      "n": 58,
+      "log_loss": 0.69705,
+      "brier": 0.25193,
+      "roc_auc": 0.51562
+    },
+    "2018": {
+      "n": 60,
+      "log_loss": 0.69902,
+      "brier": 0.2529,
+      "roc_auc": 0.52121
+    },
+    "2019": {
+      "n": 57,
+      "log_loss": 0.70433,
+      "brier": 0.25522,
+      "roc_auc": 0.5039
+    },
+    "2020": {
+      "n": 56,
+      "log_loss": 0.69228,
+      "brier": 0.24946,
+      "roc_auc": 0.53895
+    },
+    "2021": {
+      "n": 59,
+      "log_loss": 0.70236,
+      "brier": 0.25435,
+      "roc_auc": 0.53808
+    },
+    "2022": {
+      "n": 74,
+      "log_loss": 0.71511,
+      "brier": 0.26084,
+      "roc_auc": 0.4149
+    },
+    "2023": {
+      "n": 73,
+      "log_loss": 0.69621,
+      "brier": 0.25153,
+      "roc_auc": 0.50455
+    },
+    "2024": {
+      "n": 71,
+      "log_loss": 0.71383,
+      "brier": 0.26006,
+      "roc_auc": 0.45952
+    },
+    "2025": {
+      "n": 70,
+      "log_loss": 0.71024,
+      "brier": 0.25831,
+      "roc_auc": 0.48649
+    },
+    "2026": {
+      "n": 72,
+      "log_loss": 0.69269,
+      "brier": 0.24975,
+      "roc_auc": 0.51934
+    }
+  },
+  "feature_reliability": {
+    "elo_diff_pre": {
+      "missing_pct": 0.0,
+      "std": 56.465,
+      "corr_with_win": 0.0474
+    },
+    "diff_win_rate_last5": {
+      "missing_pct": 0.9,
+      "std": 0.3279,
+      "corr_with_win": 0.0124
+    },
+    "diff_win_rate_last10": {
+      "missing_pct": 0.9,
+      "std": 0.243,
+      "corr_with_win": 0.0283
+    },
+    "diff_runs_per_inn_last5": {
+      "missing_pct": 0.9,
+      "std": 20.6408,
+      "corr_with_win": 0.0225
+    },
+    "diff_bowl_econ_last5": {
+      "missing_pct": 0.9,
+      "std": 0.9518,
+      "corr_with_win": -0.0053
+    },
+    "h2h_team1_win_rate_prior": {
+      "missing_pct": 6.73,
+      "std": 0.2236,
+      "corr_with_win": 0.021
+    },
+    "t1_venue_win_rate_prior": {
+      "missing_pct": 7.22,
+      "std": 0.2327,
+      "corr_with_win": 0.0121
+    }
+  },
+  "conclusion": "Pre-match T20 IPL outcomes exhibit high irreducible variance (Brier uncertainty \u2248 0.250, near-zero resolution). Elo sensitivity across K in [10, 32] and season regression in [0.0, 0.75] produces very narrow Log Loss differences, supporting retaining the parsimonious Elo baseline."
+}
